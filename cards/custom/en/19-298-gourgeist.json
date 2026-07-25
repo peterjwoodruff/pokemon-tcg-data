@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Gourgeist",
+  "hitpoints": "110",
+  "prevolveName": "Pumpkaboo",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "19",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Sings mournful songs on windy nights; my recording equipment occasionally picks a second, unseen voice.",
+  "moves": [
+    {
+      "id": "Hdq_MlNJfX5iPgaBkG5LQ",
+      "name": "Pumpkin Bullet Seed",
+      "description": "When your opponent plays an Item card, put 1 damage counter on each of their Active Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "fZwRumvQBYHqgPBonlBFb",
+      "name": "Shadow Harvest",
+      "description": "You may move up to 2 damage counters from each active [P], [G], or [R] Pokémon on your team to the Defending Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "id": "3fYOcU2KZU2_7gFhqVLjJ",
+          "amount": 2,
+          "typeId": "1"
+        }
+      ]
+    }
+  ]
+}

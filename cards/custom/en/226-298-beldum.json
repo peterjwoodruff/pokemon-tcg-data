@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "1",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Beldum",
+  "hitpoints": "50",
+  "dexStats": "NO. 374  Iron Ball Pokemon  HT: 2'00\"  WT: 209.9 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "226",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it goes to sleep, it simply stops and tips slightly forward like a falling nail.",
+  "moves": [
+    {
+      "id": "OqbnBehnt9FF9Q82SMsEN",
+      "name": "Psy Bolt",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "10",
+      "energyCost": [
+        {
+          "id": "FCxNUnwoyUX7Vqr4D580U",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    },
+    {
+      "id": "MNhCSOAM249QWnXI2rXUB",
+      "name": "Mind Read",
+      "description": "Your opponent reveals 3 cards from their hand. Choose one of those cards. They puts that card on the bottom of their deck and then draws a card. __(For Raid Bosses, look at 3 unrevealed cards drawn by the Boss this turn. Choose a non-Minion Attack card.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "bPulLQyoBgSH-yX9fUxhx",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

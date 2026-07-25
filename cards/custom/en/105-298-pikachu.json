@@ -1,0 +1,56 @@
+{
+  "name": "Pikachu",
+  "backgroundColor": "white",
+  "cardNumber": "105",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 025  Mouse Pokemon  HT: 1'04\"  WT: 13.2 lbs.",
+  "dexEntry": "Eagerly rides on my shoulder, charging my electronics and sometimes deleting my notes by accident.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Thunder Shock",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed. If tails, this Pokemon does 20 damage to itself.",
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Focus Energy",
+      "description": "This Pokemon gets +1 Atk, plus an additional +1 Atk for each time this Pokemon has evolved.",
+      "damageAmount": "Atk+",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 8
+}

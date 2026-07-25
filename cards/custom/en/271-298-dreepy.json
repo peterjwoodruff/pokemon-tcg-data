@@ -1,0 +1,56 @@
+{
+  "name": "Dreepy",
+  "backgroundColor": "white",
+  "cardNumber": "271",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 0,
+  "weaknessModifier": "",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 885  Lingering Pokemon  HT: 1'08\"  WT: 4.4 lbs.",
+  "dexEntry": "Peeks from behind rocks, watching battles longingly; it seems to dream of being launched someday.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Dragon Dance",
+      "description": "This Pokemon gets +1 Atk and +1 Def.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Dragon Darts",
+      "description": "This attack does 10 damage to each of your opponent's Active Pokemon.",
+      "damageAmount": "10x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 10,
+  "weaknessTypeId": 0,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

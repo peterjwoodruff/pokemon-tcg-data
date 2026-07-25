@@ -1,0 +1,63 @@
+{
+  "name": "Porygon-Z",
+  "backgroundColor": "white",
+  "cardNumber": "253",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 130,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 0,
+  "prevolveName": "Porygon2",
+  "dexStats": "NO. 474  Virtual Pokemon  HT: 2'11\"  WT: 75.0 lbs.",
+  "dexEntry": "Something in its code clearly went off the rails, and it seems delighted about it.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Conversion-Z",
+      "description": "Once during your turn, you may discard a card from your hand. If you do, draw a card for each different basic energy type attached to this Pokemon, up to 3 cards.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Tri Attack",
+      "description": "Flip 3 coins. If 2 or more are heads, the Defending Pokemon is now Burned, Paralyzed, and Frozen.",
+      "damageAmount": "80",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 3
+        },
+        {
+          "amount": 1,
+          "typeId": 4
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

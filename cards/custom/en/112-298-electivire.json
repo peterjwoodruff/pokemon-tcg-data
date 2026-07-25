@@ -1,0 +1,59 @@
+{
+  "name": "Electivire",
+  "backgroundColor": "white",
+  "cardNumber": "112",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 110,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Electabuzz",
+  "dexStats": "NO. 466  Thunderbolt Pokemon  HT: 5'11\"  WT: 305.6 lbs.",
+  "dexEntry": "It loves sparring with other Electric-types just to see who trips the breaker first.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Thunder Drive",
+      "description": "Once during your turn, if this Pokemon became Active during this turn, you may attach a Basic [L] Energy card from your hand to this Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Wild Charge",
+      "description": "If this Pokemon became Active during your last turn, this attack does 40 more damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 8
+}

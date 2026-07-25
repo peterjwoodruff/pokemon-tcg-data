@@ -1,0 +1,46 @@
+{
+  "name": "Lampent",
+  "backgroundColor": "white",
+  "cardNumber": "140",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 80,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Litwick",
+  "dexStats": "NO. 608  Lamp Pokemon  HT: 2'00\"  WT: 28.7 lbs.",
+  "dexEntry": "The glass of its body reflects faces that aren’t always the ones in front of it.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Shadow Burn",
+      "description": "If this Pokemon has any Basic [R] Energy attached then the Defending Pokemon is Burned.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

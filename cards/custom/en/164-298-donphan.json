@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Donphan",
+  "hitpoints": "120",
+  "prevolveName": "Phanpy",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "164",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Phanpy often rides on top when it rolls, squealing with delight; my insurance paperwork does not.",
+  "moves": [
+    {
+      "id": "p_fLovjqMBWWK9vKQnATR",
+      "name": "Defense Curl",
+      "description": "If you have a Defense Curl card in your discard pile, you may play it on this Pokemon. If you do, remove it from the game.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "QwYDiJE2ntF6scR2KZwY2",
+      "name": "Headlong Rush",
+      "description": "If this attack KO's the Defending Pokémon, this Pokémon does damage to itself equal to the excess damage.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "id": "0-ghsorCAJXwCMaj3S6kj",
+          "amount": 1,
+          "typeId": "6"
+        },
+        {
+          "id": "-xfHcbeJDyj0fxFgcXNOS",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

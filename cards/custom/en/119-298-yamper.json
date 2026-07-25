@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "1",
+  "weaknessTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Yamper",
+  "hitpoints": "70",
+  "dexStats": "NO. 835  Puppy Pokemon  HT: 1'00\"  WT: 29.8 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "119",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It chases anything round that moves, including my Poké Balls and, regrettably, my wheelbarrow.",
+  "moves": [
+    {
+      "id": "aFMpgIL5lpJ8rzTt34_zE",
+      "name": "Thunder Shock",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed. If tails, this Pokemon does 20 damage to itself.",
+      "order": 0,
+      "isAbility": false,
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "id": "TTk6p2OR9EBIRyZnKOjw6",
+          "amount": 1,
+          "typeId": "4"
+        }
+      ]
+    },
+    {
+      "id": "kAh-87PefX7yIwWwy0kOo",
+      "name": "Puppy Pile",
+      "description": "This attack does 10 damage, plus damage equal to the damage dealt by the last Puppy Pile attack this Battle Phase.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "10",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "Rx3k_eRXEX6jKZjhIJ51X",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

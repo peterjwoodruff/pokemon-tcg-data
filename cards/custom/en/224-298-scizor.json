@@ -1,0 +1,55 @@
+{
+  "name": "Scizor",
+  "backgroundColor": "white",
+  "cardNumber": "224",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 110,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 0,
+  "prevolveName": "Scyther",
+  "dexStats": "NO. 212  Pincer Pokemon  HT: 5'11\"  WT: 260.1 lbs.",
+  "dexEntry": "It polishes its claws with obsessive care, ensuring every strike is both lethal and well-presented.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Dodge",
+      "description": "If you have a Dodge card in your discard pile, you may play it on this Pokemon. If you do, remove it from the game.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "X-Scissor",
+      "description": "Flip a coin. If heads, this attack does 40 more damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 8,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 1
+}

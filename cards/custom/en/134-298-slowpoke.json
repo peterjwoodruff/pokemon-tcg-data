@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "1",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Slowpoke",
+  "hitpoints": "60",
+  "dexStats": "NO. 079  Dopey Pokemon  HT: 3'11\"  WT: 79.4 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 4,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "134",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "I once asked it a question; it began nodding thoughtfully the next morning.",
+  "moves": [
+    {
+      "id": "6ejvHOycJVKjSaJpRulBs",
+      "name": "Growl",
+      "description": "The Defending Pokemon gets -1 Atk, plus an additional -1 Atk for each time this Pokemon has evolved.",
+      "order": 0,
+      "isAbility": false,
+      "damageAmount": "Atk-",
+      "energyCost": []
+    },
+    {
+      "id": "R1BK5eN9cWPewfDyY5H-r",
+      "name": "Protect",
+      "description": "Choose an Active Pokémon. Prevent damage and effects of the next attack on that Pokémon during this Battle Phase. __(The attacking Pokémon still pays any costs associated with that attack.)__",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "JGDRHG-JOWHQfwldIF1PA",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

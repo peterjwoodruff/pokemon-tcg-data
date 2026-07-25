@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Tyranitar",
+  "hitpoints": "150",
+  "prevolveName": "Pupitar",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "191",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Every step it takes subtly remodels the landscape—cliffs chip, boulders crack, and my stress rises.",
+  "moves": [
+    {
+      "id": "9R_rxpGJKiH2dPntU2_ic",
+      "name": "Dark Aura",
+      "description": "Pokémon on your team do 20 additional damage if that Pokémon has a Basic [D] Energy attached.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "tFnAxnEkSokBtCVaVP3s1",
+      "name": "Dark Pulse",
+      "description": "If the Defending Pokemon already has any damage on it, this attack does 50 more damage.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "50+",
+      "energyCost": [
+        {
+          "id": "v2Dqa8TVFL-FI4ooJpPcx",
+          "amount": 1,
+          "typeId": "7"
+        },
+        {
+          "id": "e7weHD_mPhWqg8dU7AlTP",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

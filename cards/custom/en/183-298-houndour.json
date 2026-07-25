@@ -1,0 +1,56 @@
+{
+  "name": "Houndour",
+  "backgroundColor": "white",
+  "cardNumber": "183",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 228  Dark Pokemon  HT: 2'00\"  WT: 23.8 lbs.",
+  "dexEntry": "Communicates in sharp barks and smoky growls; I am slowly learning the difference between ‘danger’ and ‘snack.’",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Ember",
+      "description": "You may discard any number of Basic [R] Energy from this Pokemon. If you do, this attack does 20 more damage for each discarded energy.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Growl",
+      "description": "The Defending Pokemon gets -1 Atk, plus an additional -1 Atk for each time this Pokemon has evolved.",
+      "damageAmount": "Atk-",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 5
+}

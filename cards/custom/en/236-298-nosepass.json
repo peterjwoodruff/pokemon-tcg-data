@@ -1,0 +1,56 @@
+{
+  "name": "Nosepass",
+  "backgroundColor": "white",
+  "cardNumber": "236",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 299  Compass Pokemon  HT: 3'03\"  WT: 213.8 lbs.",
+  "dexEntry": "If I gently rotate it, it slowly turns back with extreme stubbornness.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Harden",
+      "description": "This Pokemon gets +1 Def, plus an additional +1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def+",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Thunder Shock",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed. If tails, this Pokemon does 20 damage to itself.",
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 4
+}

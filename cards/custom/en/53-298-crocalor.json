@@ -1,0 +1,50 @@
+{
+  "name": "Crocalor",
+  "backgroundColor": "white",
+  "cardNumber": "53",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Fuecoco",
+  "dexStats": "NO. 910  Fire Croc Pokemon  HT: 3'03\"  WT: 67.5 lbs.",
+  "dexEntry": "It waddles around camp singing off-key, accidentally roasting any snack that dares come within tail range.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Flamethrower",
+      "description": "You may discard any number of Basic [R] Energy from this Pokemon. If you do, this attack does 40 more damage for each discarded energy.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

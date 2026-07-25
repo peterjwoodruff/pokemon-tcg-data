@@ -1,0 +1,50 @@
+{
+  "name": "Piloswine",
+  "backgroundColor": "white",
+  "cardNumber": "76",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Swinub",
+  "dexStats": "NO. 221  Swine Pokemon  HT: 3'07\"  WT: 123.0 lbs.",
+  "dexEntry": "When it shakes snow out of its fur, anyone within three meters receives an unsolicited blizzard.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Earthquake",
+      "description": "This attack does 50 damage to each other Active Pokemon (including yours).",
+      "damageAmount": "50x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

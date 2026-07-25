@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "11",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Bibarel",
+  "hitpoints": "110",
+  "prevolveName": "Bidoof",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "248",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It slaps its tail on the water to warn others, but sometimes I think it just enjoys the noise.",
+  "moves": [
+    {
+      "id": "7EGx5OOOSuNNVos1XhEj3",
+      "name": "Dam Engineer",
+      "description": "Once during your turn, you may discard a card from your hand. If you do, a Player of your choice can choose to find a Basic [W] Energy and attach it to one of their Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "0haAK3CtxorhwCC709sxA",
+      "name": "Logjam",
+      "description": "The Defending Pokémon cannot retreat during your opponent's next turn.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "F3AdkQl8ZexnJVlF20Gju",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

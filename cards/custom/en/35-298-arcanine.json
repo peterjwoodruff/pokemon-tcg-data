@@ -1,0 +1,59 @@
+{
+  "name": "Arcanine",
+  "backgroundColor": "white",
+  "cardNumber": "35",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Growlithe",
+  "dexStats": "NO. 059  Legendary Pokemon  HT: 6'03\"  WT: 341.7 lbs.",
+  "dexEntry": "Locals tell legends of it racing the wind; I tell legends of it racing directly through my carefully placed field equipment.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Flash Fire",
+      "description": "Once during your turn, you may return up to 2 Basic [R] Energy cards from your discard pile to your hand.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Flamethrower",
+      "description": "You may discard any number of Basic [R] Energy from this Pokemon. If you do, this attack does 40 more damage for each discarded energy.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

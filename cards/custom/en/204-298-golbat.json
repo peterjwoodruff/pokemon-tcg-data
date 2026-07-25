@@ -1,0 +1,46 @@
+{
+  "name": "Golbat",
+  "backgroundColor": "white",
+  "cardNumber": "204",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 90,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Zubat",
+  "dexStats": "NO. 042  Bat Pokemon  HT: 5'03\"  WT: 121.3 lbs.",
+  "dexEntry": "It drapes upside-down from cavern ceilings, dropping down only when something juicy walks by.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Wing Attack",
+      "description": "If the Defending Pokemon is [F] or [G] type, this attack does 40 additional damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "1",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Growlithe",
+  "hitpoints": "60",
+  "dexStats": "NO. 058  Puppy Pokemon  HT: 2'04\"  WT: 41.9 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "34",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It patrols the edge of camp with heroic fervor, bravely barking at leaves, shadows, and occasionally its own reflection.",
+  "moves": [
+    {
+      "id": "F6OFnF1OY8QI-zGHvFjrz",
+      "name": "Ember",
+      "description": "You may discard any number of Basic [R] Energy from this Pokemon. If you do, this attack does 20 more damage for each discarded energy.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "id": "R7khRrk58dSXpHAMYKLVq",
+          "amount": 1,
+          "typeId": "2"
+        }
+      ]
+    },
+    {
+      "id": "7aOdt1wN7UlqXpuJVFz6h",
+      "name": "Puppy Pile",
+      "description": "This attack does 10 damage, plus damage equal to the damage dealt by the last Puppy Pile attack this Battle Phase.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "10",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "MEiJINXkKuU6EOYVDHZNs",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

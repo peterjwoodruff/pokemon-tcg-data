@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Annihilape",
+  "hitpoints": "120",
+  "prevolveName": "Primeape",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "177",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The chains of spectral energy around its arms twitch when it remembers old grudges.",
+  "moves": [
+    {
+      "id": "d9G_UK1ht8RKdnLeg-5Bc",
+      "name": "Primal Rage",
+      "description": "Whenever this Pokemon is damaged by an attack, it gets +1 Atk and -1 Def.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "p2y87cDPWxaCXOLdAZPAL",
+      "name": "Rage Fist",
+      "description": "If this Pokémon was damaged by an attack during this Battle Phase, this attack does 50 more damage.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "Ytwc99KePcNxpesBaZAZ9",
+          "amount": 1,
+          "typeId": "6"
+        },
+        {
+          "id": "L90uchTm46OOJ6gjWJJHx",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

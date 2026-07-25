@@ -1,0 +1,56 @@
+{
+  "name": "Dunsparce",
+  "backgroundColor": "white",
+  "cardNumber": "239",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 206  Land Snake Pokemon  HT: 4'11\"  WT: 30.9 lbs.",
+  "dexEntry": "Scoots through the soil with a contented buzz, popping up in places I was sure I had just mapped.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Tail Whip",
+      "description": "The Defending Pokemon gets -1 Def, plus an additional -1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def-",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Spiral Rush",
+      "description": "Flip a coin. If tails, this Pokemon does 10 damage to itself.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

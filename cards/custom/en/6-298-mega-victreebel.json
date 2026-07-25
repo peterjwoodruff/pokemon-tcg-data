@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Victreebel",
+  "hitpoints": "130",
+  "prevolveName": "Weepinbell",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "6",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "This specimen hops along the ground like a wobbling beanbag, quietly testing what will fit inside its mouth.",
+  "moves": [
+    {
+      "id": "FSimqSAcaweFsgn02OAFt",
+      "name": "Mega Flytrap",
+      "description": "When one of your Opponent's Pokémon is KO'd, if that Pokémon was Poisoned, draw 3 cards.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "bkPPwUm9V2AA3IadOojZd",
+      "name": "Digestive Acid",
+      "description": "If the Defending Pokémon is Poisoned, heal 40 damage from this Pokémon. It is now Poisoned.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "4Za3qsgTFYP-xxLGVTYVd",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "s0uFfrmXXl7LHKJ5mtzCp",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Tangela",
+  "backgroundColor": "white",
+  "cardNumber": "8",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 114  Vine Pokemon  HT: 3'03\"  WT: 77.2 lbs.",
+  "dexEntry": "Refuses to show its true body; every time I peek, it just offers another curious, wiggling vine.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Baton Pass",
+      "description": "Switch this Pokemon with 1 of your Benched Pokemon. The new Active Pokemon gets +1 Def and +1 Atk.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Wrap",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

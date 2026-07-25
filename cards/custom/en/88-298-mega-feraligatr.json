@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Feraligatr",
+  "hitpoints": "150",
+  "prevolveName": "Croconaw",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "88",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its thunderous bellow sends flocks of Wingull scattering before it even reaches the water.",
+  "moves": [
+    {
+      "id": "zvQ9FzyNkvqBrcqUM-ZkE",
+      "name": "Low Tide",
+      "description": "Once during your turn, you may shuffle all Basic [W] Energy cards from your discard pile into your deck. For each of those cards, heal 10 damage from each Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "ONopKeO6M6-_FHZ4hTwRs",
+      "name": "Chomp",
+      "description": "This Pokémon cannot use this attack during the next Battle Phase.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "id": "2mr3cwJyeaRyOeqdWkOWp",
+          "amount": 3,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

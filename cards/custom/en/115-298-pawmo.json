@@ -1,0 +1,50 @@
+{
+  "name": "Pawmo",
+  "backgroundColor": "white",
+  "cardNumber": "115",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Pawmi",
+  "dexStats": "NO. 922  Mouse Pokemon  HT: 1'04\"  WT: 14.3 lbs.",
+  "dexEntry": "Longer limbs, same bad idea: it now reaches higher shelves and zaps more important equipment.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Volt Tackle",
+      "description": "This Pokemon does 10 damage to itself for each non-Basic [L] Energy attached to it.",
+      "damageAmount": "50",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

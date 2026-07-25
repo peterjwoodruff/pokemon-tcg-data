@@ -1,0 +1,56 @@
+{
+  "name": "Fuecoco",
+  "backgroundColor": "white",
+  "cardNumber": "52",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 909  Fire Croc Pokemon  HT: 1'04\"  WT: 21.6 lbs.",
+  "dexEntry": "It hums tunelessly while letting tiny embers drift from its jaws; I suspect it believes this is singing.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Heat Up",
+      "description": "Find a Basic [R] Energy card and attach it to 1 of your Pokemon.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Lick",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed.",
+      "damageAmount": "10",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

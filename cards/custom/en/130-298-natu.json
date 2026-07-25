@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "1",
+  "weaknessTypeId": "4",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Natu",
+  "hitpoints": "40",
+  "dexStats": "NO. 177  Tiny Bird Pokemon  HT: 0'08\"  WT: 4.4 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "130",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "If I approach from the left, it hops once; from the right, twice—I suspect I’m part of an experiment.",
+  "moves": [
+    {
+      "id": "r8KhtfYOUiyWuZegllW0c",
+      "name": "Confusion",
+      "description": "Flip a coin. If heads, the Defending Pokemon gets -1 Atk.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "id": "m_ItBG0FJX6gyx0rB_Mko",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    },
+    {
+      "id": "_OlNZsr8LoxyoIsT2klIL",
+      "name": "Protect",
+      "description": "Choose an Active Pokémon. Prevent damage and effects of the next attack on that Pokémon during this Battle Phase. __(The attacking Pokémon still pays any costs associated with that attack.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "ZB1fdYxWy6SOuJP6K6z5o",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

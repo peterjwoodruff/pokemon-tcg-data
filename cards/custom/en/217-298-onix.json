@@ -1,0 +1,56 @@
+{
+  "name": "Onix",
+  "backgroundColor": "white",
+  "cardNumber": "217",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 4,
+  "prevolveName": "",
+  "dexStats": "NO. 095  Rock Snake Pokemon  HT: 28'10\"  WT: 463.0 lbs.",
+  "dexEntry": "Burrows under my tent some nights, shifting the ground just enough to roll me into the corner.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Rock Slide",
+      "description": "This attack does 10 damage to each of your opponent's Active Pokemon. This attack does 10 more damage for each time this Pokemon has evolved.",
+      "damageAmount": "10x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Harden",
+      "description": "This Pokemon gets +1 Def, plus an additional +1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def+",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 4
+}

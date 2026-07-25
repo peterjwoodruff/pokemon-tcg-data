@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Walrein",
+  "hitpoints": "140",
+  "prevolveName": "Sealeo",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "94",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it bellows, the entire shoreline shudders; even Gyarados think twice about interrupting.",
+  "moves": [
+    {
+      "id": "x3IB3xNH-IqAictrz9NBD",
+      "name": "Snowdrift",
+      "description": "At the start of your turn, if any of your Opponent's Active Pokémon are Frozen, you may draw a card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "EtgOx7UAeAC7qhQA0NEOZ",
+      "name": "Hail Storm",
+      "description": "This attack does 40 damage to each of your Opponent's Active Pokémon. Flip a coin for each of those Pokémon. If heads, that Pokémon is Frozen.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "ev3XIfAPJN27IuwXexyOZ",
+          "amount": 2,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "6",
+  "resistanceTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Electivire",
+  "hitpoints": "110",
+  "prevolveName": "Electabuzz",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "111",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It treats voltage like caffeine—lethargic when low, terrifyingly enthusiastic when full.",
+  "moves": [
+    {
+      "id": "SKP9bdD9rUgiG2GzY9PeE",
+      "name": "Lightning Conduit",
+      "description": "Once during your turn, you may find a Basic [L] Energy card from the top 8 cards of your deck and attach it to your Pokémon in any way you like.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "wJOnpaew3Wu8caqeG2KRg",
+      "name": "Volt Crash",
+      "description": "This Pokémon does 40 damage to itself.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "id": "wwh-4MY5L9M7W8lGPwUTx",
+          "amount": 2,
+          "typeId": "4"
+        }
+      ]
+    }
+  ]
+}

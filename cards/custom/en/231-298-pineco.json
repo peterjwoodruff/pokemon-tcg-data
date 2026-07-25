@@ -1,0 +1,60 @@
+{
+  "name": "Pineco",
+  "backgroundColor": "white",
+  "cardNumber": "231",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 204  Bagworm Pokemon  HT: 2'00\"  WT: 15.9 lbs.",
+  "dexEntry": "It hangs from branches like a nervous grenade, dropping at the slightest disturbance.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Harden",
+      "description": "This Pokemon gets +1 Def, plus an additional +1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def+",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Pin Missile",
+      "description": "Flip 3 coins. This attack does 20 damage for each heads.",
+      "damageAmount": "20x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

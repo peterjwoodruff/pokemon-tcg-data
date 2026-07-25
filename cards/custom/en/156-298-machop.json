@@ -1,0 +1,56 @@
+{
+  "name": "Machop",
+  "backgroundColor": "white",
+  "cardNumber": "156",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 066  Superpower Pokemon  HT: 2'07\"  WT: 43.0 lbs.",
+  "dexEntry": "Every muscle flex is followed by a proud glance at its own reflection in my tablet screen.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Choke Hold",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Asleep.",
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Focus Energy",
+      "description": "This Pokemon gets +1 Atk, plus an additional +1 Atk for each time this Pokemon has evolved.",
+      "damageAmount": "Atk+",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 5,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

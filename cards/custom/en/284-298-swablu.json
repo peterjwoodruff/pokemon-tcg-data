@@ -1,0 +1,56 @@
+{
+  "name": "Swablu",
+  "backgroundColor": "white",
+  "cardNumber": "284",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 333  Cotton Bird Pokemon  HT: 1'04\"  WT: 2.6 lbs.",
+  "dexEntry": "It gathers bits of fluff and thread to build nests that look like tiny storm clouds.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Sing",
+      "description": "Put 2 Sleep counters on the Defending Pokemon",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Cloud Lance",
+      "description": "This Pokemon gets +1 Def.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 8
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 6
+}

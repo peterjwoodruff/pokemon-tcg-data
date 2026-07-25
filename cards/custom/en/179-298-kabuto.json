@@ -1,0 +1,56 @@
+{
+  "name": "Kabuto",
+  "backgroundColor": "white",
+  "cardNumber": "179",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 140  Shellfish Pokemon  HT: 1'08\"  WT: 25.4 lbs.",
+  "dexEntry": "It scrapes algae off rocks with focused dedication, just happy to be part of the ecosystem again.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Swords Dance",
+      "description": "This Pokemon gets +2 Atk.",
+      "damageAmount": "Atk+",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Rock Slide",
+      "description": "This attack does 10 damage to each of your opponent's Active Pokemon. This attack does 10 more damage for each time this Pokemon has evolved.",
+      "damageAmount": "10x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 4
+}

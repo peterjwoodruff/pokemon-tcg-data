@@ -1,0 +1,63 @@
+{
+  "name": "Forretress",
+  "backgroundColor": "white",
+  "cardNumber": "233",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "Pineco",
+  "dexStats": "NO. 205  Bagworm Pokemon  HT: 3'11\"  WT: 277.3 lbs.",
+  "dexEntry": "Its shell is an armored capsule that reveals nothing but the occasional glowing eye.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Iron Defense",
+      "description": "Once during your turn, this Pokemon gets +1 Def.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Spike Scatter",
+      "description": "Add 2 Poison counters to the Defending Pokemon.",
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        },
+        {
+          "amount": 1,
+          "typeId": 8
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 8,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 1
+}

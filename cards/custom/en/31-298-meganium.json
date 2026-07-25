@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Meganium",
+  "hitpoints": "130",
+  "prevolveName": "Bayleef",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "31",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it stands in the middle of a field, wilted flowers slowly revive around it like they’ve just remembered how to live.",
+  "moves": [
+    {
+      "id": "YdS8lm_XhuMimuqu71Qot",
+      "name": "Regrowth",
+      "description": "Once during your turn, you may shuffle a Basic [G] Energy card from your discard into your deck. If you do, draw a card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "a0c-qfzlmxARvpJmmPOsj",
+      "name": "Mega Bloom",
+      "description": "Remove all Special Conditions from each of Active Pokémon on your team.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "id": "l49beLWNl44it-7Xdp7p_",
+          "amount": 2,
+          "typeId": "1"
+        },
+        {
+          "id": "qajVPo7isr5mzosCKnuyT",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

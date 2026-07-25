@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Magmortar",
+  "hitpoints": "110",
+  "prevolveName": "Magmar",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "45",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It cheerfully volunteers to ‘help’ with cooking; so far it has incinerated two kettles and a perfectly innocent stew.",
+  "moves": [
+    {
+      "id": "hTz303wyrMeFuN-MhUq0G",
+      "name": "Volcanic Growth",
+      "description": "Once during your turn, you may find a Basic [R] Energy card from the top 8 cards of your deck and attach it to your Pokémon in any way you like.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "CwIp5G02E8-jRGSzbX1VU",
+      "name": "Fireball Bazooka",
+      "description": "",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "90",
+      "energyCost": [
+        {
+          "id": "zRUz8CADgZ8FUyT03eWxp",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "Q7Ws6zh3yc1Von5xGTmR_",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

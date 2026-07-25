@@ -1,0 +1,63 @@
+{
+  "name": "Alolan Marowak",
+  "backgroundColor": "white",
+  "cardNumber": "172",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 110,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Cubone",
+  "dexStats": "NO. 105  Bone Keeper Pokemon  HT: 3'03\"  WT: 75.0 lbs.",
+  "dexEntry": "It twirls its bone in complex patterns, flames licking along the arc without burning it.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Spirit Burn",
+      "description": "Whenever your opponent attaches an Energy card to their Pokemon, besides the first Energy per turn, put 2 damage counters on that Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Flaming Bone",
+      "description": "The Defending Pokemon is Burned.",
+      "damageAmount": "80",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 6
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

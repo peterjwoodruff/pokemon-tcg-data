@@ -1,0 +1,55 @@
+{
+  "name": "Victreebel",
+  "backgroundColor": "white",
+  "cardNumber": "5",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 120,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Weepinbell",
+  "dexStats": "NO. 071  Flycatcher Pokemon  HT: 5'07\"  WT: 34.2 lbs.",
+  "dexEntry": "I marked a safe perimeter around its pot; anything crossing the line disappears with a cheerful gurgle.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Toxic Overgrowth",
+      "description": "During Pokemon Checkup, put 2 additional damage counters on each of your opponent's Pokemon for each Poison counter on it.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Seed Bomb",
+      "description": "If the Defending Pokemon is Poisoned, this attack does 60 more damage.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

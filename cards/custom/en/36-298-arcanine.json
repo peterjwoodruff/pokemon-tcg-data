@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Arcanine",
+  "hitpoints": "110",
+  "prevolveName": "Growlithe",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "36",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Despite its regal demeanor, it will still roll on its back for belly rubs like an overgrown Lillipup.",
+  "moves": [
+    {
+      "id": "SRX_gaP-tCYKKN31Lj_5E",
+      "name": "Call the Pack",
+      "description": "When this Pokémon attacks, you and your teammates may discard any number of Basic [R] Energy cards. The attack does an additional 40 damage for each Energy discarded this way.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "_co85FPezAQbN9LcjHXDk",
+      "name": "Extreme Speed",
+      "description": "If you played a Supporter card during your last turn, you may declare this attack at the start of battle. If you do, this Pokémon attacks first. __(In Raids, this Pokémon can attack first, even if it is not the first in order for the Battle Phase.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "cPfMECDgQ-ihhxYC-5XcP",
+          "amount": 1,
+          "typeId": "2"
+        }
+      ]
+    }
+  ]
+}

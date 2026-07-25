@@ -1,0 +1,59 @@
+{
+  "name": "Crobat",
+  "backgroundColor": "white",
+  "cardNumber": "205",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 130,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Golbat",
+  "dexStats": "NO. 169  Bat Pokemon  HT: 5'11\"  WT: 165.3 lbs.",
+  "dexEntry": "It patrols the night like a silent, fanged guardian… who occasionally divebombs my lantern on a dare.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Blood Scent",
+      "description": "Once during your turn, if an opponent 's Active Pokemon is Poisoned, you may draw a card.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Cross Poison",
+      "description": "Add 2 Poison counters to the Defending Pokemon.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 6
+}

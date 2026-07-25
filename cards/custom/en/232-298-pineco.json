@@ -1,0 +1,65 @@
+{
+  "name": "Pineco",
+  "backgroundColor": "white",
+  "cardNumber": "232",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 204  Bagworm Pokemon  HT: 2'00\"  WT: 15.9 lbs.",
+  "dexEntry": "I’ve learned to whisper in its presence; it has not learned not to startle explosively.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Bug Buzz",
+      "description": "If the Defending Pokemon is [P] or [D] type, this attack does 40 more damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Self-Destruct",
+      "description": "Deal damage to each Active Pokemon equal to this Pokemon's remaining HP. This damage cannot be prevented.",
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

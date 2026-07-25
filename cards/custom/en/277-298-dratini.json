@@ -1,0 +1,56 @@
+{
+  "name": "Dratini",
+  "backgroundColor": "white",
+  "cardNumber": "277",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 0,
+  "weaknessModifier": "",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 147  Dragon Pokemon  HT: 5'11\"  WT: 7.3 lbs.",
+  "dexEntry": "It slips through water like a living ribbon, barely disturbing the surface.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Twister",
+      "description": "This attack does 20 damage to each of your opponent's Active Pokemon. You must use a Basic Energy to pay for this attack's cost.",
+      "damageAmount": "20x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Dragon Dance",
+      "description": "This Pokemon gets +1 Atk and +1 Def.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 10,
+  "weaknessTypeId": 0,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

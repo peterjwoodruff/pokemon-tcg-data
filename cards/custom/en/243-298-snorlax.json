@@ -1,0 +1,65 @@
+{
+  "name": "Snorlax",
+  "backgroundColor": "white",
+  "cardNumber": "243",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 140,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 4,
+  "prevolveName": "",
+  "dexStats": "NO. 143  Sleeping Pokemon  HT: 6'11\"  WT: 1014.1 lbs.",
+  "dexEntry": "It sleeps wherever it pleases, and the world reroutes itself accordingly.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Snooze",
+      "description": "Once during your turn, you may heal 20 damage from this Pokemon and draw a card. If you do, discard a card from your hand. Then, this Pokemon gets 2 Sleep counters.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Roll Over",
+      "description": "",
+      "damageAmount": "10",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    },
+    {
+      "id": "003",
+      "type": "default",
+      "name": "Snore",
+      "description": "You can use this attack even if this Pokemon is Asleep. If this Pokemon is not Asleep, this attack does nothing. This attack does 20 more damage for each Sleep counter on this Pokemon.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 3,
+          "typeId": 11
+        }
+      ],
+      "order": 3,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

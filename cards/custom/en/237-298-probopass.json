@@ -1,0 +1,59 @@
+{
+  "name": "Probopass",
+  "backgroundColor": "white",
+  "cardNumber": "237",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 110,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Nosepass",
+  "dexStats": "NO. 476  Compass Pokemon  HT: 4'07\"  WT: 749.6 lbs.",
+  "dexEntry": "Small magnetic ‘mustache’ units orbit it like fussy little satellites.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "True North",
+      "description": "Your opponent's Pokemon cannot leave the Active spot.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Magnetic Storm",
+      "description": "If this Pokemon has a Tool equipped, this attack does 50 more damage.",
+      "damageAmount": "30+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 8
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 8,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

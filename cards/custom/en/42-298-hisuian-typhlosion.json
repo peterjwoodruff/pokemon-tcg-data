@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Hisuian Typhlosion",
+  "hitpoints": "130",
+  "prevolveName": "Quilava",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "42",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The purple flames around its neck flicker in eerie, ghostlike patterns, as if something is staring back from inside them.",
+  "moves": [
+    {
+      "id": "jzWkMMjz0wc5mDN4C6H1d",
+      "name": "Blazing Spirit",
+      "description": "If you played a Supporter during your last turn, attacks from [R] and [P] Pokémon on your team do 20 additional damage this Battle Phase.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "d324vrcllIMujnfyxRKl4",
+      "name": "Infernal Parade",
+      "description": "The Defending Pokemon is now Burned and Confused.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "80",
+      "energyCost": [
+        {
+          "id": "hZehpm5G3_wR-ibu5f5GR",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "xroCjAO8GAr3M8qW53oDK",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

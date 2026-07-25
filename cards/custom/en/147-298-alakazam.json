@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Alakazam",
+  "hitpoints": "120",
+  "prevolveName": "Kadabra",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "147",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its eyes carry the look of someone who has done all the homework and rewritten the curriculum.",
+  "moves": [
+    {
+      "id": "Xsqq2OZLiuKQwo-oATic7",
+      "name": "Reflective Barrier",
+      "description": "When this Pokémon evolves, Active Pokémon on your team get +6 Def until the start of your next turn.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "07YPduQudGArEMwRS51yC",
+      "name": "Psychic",
+      "description": "The Defending Pokemon gets -2 Atk.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "5qmDnhhYD_mZX6OVhq40a",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Bayleef",
+  "backgroundColor": "white",
+  "cardNumber": "30",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Chikorita",
+  "dexStats": "NO. 153  Leaf Pokemon  HT: 3'11\"  WT: 34.8 lbs.",
+  "dexEntry": "It keeps nudging me toward sunny spots, as if I too am a stubborn plant in need of proper light.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Dazzling Gleam",
+      "description": "If the Defending Pokemon is [D] or [N] type, this attack does 40 additional damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

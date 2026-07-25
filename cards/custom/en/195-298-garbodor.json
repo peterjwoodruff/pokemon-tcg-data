@@ -1,0 +1,55 @@
+{
+  "name": "Garbodor",
+  "backgroundColor": "white",
+  "cardNumber": "195",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 120,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Trubbish",
+  "dexStats": "NO. 569  Trash Heap Pokemon  HT: 6'03\"  WT: 236.6 lbs.",
+  "dexEntry": "Devours waste with gusto; the recycling center loves it, though my nose has filed several complaints.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Take Out the Trash",
+      "description": "Once during your turn, you may name a Pokemon. Find a card with that name and remove it from the game. For each card removed in this way, this Pokemon gets +1 Atk or +1 Def.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Trash Crash",
+      "description": "This attack does 10 more damage for each Trainer in your discard pile.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

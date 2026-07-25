@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Metagross",
+  "hitpoints": "130",
+  "prevolveName": "Metang",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "229",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Processes data faster than my entire lab; I suspect it silently corrects my equations for fun.",
+  "moves": [
+    {
+      "id": "1746ykQ75Rp6YO0U-k-QN",
+      "name": "Gravity Lock",
+      "description": "If this Pokémon has a Tool attached, the Retreat Cost of each of your opponent's Active Pokémon is [C][C][C] more. __(This affects the speed of those Pokémon as well.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "LY196EjzL5upd8P_D0zX8",
+      "name": "Meteor Mash",
+      "description": "If this Pokemon has any Basic [P] Energy attached, draw a card.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "Urpp-EOfoG1pFi71d3lKm",
+          "amount": 1,
+          "typeId": "8"
+        },
+        {
+          "id": "7p7IHd7G4OAMcby16lSwL",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

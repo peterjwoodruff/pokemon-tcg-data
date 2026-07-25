@@ -1,0 +1,56 @@
+{
+  "name": "Pidgey",
+  "backgroundColor": "white",
+  "cardNumber": "256",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 016  Tiny Bird Pokemon  HT: 1'00\"  WT: 4.0 lbs.",
+  "dexEntry": "It spends half the day grooming its feathers to a precise fluffiness.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Peck",
+      "description": "",
+      "damageAmount": "20",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Quick Attack",
+      "description": "You may declare this attack at the start of battle. If you do, this Pokemon attacks first.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 6
+}

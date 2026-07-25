@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "resistanceTypeId": "1",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Forretress",
+  "hitpoints": "110",
+  "prevolveName": "Pineco",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "234",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it opens just enough to fire projectiles, I’m reminded how wise it is to wear a helmet.",
+  "moves": [
+    {
+      "id": "6bdOO1YNKe4xJvVNsNyD9",
+      "name": "Toxic Spikes",
+      "description": "When one of your opponent's Pokémon attacks, if this Pokémon has a Basic [G] Energy attached, that Pokémon becomes Poisoned.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "l45nXzCKlMzFB8Gwali9h",
+      "name": "Iron Fortress",
+      "description": "This Pokémon gets +1 Def.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "80",
+      "energyCost": [
+        {
+          "id": "xz_Ck7EbbmJ1w22GqN_6E",
+          "amount": 1,
+          "typeId": "8"
+        },
+        {
+          "id": "VFJ1EzOGy17J1qKt87iDH",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Crobat",
+  "hitpoints": "120",
+  "prevolveName": "Golbat",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "206",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it perches, its wings wrap around it like a cape; very dramatic, very aware of it.",
+  "moves": [
+    {
+      "id": "imChm0eUvPHmTe_hViess",
+      "name": "Cave Swarm",
+      "description": "Your opponent's max hand size is equal to twice the number of players in the game. __(In a Raid, if the Boss would have more than 2 cards per player in hand, including Minion Attack cards, they randomly discard down to the max hand size.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "CI88O4Qefulu3Xhz9s64Z",
+      "name": "Leech Life",
+      "description": "Heal 40 damage from this Pokemon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "Vizc3HC1jHvlRhx3K3PMY",
+          "amount": 1,
+          "typeId": "7"
+        },
+        {
+          "id": "LqZzB4E1N8t19T5kCKIa-",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

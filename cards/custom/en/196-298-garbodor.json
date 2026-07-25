@@ -1,0 +1,59 @@
+{
+  "name": "Garbodor",
+  "backgroundColor": "white",
+  "cardNumber": "196",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 110,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Trubbish",
+  "dexStats": "NO. 569  Trash Heap Pokemon  HT: 6'03\"  WT: 236.6 lbs.",
+  "dexEntry": "Emits a smell that somehow grows on you; my colleagues insist this is not a scientific observation.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Junk",
+      "description": "Once during your turn, you may discard a Tool card attached to 1 of your opponent's Active Pokemon. If you do, put 2 damage counters on that Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Smash the Bin",
+      "description": "If you discarded a Tool card from one of your opponent's Active Pokemon using this Pokemon's Junk ability during your last turn, this attack does 60 more damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

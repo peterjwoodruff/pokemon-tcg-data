@@ -1,0 +1,59 @@
+{
+  "name": "Magnezone",
+  "backgroundColor": "white",
+  "cardNumber": "215",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 120,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 0,
+  "prevolveName": "Magneton",
+  "dexStats": "NO. 462  Magnet Area Pokemon  HT: 3'11\"  WT: 396.8 lbs.",
+  "dexEntry": "Locals mistake it for a UFO; it mistakes local satellite dishes for potential mates.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Magnetic Salvage",
+      "description": "Once during your turn, you may attach a Tool card from your discard to one of your Active Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Magnetic Storm",
+      "description": "If this Pokemon has a Tool equipped, this attack does 50 more damage.",
+      "damageAmount": "30+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 8
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 8,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mamoswine",
+  "hitpoints": "150",
+  "prevolveName": "Piloswine",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "78",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its tusks gleam with ancient ice layered over years of winters; the archeologist in me is jealous.",
+  "moves": [
+    {
+      "id": "x6TzE_V7q0yLG65D2QcJr",
+      "name": "Rescue Party",
+      "description": "Once per turn, you may remove a card in your hand from the game. If you do, return a Supporter card from your discard pile to your hand.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "fkQz5B-kSDqQ6TsCE68EA",
+      "name": "Whiteout",
+      "description": "At the end of this Battle Phase, switch all of your opponents Benched Pokémon with their Active Pokémon. __(In a Raid, the Boss's Pokémon can't switch.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "ggD_G6FSYnKjlsVT5tXog",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "tg41t1A7ShaJJjW3v7jB8",
+          "amount": 1,
+          "typeId": "6"
+        }
+      ]
+    }
+  ]
+}

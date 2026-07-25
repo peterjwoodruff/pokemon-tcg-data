@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Xatu",
+  "hitpoints": "100",
+  "prevolveName": "Natu",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "132",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Looking into its eyes feels like briefly remembering something you haven’t done yet.",
+  "moves": [
+    {
+      "id": "iSc4eZZl5zA72c_bH3R9b",
+      "name": "Ill Omen",
+      "description": "Once during your turn, look at the top 3 cards of your opponent's deck. Put any number of them on the bottom of their deck and the rest on top in any order. They may chose to shuffle. If they do, draw a card. __(In a Raid, they don't shuffle.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "OcyYA8z4cTAoZKTQa3Xb5",
+      "name": "Mind Seize",
+      "description": "Look at your opponent's hand. Choose 1 card in it. Your opponent shuffles that card into their deck. __(In a Raid, look at and choose from the Boss's cards.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "id": "IjhdbijkM5XSnJdDYRKgD",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "G56zngmQul4C8oUQyqnup",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

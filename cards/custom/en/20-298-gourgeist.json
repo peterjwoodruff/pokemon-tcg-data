@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Gourgeist",
+  "hitpoints": "110",
+  "prevolveName": "Pumpkaboo",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "20",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its shadow stretches farther than seems possible, often bending at angles the light never took.",
+  "moves": [
+    {
+      "id": "TZNCH7neBXxatXoBQsNJ8",
+      "name": "Trick-or-Treat",
+      "description": "When you or a teammate evolves a Pokémon, put 2 damage counters on each of your Opponent's Active Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "hFgfWycyQB2uaw9nJfM8-",
+      "name": "Light the Way",
+      "description": "You may remove a Pokémon card from your discard pile from the game. If you do, draw a card.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "pBqsGeFrQhWaiVkD34FCW",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "Kmb3pSXblTg6Ommn41D61",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

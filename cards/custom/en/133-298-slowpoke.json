@@ -1,0 +1,56 @@
+{
+  "name": "Slowpoke",
+  "backgroundColor": "white",
+  "cardNumber": "133",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 4,
+  "prevolveName": "",
+  "dexStats": "NO. 079  Dopey Pokemon  HT: 3'11\"  WT: 79.4 lbs.",
+  "dexEntry": "It watches the river drift by with such focus that I’m convinced it’s thinking very deep thoughts—or none at all.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Confusion",
+      "description": "Flip a coin. If heads, the Defending Pokemon gets -1 Atk.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Baton Pass",
+      "description": "Switch this Pokemon with 1 of your Benched Pokemon. The new Active Pokemon gets +1 Def and +1 Atk.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

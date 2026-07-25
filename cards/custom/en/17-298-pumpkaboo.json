@@ -1,0 +1,61 @@
+{
+  "name": "Pumpkaboo",
+  "backgroundColor": "white",
+  "cardNumber": "17",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 710  Pumpkin Pokemon  HT: 1'04\"  WT: 11.0 lbs.",
+  "dexEntry": "I caught it practicing jump scares on passing Rattata; it hid behind a rock and whispered ‘boo’ in the tiniest voice.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Leech Seed",
+      "description": "This attack does 20 more damage for each time this Pokemon has evolved. Heal damage from this Pokemon equal to half the damage dealt by this attack (rounded down).",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Confuse Ray",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Confused.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

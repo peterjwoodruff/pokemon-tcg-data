@@ -1,0 +1,56 @@
+{
+  "name": "Wiglett",
+  "backgroundColor": "white",
+  "cardNumber": "70",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 960  Garden Eel Pokemon  HT: 3'11\"  WT: 4.0 lbs.",
+  "dexEntry": "Its body stretches farther than I’m comfortable measuring; we stopped when the tape ran out and it hadn’t.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Tackle",
+      "description": "",
+      "damageAmount": "20",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Mud-Slap",
+      "description": "The Defending Pokemon gets -1 Def, plus an additional -1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

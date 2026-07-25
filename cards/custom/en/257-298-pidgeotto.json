@@ -1,0 +1,50 @@
+{
+  "name": "Pidgeotto",
+  "backgroundColor": "white",
+  "cardNumber": "257",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 0,
+  "prevolveName": "Pidgey",
+  "dexStats": "NO. 017  Bird Pokemon  HT: 3'07\"  WT: 66.1 lbs.",
+  "dexEntry": "When it dives, the wind whistles around its wings before you even see the blur.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Steel Wing",
+      "description": "This Pokemon gets +1 Def.",
+      "damageAmount": "50",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 8
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

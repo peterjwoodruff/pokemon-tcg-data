@@ -1,0 +1,56 @@
+{
+  "name": "Chikorita",
+  "backgroundColor": "white",
+  "cardNumber": "28",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 152  Leaf Pokemon  HT: 2'11\"  WT: 14.1 lbs.",
+  "dexEntry": "Whenever I kneel to take notes, it places the leaf over my head like a very earnest umbrella.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Growth",
+      "description": "Find a Basic [G] Energy card and attach it to 1 of your Pokemon.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "No Littering",
+      "description": "This attack does 10 damage for each Item and Tool card in the opponent's discard pile.",
+      "damageAmount": "10x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

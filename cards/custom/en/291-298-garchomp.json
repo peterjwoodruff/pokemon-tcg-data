@@ -1,0 +1,59 @@
+{
+  "name": "Garchomp",
+  "backgroundColor": "white",
+  "cardNumber": "291",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 150,
+  "illustrator": "",
+  "weaknessAmount": 0,
+  "weaknessModifier": "",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Gabite",
+  "dexStats": "NO. 445  Mach Pokemon  HT: 6'03\"  WT: 209.4 lbs.",
+  "dexEntry": "It emerges from the ground in a blur of claws and fins, then vanishes just as quickly.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Twin Currents",
+      "description": "Once per game, on your turn, you may discard a card. If you do, return all Defense Battle cards from your discard pile to your hand.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Tidal Lunge",
+      "description": "This attack does 40 additional damage for every Battle card played during the attack (including by your opponent).",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 3
+        },
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 10,
+  "weaknessTypeId": 0,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

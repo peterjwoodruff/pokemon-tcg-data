@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Blastoise",
+  "hitpoints": "150",
+  "prevolveName": "Wartortle",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "68",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The central cannon tracks targets with eerie precision; my coffee cup has never felt so threatened.",
+  "moves": [
+    {
+      "id": "t0hocC81SqLDk_OdHP8Wb",
+      "name": "Trainer Connection",
+      "description": "Whenever you play a Supporter, heal 30 damage from an Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "gFFkmSQMSVgVY7jYmLnTG",
+      "name": "Tidal Wave",
+      "description": "This attack does 50 damage to each of your Opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "50",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "zAhP33v-mOiVk69AeENa4",
+          "amount": 2,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

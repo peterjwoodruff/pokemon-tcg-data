@@ -1,0 +1,55 @@
+{
+  "name": "Mega Pidgeot",
+  "backgroundColor": "white",
+  "cardNumber": "260",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 140,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 0,
+  "prevolveName": "Pidgeotto",
+  "dexStats": "NO. 018  Bird Pokemon  HT: 7'03\"  WT: 111.3 lbs.",
+  "dexEntry": "Gusts from its wings flatten tall grass, creating perfect circles that conspiracy theorists will love.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Fly",
+      "description": "Once during your turn, you may switch one of your Active Pokemon with one of your Benched Pokemon. If you do, draw a card.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Whirlwind",
+      "description": "Your opponent switches the Defending Pokemon with one of their Benched Pokemon.",
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "amount": 3,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 6
+}

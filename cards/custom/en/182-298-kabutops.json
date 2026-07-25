@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Kabutops",
+  "hitpoints": "110",
+  "prevolveName": "Kabuto",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "182",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It sharpens its scythes on cliff faces, leaving long, sinister grooves as signatures.",
+  "moves": [
+    {
+      "id": "cKcqQxLPETRRmWCSEcbSU",
+      "name": "Lunge",
+      "description": "If you have a Lunge card in your discard pile, you may play it on this Pokemon. If you do, remove it from the game.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "CZzk-E7EVUqinil9KOHn3",
+      "name": "Slash",
+      "description": "",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "8CzrqTnJoUAV3sqORmV7K",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

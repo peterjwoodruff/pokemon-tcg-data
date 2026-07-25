@@ -1,0 +1,46 @@
+{
+  "name": "Electabuzz",
+  "backgroundColor": "white",
+  "cardNumber": "110",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 125  Electric Pokemon  HT: 3'07\"  WT: 66.1 lbs.",
+  "dexEntry": "Small electronics either die or become strangely overclocked after it pokes them with a curious claw.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Counter Punch",
+      "description": "If this Pokemon was damaged by an attack during the last Battle phase, this attack does 30 more damage.",
+      "damageAmount": "10+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 8
+}

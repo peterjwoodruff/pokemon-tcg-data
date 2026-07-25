@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Gengar",
+  "hitpoints": "120",
+  "prevolveName": "Haunter",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "128",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Ambient temperature drops whenever it appears, as though the room is suddenly unsure we should be here.",
+  "moves": [
+    {
+      "id": "pehCpxmBRIh2CKEpb4Bo6",
+      "name": "Spooky Fun",
+      "description": "When your opponent plays a Supporter, draw a card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "xNvA__zIDtduRH9jvDR-Q",
+      "name": "Poltergeist",
+      "description": "Look at your opponent's hand. This attack does 50 damage for every Supporter card in their hand. __(In a Raid, look at the remaining Boss cards and do 50 damage for each Supporter.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "50",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "ykSltNQXkGb1s7QSbYeiV",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "7ITkds4BPYMlVKgGbwIYv",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

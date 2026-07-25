@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "resistanceTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Houndoom",
+  "hitpoints": "110",
+  "prevolveName": "Houndour",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "186",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The horns curve like forged blades, and flames leak from its jaws in a steady, sinister trickle.",
+  "moves": [
+    {
+      "id": "b2atOPBYN8__MRudek96_",
+      "name": "Lunge",
+      "description": "If you have a Lunge card in your discard pile, you may play it on this Pokemon. If you do, remove it from the game.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "TI-9bONcv_eW4QoQVOcvn",
+      "name": "Punish Greed",
+      "description": "If your opponent has 5 or more cards in their hand, or drew 5 or more cards this Battle Phase, this attack does 40 more damage and put 4 Burn counters on the Defending Pokémon. __(Drawn cards include Minion Attack cards.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60+",
+      "energyCost": [
+        {
+          "id": "xHYXvyoQ7tnmgclvdKfPc",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "VsPv724swB7HvQd70OTbk",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

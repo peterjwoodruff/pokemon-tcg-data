@@ -1,0 +1,55 @@
+{
+  "name": "Xatu",
+  "backgroundColor": "white",
+  "cardNumber": "131",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Natu",
+  "dexStats": "NO. 178  Mystic Pokemon  HT: 4'11\"  WT: 33.1 lbs.",
+  "dexEntry": "I caught it sketching patterns in the dirt that matched tomorrow’s cloud cover almost perfectly.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Prophecy",
+      "description": "Once during your turn, you may find a card from the top 3 cards of your deck. You may remove any number of the revealed cards from the game.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Omen Squawk",
+      "description": "",
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

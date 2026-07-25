@@ -1,0 +1,55 @@
+{
+  "name": "Feraligatr",
+  "backgroundColor": "white",
+  "cardNumber": "87",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 140,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Croconaw",
+  "dexStats": "NO. 160  Big Jaw Pokemon  HT: 7'07\"  WT: 195.8 lbs.",
+  "dexEntry": "During close observation I noted its claws can crush boulders; I also noted I prefer long-distance observation.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "High Tide",
+      "description": "Once during your turn, you may find any number of Basic [W] energy cards from the top 8 cards of your deck.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Tidal Wave",
+      "description": "This attack does 50 damage to each of your opponent's Active Pokemon.",
+      "damageAmount": "50x",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 3
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

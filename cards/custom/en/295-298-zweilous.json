@@ -1,0 +1,50 @@
+{
+  "name": "Zweilous",
+  "backgroundColor": "white",
+  "cardNumber": "295",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 0,
+  "weaknessModifier": "",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Deino",
+  "dexStats": "NO. 634  Hostile Pokemon  HT: 4'07\"  WT: 110.2 lbs.",
+  "dexEntry": "Two heads, zero consensus; they fight over food, direction, and occasionally which one likes me less.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Twin Fangs",
+      "description": "Flip 2 coins. This attack does 30 damage for each heads. If both are heads, your opponent puts one random card from their hand on the bottom of their deck.",
+      "damageAmount": "30x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        },
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 10,
+  "weaknessTypeId": 0,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

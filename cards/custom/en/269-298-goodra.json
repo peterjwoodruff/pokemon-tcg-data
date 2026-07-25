@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Goodra",
+  "hitpoints": "140",
+  "prevolveName": "Sliggoo",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "269",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It offers enormous, sticky hugs to friends and strangers alike; my coat has suffered greatly.",
+  "moves": [
+    {
+      "id": "kHcbNWrJYS2gAQ4p6f4WW",
+      "name": "Gooey Terrain",
+      "description": "Once per game, during your turn, you may put 3 Poison counters on each of your Opponent's Active Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "c1xqnrVa-X57OIyQqvuwq",
+      "name": "Psionic Downpour",
+      "description": "If the Defending Pokémon is Poisoned, heal 60 damage from this Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "3tLSIJpiOShWqLa_JgrFV",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "xsDmGgWRoVTdZhQmlmzQA",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

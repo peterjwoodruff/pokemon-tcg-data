@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "11",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Wigglytuff",
+  "hitpoints": "120",
+  "prevolveName": "Jigglypuff",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "263",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Despite its softness, a stern glare from it can cow larger Pokemon into apologizing.",
+  "moves": [
+    {
+      "id": "6DOuEVuNQHqw7BtPBplLz",
+      "name": "Comfort Song",
+      "description": "Once during your turn, you may heal 20 damage from Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "br06Pw5rygDwZDCFAGomr",
+      "name": "Do the Wave",
+      "description": "Choose 1:\n• This attack does 20 damage for each Pokémon you have in play.\n• This attack does 20 damage for each Active Pokémon on your team.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20x",
+      "energyCost": [
+        {
+          "id": "5aNk5B4eRpVQdFK6sAWAk",
+          "amount": 3,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Lanturn",
+  "hitpoints": "110",
+  "prevolveName": "Chinchou",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "104",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Deep underwater it becomes a drifting star; above, it insists on playfully bumping my diving mask.",
+  "moves": [
+    {
+      "id": "-MQp0e6XPhLhtOFY2cp9b",
+      "name": "Abyssal Battery",
+      "description": "When an Active Pokémon on your team takes damage from an attack, that Pokémon's Trainer may attach a Basic [W] or [L] Energy card from their discard pile to that Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "ZVLI0Bwo_JSWq-OWOqXdG",
+      "name": "Riptide Volt",
+      "description": "This does 20 damage to each of your Opponent's Active Pokémon, and 20 more to those Pokémon for each time they evolved.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "7DSHlir3FP9xxXef9-6vi",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "S4NJDtTTonYFF1f_-JYkC",
+          "amount": 1,
+          "typeId": "4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Dragapult",
+  "hitpoints": "110",
+  "prevolveName": "Drakloak",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "276",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When still, it’s eerily quiet; when it moves, it’s already behind you.",
+  "moves": [
+    {
+      "id": "jdURo9LOB27d5yQlqc7ZA",
+      "name": "Mind Dreepy",
+      "description": "At the start of the Battle Phase, you may remove a Dreepy or Drakloak card from under this Pokémon from the game. If you do, your Opponent puts a random card from their hand on the bottom of their deck. __(In a Raid, choose from the cards in the Boss's hand, including Minion Attack cards.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "2DeRtZlmJiaYMTyL2XzrC",
+      "name": "Phantom Barrage",
+      "description": "This attack does 80 damage to each of your Opponent's Active Pokémon that have at least 3 damage counters.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "ywF4VNCqSkDguS7TlOlVA",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "jZSY9xssYhA-y9RtKBxBw",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "M4gikdCmV6BCUb9GHitDg",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

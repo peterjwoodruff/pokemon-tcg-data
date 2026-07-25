@@ -1,0 +1,56 @@
+{
+  "name": "Yamper",
+  "backgroundColor": "white",
+  "cardNumber": "120",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 835  Puppy Pokemon  HT: 1'00\"  WT: 29.8 lbs.",
+  "dexEntry": "When it gets excited, little electrical hearts spark from its fur; I pretend not to be charmed.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Nuzzle",
+      "description": "This Pokemon gets +1 Atk. This counts as a [L] attack.",
+      "damageAmount": "10",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Mud-Slap",
+      "description": "The Defending Pokemon gets -1 Def, plus an additional -1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

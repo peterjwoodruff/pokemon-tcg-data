@@ -1,0 +1,56 @@
+{
+  "name": "Trubbish",
+  "backgroundColor": "white",
+  "cardNumber": "193",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 568  Trash Bag Pokemon  HT: 2'00\"  WT: 68.3 lbs.",
+  "dexEntry": "Despite that, it happily wiggles toward any trash left around camp, the world’s most enthusiastic cleanup crew.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Trash Tackle",
+      "description": "",
+      "damageAmount": "10",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Acid Spray",
+      "description": "Flip a coin. If heads, select an Energy attached to the Defending Pokemon. Return that card to your opponent's hand.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

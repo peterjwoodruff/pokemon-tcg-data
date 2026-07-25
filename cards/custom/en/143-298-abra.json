@@ -1,0 +1,56 @@
+{
+  "name": "Abra",
+  "backgroundColor": "white",
+  "cardNumber": "143",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 40,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 063  Psi Pokemon  HT: 2'11\"  WT: 43.0 lbs.",
+  "dexEntry": "Attempting to tag it for tracking is futile; the tag remains, but Abra teleports out of the harness.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Teleport",
+      "description": "Switch this Pokemon with 1 of your Benched Pokemon. The new Active Pokemon gets +1 Def and +1 Atk.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Mind Read",
+      "description": "Your opponent reveals 3 cards from their hand. Choose one of those cards. They puts that card on the bottom of their deck and then draws a card.",
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

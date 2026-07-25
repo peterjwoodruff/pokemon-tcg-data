@@ -1,0 +1,55 @@
+{
+  "name": "Machamp",
+  "backgroundColor": "white",
+  "cardNumber": "160",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 150,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Machoke",
+  "dexStats": "NO. 068  Superpower Pokemon  HT: 5'03\"  WT: 286.6 lbs.",
+  "dexEntry": "When it crosses its arms, all four of them, even Tyranitar politely steps aside.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "No Guard",
+      "description": "Whenever you attach a Basic energy to your Pokemon, that Pokemon gets +1 Atk and -1 Def.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Elemental Barrage",
+      "description": "This attack does 40 more damage for each non-[F] Basic Energy attached to this Pokemon.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 5,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

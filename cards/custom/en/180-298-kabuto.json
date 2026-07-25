@@ -1,0 +1,56 @@
+{
+  "name": "Kabuto",
+  "backgroundColor": "white",
+  "cardNumber": "180",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 140  Shellfish Pokemon  HT: 1'08\"  WT: 25.4 lbs.",
+  "dexEntry": "Its shell is slick and cool; flip it over, and it wriggles indignantly like a revived museum exhibit.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Harden",
+      "description": "This Pokemon gets +1 Def, plus an additional +1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def+",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Water Gun",
+      "description": "This attack does 30 additional damage for each Basic [W] energy attached to this Pokemon, not used to pay for this attack's cost.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 3
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 4
+}

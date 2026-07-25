@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Hisuian Goodra",
+  "hitpoints": "130",
+  "prevolveName": "Sliggoo",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "270",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It retreats into the shell when sad, only the tip of its tail poking out like a droopy punctuation mark.",
+  "moves": [
+    {
+      "id": "yV8D6wxOxoqlqdUpdKGLi",
+      "name": "Shelter",
+      "description": "Once per game, at the start of the Battle Phase, you may discard a card. If you do, the Pokémon on your team get +3 Def. At the end of the Battle, remove all Def changes from those Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "wvD6JEJh_7PQ2u4KNd6ta",
+      "name": "Iron Slime Wave",
+      "description": "This attack does 60 damage to each of your Opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60x",
+      "energyCost": [
+        {
+          "id": "BALV3cRj2sMmxdgcvhtEW",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "5CS_WBTojl2eR8RpH2X7c",
+          "amount": 1,
+          "typeId": "8"
+        },
+        {
+          "id": "cdPU6NQcqI6Qf41e23teT",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

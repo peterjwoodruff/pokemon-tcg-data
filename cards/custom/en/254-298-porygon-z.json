@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "11",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Porygon-Z",
+  "hitpoints": "130",
+  "prevolveName": "Porygon2",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "254",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "My log files are full of strange symbols whenever it’s nearby; I suspect its idea of humor is highly advanced.",
+  "moves": [
+    {
+      "id": "3o0PZTKll-L-Ajgw51mmD",
+      "name": "Defrag",
+      "description": "Once during your turn, you may discard 2 cards. If you do, remove all cards from your opponent's discard pile from the game. Draw a card for each card removed this way, up to 4. __(In a Raid, the removed cards are put on the bottom of the Boss's deck in a random order.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "nUTjFdupOGY55FC2Oswb3",
+      "name": "Stack Overflow",
+      "description": "This Pokémon and the Defending non-Boss Pokémon are KO'd. You cannot use this if this Pokémon is your last Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "∞",
+      "energyCost": [
+        {
+          "id": "kLX3CzIs6-DDaD-dOgqW4",
+          "amount": 4,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

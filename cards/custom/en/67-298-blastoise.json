@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Blastoise",
+  "hitpoints": "140",
+  "prevolveName": "Wartortle",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "67",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Cannons deploy with dignified clunk, then physics happens to anything downrange. Lab note: reinforce targets twice.",
+  "moves": [
+    {
+      "id": "svUWQyxK_04YAWlESV1BW",
+      "name": "Rain Dance",
+      "description": "During your turn, you may attach any number of Basic [W] Energy cards from your hand to your Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "bjClE3mnZC0cHL7upi2Gm",
+      "name": "Hydro Pump",
+      "description": "This attack does 60 additional damage for each Basic [W] Energy attached to this Pokémon, not used to pay for this attack's cost.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "2vpVwVAYeHPwLRy-HRpo0",
+          "amount": 2,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

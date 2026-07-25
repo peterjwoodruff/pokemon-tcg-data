@@ -1,0 +1,59 @@
+{
+  "name": "Boltund",
+  "backgroundColor": "white",
+  "cardNumber": "121",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 0,
+  "prevolveName": "Yamper",
+  "dexStats": "NO. 836  Dog Pokemon  HT: 3'03\"  WT: 75.0 lbs.",
+  "dexEntry": "It streaks across the field like a living bolt, leaving a faint ozone scent and one very jealous Electrike.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Hold On",
+      "description": "If this Pokemon would be Knocked Out by damage from an attack and has at least 2 attached Energy card, it is not Knocked Out and it has 10 HP remaining instead. Discard all energy cards from this Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Thunder Fang",
+      "description": "Flip a coin. If heads, the Defending Pokemon is Paralyzed. If tails, this attack does 20 more damage.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

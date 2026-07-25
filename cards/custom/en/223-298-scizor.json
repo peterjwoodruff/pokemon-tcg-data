@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "resistanceTypeId": "1",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Scizor",
+  "hitpoints": "110",
+  "prevolveName": "Scyther",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "223",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Metal exoskeleton, scissor claws, and the attitude of a professional editor toward weak paragraphs.",
+  "moves": [
+    {
+      "id": "6Nv3q0OeWA_bR1QECLlYo",
+      "name": "Steel Growth",
+      "description": "Once during your turn, you may find a Basic [M] Energy cards from the top 8 cards of your deck and attach it to your Pokémon in any way you like.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "IG7e2aJ0YGupICjPETO2x",
+      "name": "Steel Guillotine",
+      "description": "During the next battle, this Pokemon can't use Steel Guillotine.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "Pm0LUQ7sd1Wge9izd9aoM",
+          "amount": 1,
+          "typeId": "8"
+        }
+      ]
+    }
+  ]
+}

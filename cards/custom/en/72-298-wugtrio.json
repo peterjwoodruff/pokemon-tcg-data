@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Wugtrio",
+  "hitpoints": "110",
+  "prevolveName": "Wiglett",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "72",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "They strike from the sand so quickly that trainers blame ‘sea spirits’; the spirits, I suspect, are just amused.",
+  "moves": [
+    {
+      "id": "l7d7kfHy3UH5Z8yfUSNjw",
+      "name": "Sneaky Scamps",
+      "description": "When your Opponent plays a Battle card, do 30 damage to one of their Active Pokémon. __(Do the damage before the effect of the Battle card.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "R53yWRAygYqQ-oRo5lRak",
+      "name": "Whirlpool",
+      "description": "Your opponent switches the Defending Pokémon with one of their Benched Pokémon. __(They choose the Benched Pokémon. They don't switch in a Raid.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "70",
+      "energyCost": [
+        {
+          "id": "l86DEMEdTtfuPvS0ls9qS",
+          "amount": 2,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

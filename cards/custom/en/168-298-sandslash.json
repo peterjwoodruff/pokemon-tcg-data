@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Sandslash",
+  "hitpoints": "120",
+  "prevolveName": "Sandshrew",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "168",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Tracks left behind look like someone dragged a comb through the desert.",
+  "moves": [
+    {
+      "id": "3NSzI0YuwlaBPM47GFf6b",
+      "name": "Critical Hit",
+      "description": "If you have a Critical Hit card in your discard pile, you may play it on this Pokémon. If you do, remove it from the game.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "A0dDM5mP3XDyIkD-9lKtO",
+      "name": "Drill Run",
+      "description": "",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "id": "4vcEUl_SxHIP8vSWH3vT2",
+          "amount": 1,
+          "typeId": "6"
+        },
+        {
+          "id": "gadd8zuzTR8nMzhzlwVWk",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

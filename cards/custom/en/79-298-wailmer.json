@@ -1,0 +1,56 @@
+{
+  "name": "Wailmer",
+  "backgroundColor": "white",
+  "cardNumber": "79",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 80,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 320  Ball Whale Pokemon  HT: 6'07\"  WT: 286.6 lbs.",
+  "dexEntry": "It treats the ocean like a trampoline, breaching repeatedly and laughing as I cling to the boat rail.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Baton Pass",
+      "description": "Switch this Pokemon with 1 of your Benched Pokemon. The new Active Pokemon gets +1 Def and +1 Atk.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Body Slam",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}
