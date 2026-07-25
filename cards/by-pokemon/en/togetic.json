@@ -1,0 +1,1160 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Togetic",
+  "nationalPokedexNumber": 176,
+  "cardCount": 16,
+  "cards": [
+    {
+      "id": "neo1-16",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "31",
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Super Metronome",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose an attack on 1 of your opponent's Pokémon. Super Metronome copies that attack except for its Energy cost. (You must still do anything else in order to use that attack.) (No matter what type the Defending Pokémon is, Togetic's type is still Colorless.) Togetic performs that attack. (Togetic can make that attack even if it does not have the appropriate number or type of Energy attached to it necessary to make the attack.)"
+        },
+        {
+          "name": "Fly",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Togetic; if tails, this attack does nothing (not even damage)."
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "16",
+      "artist": "Ken Sugimori",
+      "rarity": "Rare Holo",
+      "flavorText": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo1/16.png",
+        "large": "https://images.pokemontcg.io/neo1/16_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo1.json",
+        "set": {
+          "id": "neo1",
+          "name": "Neo Genesis",
+          "series": "Neo",
+          "releaseDate": "2000/12/16"
+        }
+      }
+    },
+    {
+      "id": "neo4-15",
+      "name": "Light Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "32",
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "abilities": [
+        {
+          "name": "Gift",
+          "text": "When you play Light Togetic from your hand, your opponent may search his or her deck for a Pokémon Tool card, show that card to you, and put it into his or her hand. Either way, you may do the same, and then each player who searched shuffles his or her deck.",
+          "type": "Pokémon Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Sweet Kiss",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Your opponent may draw a card."
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "15",
+      "artist": "Naoyo Kimura",
+      "rarity": "Rare Holo",
+      "flavorText": "It becomes depressed if it is not near kind-hearted people. Is is able to float in the air without moving its wings.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo4/15.png",
+        "large": "https://images.pokemontcg.io/neo4/15_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo4.json",
+        "set": {
+          "id": "neo4",
+          "name": "Neo Destiny",
+          "series": "Neo",
+          "releaseDate": "2002/02/28"
+        }
+      }
+    },
+    {
+      "id": "ecard2-39",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "abilities": [
+        {
+          "name": "Miracle Shift",
+          "text": "Once during your turn (before your attack), discard a basic Energy card attached to 1 of your Pokémon. Then, choose a basic Energy card from your discard pile and attach it to that Pokémon. This power can't be used if Togetic is affected by a Special Condition.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Mini-Metronome",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose 1 of the Defending Pokémon's attacks. Mini-Metronome copies that attack except for its Energy cost. (You must still do anything else required in order to use that attack.) (No matter what type the Defending Pokémon is, Togetic is still Colorless.) Togetic performs that attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "39",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/39.png",
+        "large": "https://images.pokemontcg.io/ecard2/39_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ecard2-H27",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "abilities": [
+        {
+          "name": "Miracle Shift",
+          "text": "Once during your turn (before your attack), discard a basic Energy card attached to 1 of your Pokémon. Then, choose a basic Energy card from your discard pile and attach it to that Pokémon. This power can't be used if Togetic is affected by a Special Condition.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Mini-Metronome",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose 1 of the Defending Pokémon's attacks. Mini-Metronome copies that attack except for its Energy cost. (You must still do anything else required in order to use that attack.) (No matter what type the Defending Pokémon is, Togetic is still Colorless.) Togetic performs that attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "H27",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/H27.png",
+        "large": "https://images.pokemontcg.io/ecard2/H27_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ex7-14",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "abilities": [
+        {
+          "name": "Holy Shield",
+          "text": "Prevent all effects of attacks, including damage, done to Togetic by your opponent's Pokémon that has Dark in its name.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dive",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Rainbow Moves",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Benched Pokémon's attacks. Rainbow Moves copies that attack except for its Energy cost. (You must still do anything else required for that attack.) (No matter what type that Pokémon is, Togetic's type is still Colorless.) Togetic performs that attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "14",
+      "artist": "Sumiyoshi Kizuki",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex7/14.png",
+        "large": "https://images.pokemontcg.io/ex7/14_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex7.json",
+        "set": {
+          "id": "ex7",
+          "name": "Team Rocket Returns",
+          "series": "EX",
+          "releaseDate": "2004/11/01"
+        }
+      }
+    },
+    {
+      "id": "ex15-11",
+      "name": "Togetic δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Delta Copy",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Choose an attack on 1 of your opponent's Pokémon in play that has δ on its card. Delta Copy copies that attack except for its Energy cost. (You must still do anything else required for that attack.) Togetic performs that attack."
+        },
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "11",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex15/11.png",
+        "large": "https://images.pokemontcg.io/ex15/11_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex15.json",
+        "set": {
+          "id": "ex15",
+          "name": "Dragon Frontiers",
+          "series": "EX",
+          "releaseDate": "2006/11/01"
+        }
+      }
+    },
+    {
+      "id": "dp4-55",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "23",
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Speed Dive",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Sweet Kiss",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50",
+          "text": "Your opponent may draw a card."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "55",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Uncommon",
+      "flavorText": "It is said to appear in front of kindly people to scatter a glowing down called \"joy dust.\"",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp4/55.png",
+        "large": "https://images.pokemontcg.io/dp4/55_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp4.json",
+        "set": {
+          "id": "dp4",
+          "name": "Great Encounters",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/02/01"
+        }
+      }
+    },
+    {
+      "id": "hgss3-39",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Chase Up",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for any 1 card and put it into your hand. Shuffle your deck afterward."
+        },
+        {
+          "name": "Fly",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Flip a coin. If tails, this attack does nothing. If heads, prevent all effects of attacks, including damage done to Togetic during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "39",
+      "artist": "Atsuko Nishida",
+      "rarity": "Uncommon",
+      "flavorText": "It grows dispirited if it is not with kind people. It can float in midair without moving its wings.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss3/39.png",
+        "large": "https://images.pokemontcg.io/hgss3/39_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss3.json",
+        "set": {
+          "id": "hgss3",
+          "name": "HS—Undaunted",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/08/18"
+        }
+      }
+    },
+    {
+      "id": "bw8-103",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Sweet Kiss",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "Your opponent draws a card."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "103",
+      "artist": "Akira Komayama",
+      "rarity": "Uncommon",
+      "flavorText": "To share its happiness, it flies around the world seeking kind-hearted people.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw8/103.png",
+        "large": "https://images.pokemontcg.io/bw8/103_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw8.json",
+        "set": {
+          "id": "bw8",
+          "name": "Plasma Storm",
+          "series": "Black & White",
+          "releaseDate": "2013/02/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-44",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fairy"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Go Fetch",
+          "cost": [
+            "Fairy"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Shuffle 3 basic Energy cards from your discard pile into your deck."
+        },
+        {
+          "name": "Fairy Wind",
+          "cost": [
+            "Fairy",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Darkness",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "44",
+      "artist": "Kanako Eo",
+      "rarity": "Uncommon",
+      "flavorText": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/44.png",
+        "large": "https://images.pokemontcg.io/xy6/44_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "sm10-137",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fairy"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Energy Present",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach an Energy card from your hand to 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Magical Shot",
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Darkness",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "137",
+      "artist": "sui",
+      "rarity": "Uncommon",
+      "flavorText": "It grows dispirited if it is not with kind people. It can float in midair without moving its wings.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm10/137.png",
+        "large": "https://images.pokemontcg.io/sm10/137_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm10.json",
+        "set": {
+          "id": "sm10",
+          "name": "Unbroken Bonds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/05/03"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH276",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "abilities": [
+        {
+          "name": "Voice of Happiness",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may heal 30 damage from your Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Fairy Wind",
+          "cost": [
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SWSH276",
+      "artist": "Narumi Sato",
+      "rarity": "Promo",
+      "flavorText": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH276.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH276_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swsh10-56",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "abilities": [
+        {
+          "name": "Voice of Happiness",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may heal 30 damage from your Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Fairy Wind",
+          "cost": [
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "56",
+      "artist": "Tika Matsuno",
+      "rarity": "Uncommon",
+      "flavorText": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/56.png",
+        "large": "https://images.pokemontcg.io/swsh10/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "sv3-84",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Shared Peace",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Each player draws 3 cards."
+        },
+        {
+          "name": "Speed Dive",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "84",
+      "artist": "Kyoko Umemoto",
+      "rarity": "Uncommon",
+      "flavorText": "It grows dispirited if it is not with kind people. It can float in midair without moving its wings.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/84.png",
+        "large": "https://images.pokemontcg.io/sv3/84_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv8-71",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Togepi",
+      "evolvesTo": [
+        "Togekiss"
+      ],
+      "attacks": [
+        {
+          "name": "Draining Kiss",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "71",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv8/71.png",
+        "large": "https://images.pokemontcg.io/sv8/71_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv8.json",
+        "set": {
+          "id": "sv8",
+          "name": "Surging Sparks",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/11/08"
+        }
+      }
+    },
+    {
+      "id": "me2pt5-81",
+      "name": "Togetic",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Togepi",
+      "attacks": [
+        {
+          "name": "Draining Kiss",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "81",
+      "artist": "Teeziro",
+      "rarity": "Common",
+      "flavorText": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+      "nationalPokedexNumbers": [
+        176
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me2pt5-81/small",
+        "large": "https://images.scrydex.com/pokemon/me2pt5-81/large"
+      },
+      "_source": {
+        "file": "cards/en/me2pt5.json",
+        "set": {
+          "id": "me2pt5",
+          "name": "Ascended Heroes",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/01/30"
+        }
+      }
+    }
+  ]
+}

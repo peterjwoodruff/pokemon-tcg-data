@@ -1,0 +1,956 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Braixen",
+  "nationalPokedexNumber": 654,
+  "cardCount": 13,
+  "cards": [
+    {
+      "id": "xyp-XY161",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Destructive Flame",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+        },
+        {
+          "name": "Crackling Ribbon",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "XY161",
+      "artist": "kirisAki",
+      "rarity": "Promo",
+      "flavorText": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY161.png",
+        "large": "https://images.pokemontcg.io/xyp/XY161_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "xy0-9",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Firebreathing",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "9",
+      "artist": "5ban Graphics",
+      "flavorText": "It has a twig stuck in its tail. With friction from its tail fur, it sets the twig on fire and launches into battle.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy0/9.png",
+        "large": "https://images.pokemontcg.io/xy0/9_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy0.json",
+        "set": {
+          "id": "xy0",
+          "name": "Kalos Starter Set",
+          "series": "XY",
+          "releaseDate": "2013/11/08"
+        }
+      }
+    },
+    {
+      "id": "xy1-25",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Clairvoyant Eye",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Look at the top 3 cards of your deck and put them back on top of your deck in any order."
+        },
+        {
+          "name": "Fire Tail Slap",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "Discard a Fire Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "25",
+      "artist": "5ban Graphics",
+      "rarity": "Uncommon",
+      "flavorText": "It has a twig stuck in its tail. With friction from its tail fur, it sets the twig on fire and launches into battle.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy1/25.png",
+        "large": "https://images.pokemontcg.io/xy1/25_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy1.json",
+        "set": {
+          "id": "xy1",
+          "name": "XY",
+          "series": "XY",
+          "releaseDate": "2014/02/05"
+        }
+      }
+    },
+    {
+      "id": "xy8-26",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Flamethrower",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "70",
+          "text": "Discard an Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "26",
+      "artist": "kawayoo",
+      "rarity": "Uncommon",
+      "flavorText": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy8/26.png",
+        "large": "https://images.pokemontcg.io/xy8/26_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy8.json",
+        "set": {
+          "id": "xy8",
+          "name": "BREAKthrough",
+          "series": "XY",
+          "releaseDate": "2015/11/04"
+        }
+      }
+    },
+    {
+      "id": "xy10-12",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Destructive Flame",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+        },
+        {
+          "name": "Crackling Ribbon",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "12",
+      "artist": "kirisAki",
+      "rarity": "Uncommon",
+      "flavorText": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy10/12.png",
+        "large": "https://images.pokemontcg.io/xy10/12_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy10.json",
+        "set": {
+          "id": "xy10",
+          "name": "Fates Collide",
+          "series": "XY",
+          "releaseDate": "2016/05/02"
+        }
+      }
+    },
+    {
+      "id": "smp-SM230",
+      "name": "Charizard & Braixen-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "hp": "270",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "rules": [
+        "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Brilliant Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "180",
+          "text": "You may search your deck for up to 3 cards and put them into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Crimson Flame Pillar-GX",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach 5 basic Energy cards from your discard pile to your Pokémon in any way you like. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), your opponent's Active Pokémon is now Burned and Confused. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "SM230",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        6,
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM230.png",
+        "large": "https://images.pokemontcg.io/smp/SM230_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm6-16",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Flamethrower",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "Discard an Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "16",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Uncommon",
+      "flavorText": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm6/16.png",
+        "large": "https://images.pokemontcg.io/sm6/16_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm6.json",
+        "set": {
+          "id": "sm6",
+          "name": "Forbidden Light",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/05/04"
+        }
+      }
+    },
+    {
+      "id": "sm12-22",
+      "name": "Charizard & Braixen-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "hp": "270",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "rules": [
+        "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Brilliant Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "180",
+          "text": "You may search your deck for up to 3 cards and put them into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Crimson Flame Pillar-GX",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach 5 basic Energy cards from your discard pile to your Pokémon in any way you like. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), your opponent's Active Pokémon is now Burned and Confused. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "22",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare Holo GX",
+      "nationalPokedexNumbers": [
+        6,
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm12/22.png",
+        "large": "https://images.pokemontcg.io/sm12/22_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm12.json",
+        "set": {
+          "id": "sm12",
+          "name": "Cosmic Eclipse",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/11/01"
+        }
+      }
+    },
+    {
+      "id": "sm12-212",
+      "name": "Charizard & Braixen-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "hp": "270",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "rules": [
+        "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Brilliant Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "180",
+          "text": "You may search your deck for up to 3 cards and put them into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Crimson Flame Pillar-GX",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach 5 basic Energy cards from your discard pile to your Pokémon in any way you like. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), your opponent's Active Pokémon is now Burned and Confused. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "212",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        6,
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm12/212.png",
+        "large": "https://images.pokemontcg.io/sm12/212_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm12.json",
+        "set": {
+          "id": "sm12",
+          "name": "Cosmic Eclipse",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/11/01"
+        }
+      }
+    },
+    {
+      "id": "sm12-251",
+      "name": "Charizard & Braixen-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "hp": "270",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "rules": [
+        "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Brilliant Flare",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "180",
+          "text": "You may search your deck for up to 3 cards and put them into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Crimson Flame Pillar-GX",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach 5 basic Energy cards from your discard pile to your Pokémon in any way you like. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), your opponent's Active Pokémon is now Burned and Confused. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "251",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Rainbow",
+      "nationalPokedexNumbers": [
+        6,
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm12/251.png",
+        "large": "https://images.pokemontcg.io/sm12/251_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm12.json",
+        "set": {
+          "id": "sm12",
+          "name": "Cosmic Eclipse",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/11/01"
+        }
+      }
+    },
+    {
+      "id": "swsh12-26",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Flare Parade",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "This attack does 60 damage for each Serena card in your discard pile."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "26",
+      "artist": "Ligton",
+      "rarity": "Uncommon",
+      "flavorText": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12/26.png",
+        "large": "https://images.pokemontcg.io/swsh12/26_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12.json",
+        "set": {
+          "id": "swsh12",
+          "name": "Silver Tempest",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "swsh12tg-TG01",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "evolvesTo": [
+        "Delphox"
+      ],
+      "attacks": [
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Flare Parade",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "This attack does 60 damage for each Serena card in your discard pile."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "TG01",
+      "artist": "Naoki Saito",
+      "rarity": "Trainer Gallery Rare Holo",
+      "flavorText": "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12tg/TG01.png",
+        "large": "https://images.pokemontcg.io/swsh12tg/TG01_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12tg.json",
+        "set": {
+          "id": "swsh12tg",
+          "name": "Silver Tempest Trainer Gallery",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "me4-12",
+      "name": "Braixen",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Fennekin",
+      "attacks": [
+        {
+          "name": "Flamethrower",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "80",
+          "text": "Discard an Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "12",
+      "artist": "Taiga Kasai",
+      "rarity": "Common",
+      "flavorText": "It keeps a twig in its tail. Using friction from its tail fur, it sets the twig on fire and launches into battle.",
+      "nationalPokedexNumbers": [
+        654
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me4-12/small",
+        "large": "https://images.scrydex.com/pokemon/me4-12/large"
+      },
+      "_source": {
+        "file": "cards/en/me4.json",
+        "set": {
+          "id": "me4",
+          "name": "Chaos Rising",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/05/22"
+        }
+      }
+    }
+  ]
+}

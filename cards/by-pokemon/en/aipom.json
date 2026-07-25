@@ -1,0 +1,1326 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Aipom",
+  "nationalPokedexNumber": 190,
+  "cardCount": 19,
+  "cards": [
+    {
+      "id": "neo1-26",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "18",
+      "hp": "40",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Pilfer",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Shuffle Aipom and all cards attached to it into your deck. Flip a coin. If heads, shuffle a card from your discard pile into your deck."
+        },
+        {
+          "name": "Tail Rap",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-30"
+        }
+      ],
+      "number": "26",
+      "artist": "Hironobu Yoshida",
+      "rarity": "Uncommon",
+      "flavorText": "Its tail is so powerful that it can use it to grab a tree branch and hold itself up in the air.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo1/26.png",
+        "large": "https://images.pokemontcg.io/neo1/26_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo1.json",
+        "set": {
+          "id": "neo1",
+          "name": "Neo Genesis",
+          "series": "Neo",
+          "releaseDate": "2000/12/16"
+        }
+      }
+    },
+    {
+      "id": "neo3-41",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "19",
+      "hp": "40",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Grab",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose a Trainer card attached to 1 of your opponent's Pokémon. Your opponent shuffles that card into his or her deck."
+        },
+        {
+          "name": "Tail Punch",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-30"
+        }
+      ],
+      "number": "41",
+      "artist": "Sumiyoshi Kizuki",
+      "rarity": "Common",
+      "flavorText": "It lives atop tall trees. When leaping from branch to branch, it deftly uses its tail for balance.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo3/41.png",
+        "large": "https://images.pokemontcg.io/neo3/41_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo3.json",
+        "set": {
+          "id": "neo3",
+          "name": "Neo Revelation",
+          "series": "Neo",
+          "releaseDate": "2001/09/21"
+        }
+      }
+    },
+    {
+      "id": "ecard2-67",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Stretch Tail",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose 1 of your opponent's Benched Pokémon and this attack does 10 damage to it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Skedaddle",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Return Aipom and all basic Energy cards attached to it to your hand. If you have no Benched Pokémon, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "67",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/67.png",
+        "large": "https://images.pokemontcg.io/ecard2/67_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ex10-34",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "abilities": [
+        {
+          "name": "Snappy Move",
+          "text": "Once during your turn (before your attack), if Aipom is on your Bench, you may draw a card. Then, discard all cards attached to Aipom and put Aipom on the bottom of your deck. You can't use more than 1 Snappy Move Poké-Power each turn.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Snap Tail",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "34",
+      "artist": "Sachiko Adachi",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex10/34.png",
+        "large": "https://images.pokemontcg.io/ex10/34_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex10.json",
+        "set": {
+          "id": "ex10",
+          "name": "Unseen Forces",
+          "series": "EX",
+          "releaseDate": "2005/08/01"
+        }
+      }
+    },
+    {
+      "id": "dp2-70",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "17",
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Tail Whap",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Throw Off",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Before doing damage, discard all Pokémon Tool cards attached to that Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "70",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "It uses its tail to pluck fruits that are out of reach. Its tail is more adept than its real hands.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp2/70.png",
+        "large": "https://images.pokemontcg.io/dp2/70_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp2.json",
+        "set": {
+          "id": "dp2",
+          "name": "Mysterious Treasures",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/08/01"
+        }
+      }
+    },
+    {
+      "id": "dp5-50",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "16",
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Collect",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw a card."
+        },
+        {
+          "name": "Hand Trick",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Return Aipom and all cards attached to it to your hand. (If you don't have any Benched Pokémon, this attack does nothing.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "50",
+      "artist": "Tomokazu Komiya",
+      "rarity": "Common",
+      "flavorText": "It lives atop giant trees. It wraps its tail around a branch so it won't fall off while asleep.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp5/50.png",
+        "large": "https://images.pokemontcg.io/dp5/50_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp5.json",
+        "set": {
+          "id": "dp5",
+          "name": "Majestic Dawn",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/05/01"
+        }
+      }
+    },
+    {
+      "id": "dp5-51",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "15",
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Last Resort",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "51",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "flavorText": "It uses its tail to pluck fruits that are out of reach. Its tail is more adept than its real hands.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp5/51.png",
+        "large": "https://images.pokemontcg.io/dp5/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp5.json",
+        "set": {
+          "id": "dp5",
+          "name": "Majestic Dawn",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/05/01"
+        }
+      }
+    },
+    {
+      "id": "hgss2-43",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Tail Code",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Move an Energy card attached to the Defending Pokémon to another of your opponent's Pokémon."
+        },
+        {
+          "name": "Tail Smash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "43",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "It lives atop tall trees. When leaping from branch to branch, it deftly uses its tail for balance.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss2/43.png",
+        "large": "https://images.pokemontcg.io/hgss2/43_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss2.json",
+        "set": {
+          "id": "hgss2",
+          "name": "HS—Unleashed",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/05/12"
+        }
+      }
+    },
+    {
+      "id": "hgss4-55",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Imitate",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw cards until you have the same number of cards in your hand as your opponent."
+        },
+        {
+          "name": "Tail Punch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "55",
+      "artist": "Naoyo Kimura",
+      "rarity": "Common",
+      "flavorText": "Its tail is so powerful that it can use it to grab a tree branch and hold itself up in the air.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss4/55.png",
+        "large": "https://images.pokemontcg.io/hgss4/55_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss4.json",
+        "set": {
+          "id": "hgss4",
+          "name": "HS—Triumphant",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/11/03"
+        }
+      }
+    },
+    {
+      "id": "bw6-99",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Double Hit",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "99",
+      "artist": "sui",
+      "rarity": "Common",
+      "flavorText": "It lives high among the treetops. It can us its tail as freely and cleverly as its hands.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw6/99.png",
+        "large": "https://images.pokemontcg.io/bw6/99_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw6.json",
+        "set": {
+          "id": "bw6",
+          "name": "Dragons Exalted",
+          "series": "Black & White",
+          "releaseDate": "2012/08/15"
+        }
+      }
+    },
+    {
+      "id": "xy11-90",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Fiddle Around",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Look at the top 3 cards of your opponent's deck and put them back in any order."
+        },
+        {
+          "name": "Tail Jab",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "90",
+      "artist": "Naoki Saito",
+      "rarity": "Common",
+      "flavorText": "Its tail is so powerful that it can use it to grab a tree branch and hold itself up in the air.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy11/90.png",
+        "large": "https://images.pokemontcg.io/xy11/90_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy11.json",
+        "set": {
+          "id": "xy11",
+          "name": "Steam Siege",
+          "series": "XY",
+          "releaseDate": "2016/08/03"
+        }
+      }
+    },
+    {
+      "id": "smp-SM244",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Yank Out",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard random cards from your opponent's hand until they have 5 cards in their hand."
+        },
+        {
+          "name": "Tail Smash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SM244",
+      "artist": "Shibuzoh.",
+      "rarity": "Promo",
+      "flavorText": "As it did more and more with its tail, its hands became clumsy. It makes its nest high in the treetops.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM244.png",
+        "large": "https://images.pokemontcg.io/smp/SM244_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm12-169",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "abilities": [
+        {
+          "name": "Scampering Tail",
+          "text": "Once during your turn (before your attack), you may put the top card of your opponent's deck on the bottom of their deck without looking at it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Tail Smack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "169",
+      "artist": "Miki Tanaka",
+      "rarity": "Common",
+      "flavorText": "As it did more and more with its tail, its hands became clumsy. It makes its nest high in the treetops.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm12/169.png",
+        "large": "https://images.pokemontcg.io/sm12/169_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm12.json",
+        "set": {
+          "id": "sm12",
+          "name": "Cosmic Eclipse",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/11/01"
+        }
+      }
+    },
+    {
+      "id": "pgo-56",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Bustle",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+        },
+        {
+          "name": "Slap",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "56",
+      "artist": "Sanosuke Sakuma",
+      "rarity": "Common",
+      "flavorText": "It searches for prey from the tops of trees. When it spots its favorite food, Bounsweet, Aipom gets excited and pounces.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/pgo/56.png",
+        "large": "https://images.pokemontcg.io/pgo/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pgo.json",
+        "set": {
+          "id": "pgo",
+          "name": "Pokémon GO",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/07/01"
+        }
+      }
+    },
+    {
+      "id": "swsh11-144",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Mischievous Tail",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Look at the top card of your opponent's deck. You may have your opponent shuffle their deck."
+        },
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "144",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "flavorText": "This treetop dweller possesses a tail as dexterous as a hand. Ancient writings describe this Pokémon as a one-armed oddity.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh11/144.png",
+        "large": "https://images.pokemontcg.io/swsh11/144_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh11.json",
+        "set": {
+          "id": "swsh11",
+          "name": "Lost Origin",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/09/09"
+        }
+      }
+    },
+    {
+      "id": "sv4-145",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Filch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw a card."
+        },
+        {
+          "name": "Smack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "145",
+      "artist": "aspara",
+      "rarity": "Common",
+      "flavorText": "It searches for prey from the tops of trees. When it spots its favorite food, Bounsweet, Aipom gets excited and pounces.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4/145.png",
+        "large": "https://images.pokemontcg.io/sv4/145_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4.json",
+        "set": {
+          "id": "sv4",
+          "name": "Paradox Rift",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/11/03"
+        }
+      }
+    },
+    {
+      "id": "sv4-211",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Filch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw a card."
+        },
+        {
+          "name": "Smack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "211",
+      "artist": "Yuka Morii",
+      "rarity": "Illustration Rare",
+      "flavorText": "It searches for prey from the tops of trees. When it spots its favorite food, Bounsweet, Aipom gets excited and pounces.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4/211.png",
+        "large": "https://images.pokemontcg.io/sv4/211_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4.json",
+        "set": {
+          "id": "sv4",
+          "name": "Paradox Rift",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/11/03"
+        }
+      }
+    },
+    {
+      "id": "sv6-137",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Hang Down",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Playful Kick",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "137",
+      "artist": "Mugi Hamada",
+      "rarity": "Common",
+      "flavorText": "Its tail moves with greater dexterity than its hands. Making deft use of this tail, Aipom lives high among the treetops.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/137.png",
+        "large": "https://images.pokemontcg.io/sv6/137_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "me2-78",
+      "name": "Aipom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "Ambipom"
+      ],
+      "attacks": [
+        {
+          "name": "Astonish",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Choose a random card from your opponent's hand, and your opponent reveals that card and shuffles it into their deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "78",
+      "artist": "Saboteri",
+      "rarity": "Common",
+      "flavorText": "It lives atop tall trees. When leaping from branch to branch, it deftly uses its tail for balance.",
+      "nationalPokedexNumbers": [
+        190
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/me2/78.png",
+        "large": "https://images.pokemontcg.io/me2/78_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/me2.json",
+        "set": {
+          "id": "me2",
+          "name": "Phantasmal Flames",
+          "series": "Mega Evolution",
+          "releaseDate": "2025/11/14"
+        }
+      }
+    }
+  ]
+}

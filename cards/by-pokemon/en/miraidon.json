@@ -1,0 +1,1200 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Miraidon",
+  "nationalPokedexNumber": 1008,
+  "cardCount": 17,
+  "cards": [
+    {
+      "id": "svp-13",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Sharp Fang",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Lightning Laser",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "90",
+          "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "13",
+      "artist": "Akira Komayama",
+      "rarity": "Promo",
+      "flavorText": "Much remains unknown about this creature. It resembles Cyclizar, but it is far more ruthless and powerful.",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/13.png",
+        "large": "https://images.pokemontcg.io/svp/13_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "svp-28",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Tandem Unit",
+          "text": "Once during your turn, you may search your deck for up to 2 Basic Lightning Pokémon and put them onto your Bench. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Photon Blaster",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "28",
+      "artist": "5ban Graphics",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/28.png",
+        "large": "https://images.pokemontcg.io/svp/28_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "svp-92",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Future"
+      ],
+      "hp": "110",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Peak Acceleration",
+          "damage": "40",
+          "text": "Search your deck for up to 2 Basic Energy cards and attach them to your Future Pokémon in any way you like. Then, shuffle your deck.",
+          "convertedEnergyCost": 1
+        },
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Psychic"
+          ],
+          "name": "Sparking Strike",
+          "damage": "160",
+          "text": "",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "92",
+      "artist": "akagi",
+      "rarity": "Promo",
+      "flavorText": "This seems to be the Iron Serpent mentioned in an old book. The Iron Serpent is said to have turned the land to ash with its lightning.",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/92.png",
+        "large": "https://images.pokemontcg.io/svp/92_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "svp-143",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Rapid Draw",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Draw 2 cards."
+        },
+        {
+          "name": "Techno Turbo",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "Attach a Basic Lightning Energy card from your discard pile to 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "143",
+      "artist": "5ban Graphics",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/143.png",
+        "large": "https://images.pokemontcg.io/svp/143_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "svp-148",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Electric Claws",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Mach Bolt",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "148",
+      "artist": "hncl",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/148.png",
+        "large": "https://images.pokemontcg.io/svp/148_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "sv1-80",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Sharp Fang",
+          "damage": "30",
+          "text": "",
+          "convertedEnergyCost": 2
+        },
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Lightning Laser",
+          "damage": "90",
+          "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "80",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/80.png",
+        "large": "https://images.pokemontcg.io/sv1/80_hires.png"
+      },
+      "flavorText": "Much remains unknown about this creature. It resembles Cyclizar, but it is far more ruthless and powerful.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv1-81",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Tandem Unit",
+          "text": "Once during your turn, you may search your deck for up to 2 Basic Lightning Pokémon and put them onto your Bench. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Photon Blaster",
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't attack.",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "81",
+      "artist": "5ban Graphics",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/81.png",
+        "large": "https://images.pokemontcg.io/sv1/81_hires.png"
+      },
+      "flavorText": "Much remains unknown about this creature. It resembles Cyclizar, but it is far more ruthless and powerful.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv1-227",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Tandem Unit",
+          "text": "Once during your turn, you may search your deck for up to 2 Basic Lightning Pokémon and put them onto your Bench. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Photon Blaster",
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't attack.",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "227",
+      "artist": "5ban Graphics",
+      "rarity": "Ultra Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/227.png",
+        "large": "https://images.pokemontcg.io/sv1/227_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv1-244",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Tandem Unit",
+          "text": "Once during your turn, you may search your deck for up to 2 Basic Lightning Pokémon and put them onto your Bench. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Photon Blaster",
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't attack.",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "244",
+      "artist": "kantaro",
+      "rarity": "Special Illustration Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/244.png",
+        "large": "https://images.pokemontcg.io/sv1/244_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv1-253",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Tandem Unit",
+          "text": "Once during your turn, you may search your deck for up to 2 Basic Lightning Pokémon and put them onto your Bench. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Photon Blaster",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "253",
+      "artist": "5ban Graphics",
+      "rarity": "Hyper Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/253.png",
+        "large": "https://images.pokemontcg.io/sv1/253_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv3-79",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Rapid Draw",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Draw 2 cards."
+        },
+        {
+          "name": "Techno Turbo",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "Attach a Basic Lightning Energy card from your discard pile to 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "79",
+      "artist": "5ban Graphics",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/79.png",
+        "large": "https://images.pokemontcg.io/sv3/79_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-243",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Tandem Unit",
+          "text": "Once during your turn, you may search your deck for up to 2 Basic Lightning Pokémon and put them onto your Bench. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Photon Blaster",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "243",
+      "artist": "5ban Graphics",
+      "rarity": "Hyper Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/243.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/243_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv5-121",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Future"
+      ],
+      "hp": "110",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Peak Acceleration",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Search your deck for up to 2 Basic Energy cards and attach them to your Future Pokémon in any way you like. Then, shuffle your deck."
+        },
+        {
+          "name": "Sparking Strike",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Psychic"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "160",
+          "text": ""
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "121",
+      "artist": "GOSSAN",
+      "rarity": "Rare",
+      "flavorText": "This seems to be the Iron Serpent mentioned in an old book. The Iron Serpent is said to have turned the land to ash with its lightning.",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv5/121.png",
+        "large": "https://images.pokemontcg.io/sv5/121_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv5.json",
+        "set": {
+          "id": "sv5",
+          "name": "Temporal Forces",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/03/22"
+        }
+      }
+    },
+    {
+      "id": "sv5-122",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex",
+        "Future"
+      ],
+      "hp": "220",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Repulsion Bolt",
+          "cost": [
+            "Lightning",
+            "Psychic"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60+",
+          "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 100 more damage."
+        },
+        {
+          "name": "Cyber Drive",
+          "cost": [
+            "Lightning",
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "220",
+          "text": "During your next turn, this Pokémon can't use Cyber Drive."
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "122",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv5/122.png",
+        "large": "https://images.pokemontcg.io/sv5/122_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv5.json",
+        "set": {
+          "id": "sv5",
+          "name": "Temporal Forces",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/03/22"
+        }
+      }
+    },
+    {
+      "id": "sv8-69",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Future"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "C.O.D.E.: Protect",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "During your opponent's next turn, prevent all damage done to each of your Future Pokémon by attacks from Pokémon ex. If this Pokémon is no longer your Active Pokémon, this effect ends."
+        },
+        {
+          "name": "Thunder Claws",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "69",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv8/69.png",
+        "large": "https://images.pokemontcg.io/sv8/69_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv8.json",
+        "set": {
+          "id": "sv8",
+          "name": "Surging Sparks",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/11/08"
+        }
+      }
+    },
+    {
+      "id": "me2pt5-73",
+      "name": "Miraidon ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent’s).",
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Slashing Claw",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": ""
+        },
+        {
+          "name": "Hadron Spark",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120+",
+          "text": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 120 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "73",
+      "artist": "5ban Graphics",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "standard": "Not Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me2pt5-73/small",
+        "large": "https://images.scrydex.com/pokemon/me2pt5-73/large"
+      },
+      "_source": {
+        "file": "cards/en/me2pt5.json",
+        "set": {
+          "id": "me2pt5",
+          "name": "Ascended Heroes",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/01/30"
+        }
+      }
+    },
+    {
+      "id": "me5-28",
+      "name": "Miraidon",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "abilities": [
+        {
+          "name": "Photon Cord",
+          "text": "If this Pokémon is in the Active Spot and is Knocked Out by damage from an attack from your opponent's Pokémon, move up to 2 Basic Lightning Energy cards from this Pokémon to 1 of your Benched Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Thunder",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "90",
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "28",
+      "artist": "mashu",
+      "rarity": "Rare",
+      "flavorText": "This seems to be the Iron Serpent mentioned in an old book. The Iron Serpent is said to have turned the land to ash with its lightning.",
+      "nationalPokedexNumbers": [
+        1008
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me5-28/small",
+        "large": "https://images.scrydex.com/pokemon/me5-28/large"
+      },
+      "_source": {
+        "file": "cards/en/me5.json",
+        "set": {
+          "id": "me5",
+          "name": "Pitch Black",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/07/17"
+        }
+      }
+    }
+  ]
+}

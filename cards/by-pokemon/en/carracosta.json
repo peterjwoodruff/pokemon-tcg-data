@@ -1,0 +1,520 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Carracosta",
+  "nationalPokedexNumber": 565,
+  "cardCount": 7,
+  "cards": [
+    {
+      "id": "bw3-26",
+      "name": "Carracosta",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "abilities": [
+        {
+          "name": "Solid Rock",
+          "text": "If any damage is done to this Pokémon by attacks, flip a coin. If heads, reduce that damage by 50 (after applying Weakness and Resistance).",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Crunch",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "80",
+          "text": "Discard an Energy attached to the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "26",
+      "artist": "match",
+      "rarity": "Rare",
+      "flavorText": "They can live both in the ocean and on land. A slap from one of them is enough to open a hole in the bottom of a tanker.",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw3/26.png",
+        "large": "https://images.pokemontcg.io/bw3/26_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw3.json",
+        "set": {
+          "id": "bw3",
+          "name": "Noble Victories",
+          "series": "Black & White",
+          "releaseDate": "2011/11/16"
+        }
+      }
+    },
+    {
+      "id": "bw10-28",
+      "name": "Carracosta",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "attacks": [
+        {
+          "name": "Fossil Clutch",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50+",
+          "text": "You may discard an Item card that has Fossil in its name from your hand. If you do, this attack does 50 more damage."
+        },
+        {
+          "name": "Waterfall",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "80",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "28",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare",
+      "flavorText": "It could knock out a foe with a slap from one of its developed front appendages and chew it up, shell or bones and all.",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw10/28.png",
+        "large": "https://images.pokemontcg.io/bw10/28_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw10.json",
+        "set": {
+          "id": "bw10",
+          "name": "Plasma Blast",
+          "series": "Black & White",
+          "releaseDate": "2013/08/14"
+        }
+      }
+    },
+    {
+      "id": "smp-SM239",
+      "name": "Carracosta-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "GX"
+      ],
+      "hp": "250",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "High Density Armor",
+          "text": "If this Pokémon has full HP, it takes 90 less damage from your opponent's attacks (after applying Weakness and Resistance).",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ground Crush",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "160",
+          "text": "The Defending Pokémon can't retreat during your opponent's next turn."
+        },
+        {
+          "name": "Stone Age-GX",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Put any number of Pokémon that evolve from Unidentified Fossil from your discard pile onto your Bench. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "SM239",
+      "artist": "PLANETA Tsuji",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM239.png",
+        "large": "https://images.pokemontcg.io/smp/SM239_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm11-45",
+      "name": "Carracosta",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "abilities": [
+        {
+          "name": "Ancient Custom",
+          "text": "Pokémon Tool cards attached to your opponent's Pokémon have no effect.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Aqua Impact",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80+",
+          "text": "This attack does 20 more damage for each Colorless in your opponent's Active Pokémon's Retreat Cost."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "45",
+      "artist": "Kouki Saitou",
+      "rarity": "Uncommon",
+      "flavorText": "Its jaws are terrifyingly powerful. It could eat Omastar and Omanyte whole and not be bothered in the slightest by their shells.",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm11/45.png",
+        "large": "https://images.pokemontcg.io/sm11/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm11.json",
+        "set": {
+          "id": "sm11",
+          "name": "Unified Minds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/08/02"
+        }
+      }
+    },
+    {
+      "id": "sv7-38",
+      "name": "Carracosta",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "abilities": [
+        {
+          "name": "Primal Knowledge",
+          "text": "Attacks used by your Pokémon do 30 more damage to your opponent's Active Evolution Pokémon (before applying Weakness and Resistance).",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Tidal Wave",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "150",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "38",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv7/38.png",
+        "large": "https://images.pokemontcg.io/sv7/38_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv7.json",
+        "set": {
+          "id": "sv7",
+          "name": "Stellar Crown",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/09/13"
+        }
+      }
+    },
+    {
+      "id": "zsv10pt5-23",
+      "name": "Carracosta",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "abilities": [
+        {
+          "name": "Mighty Shell",
+          "text": "Prevent all damage from and effects of attacks done to this Pokémon by your opponent's Pokémon that have any Special Energy attached.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Big Bite",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "23",
+      "artist": "Gemi",
+      "rarity": "Rare",
+      "flavorText": "They can live both in the ocean and on land. A slap from one of them is enough to open a hole in the bottom of a tanker.",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/zsv10pt5/23.png",
+        "large": "https://images.pokemontcg.io/zsv10pt5/23_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/zsv10pt5.json",
+        "set": {
+          "id": "zsv10pt5",
+          "name": "Black Bolt",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    },
+    {
+      "id": "zsv10pt5-107",
+      "name": "Carracosta",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Tirtouga",
+      "abilities": [
+        {
+          "name": "Mighty Shell",
+          "text": "Prevent all damage from and effects of attacks done to this Pokémon by your opponent's Pokémon that have any Special Energy attached.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Big Bite",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "107",
+      "artist": "Takeshi Nakamura",
+      "rarity": "Illustration Rare",
+      "flavorText": "They can live both in the ocean and on land. A slap from one of them is enough to open a hole in the bottom of a tanker.",
+      "nationalPokedexNumbers": [
+        565
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/zsv10pt5/107.png",
+        "large": "https://images.pokemontcg.io/zsv10pt5/107_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/zsv10pt5.json",
+        "set": {
+          "id": "zsv10pt5",
+          "name": "Black Bolt",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Skiploom",
+  "nationalPokedexNumber": 188,
+  "cardCount": 12,
+  "cards": [
+    {
+      "id": "neo1-49",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "28",
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "attacks": [
+        {
+          "name": "Poisonpowder",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "The Defending Pokémon is now Poisoned."
+        },
+        {
+          "name": "Stun Spore",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "49",
+      "artist": "Atsuko Nishida",
+      "rarity": "Uncommon",
+      "flavorText": "The bloom on top of its head opens and closes as the temperature fluctuates up and down.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo1/49.png",
+        "large": "https://images.pokemontcg.io/neo1/49_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo1.json",
+        "set": {
+          "id": "neo1",
+          "name": "Neo Genesis",
+          "series": "Neo",
+          "releaseDate": "2000/12/16"
+        }
+      }
+    },
+    {
+      "id": "neo3-52",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "29",
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "attacks": [
+        {
+          "name": "Hop",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Mysterious Powder",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "52",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Common",
+      "flavorText": "It spreads its petals to absorb sunlight. It also floats in the air to get closer to the sun.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo3/52.png",
+        "large": "https://images.pokemontcg.io/neo3/52_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo3.json",
+        "set": {
+          "id": "neo3",
+          "name": "Neo Revelation",
+          "series": "Neo",
+          "releaseDate": "2001/09/21"
+        }
+      }
+    },
+    {
+      "id": "ecard2-60",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "abilities": [
+        {
+          "name": "Lightweight",
+          "text": "You pay Colorless less to retreat Skiploom for each Grass Energy attached to it.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Break Powder",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage. If tails, this attack does 10 damage and the Defending Pokémon is now Asleep."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "60",
+      "artist": "Yuka Morii",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/60.png",
+        "large": "https://images.pokemontcg.io/ecard2/60_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ex7-49",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "abilities": [
+        {
+          "name": "Buffer",
+          "text": "If Skiploom would be Knocked Out by an opponent's attack, flip a coin. If heads, Skiploom is not Knocked Out and its remaining HP becomes 10 instead.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Miracle Powder",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, choose 1 Special Condition. The Defending Pokémon is now affected by that Special Condition."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        }
+      ],
+      "number": "49",
+      "artist": "Kyoko Umemoto",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex7/49.png",
+        "large": "https://images.pokemontcg.io/ex7/49_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex7.json",
+        "set": {
+          "id": "ex7",
+          "name": "Team Rocket Returns",
+          "series": "EX",
+          "releaseDate": "2004/11/01"
+        }
+      }
+    },
+    {
+      "id": "dp3-65",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "20",
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "abilities": [
+        {
+          "name": "Cotton Balloon",
+          "text": "If Skiploom has any Grass Energy attached to it, any damage done to Skiploom by attacks from your opponent's Evolved Pokémon is reduced by 20 (after applying Weakness and Resistance).",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "U-turn",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Switch Skiploom with 1 of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "65",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Uncommon",
+      "flavorText": "It blooms when the weather warms. It floats in the sky to soak up as much sunlight as possible.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp3/65.png",
+        "large": "https://images.pokemontcg.io/dp3/65_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp3.json",
+        "set": {
+          "id": "dp3",
+          "name": "Secret Wonders",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/11/01"
+        }
+      }
+    },
+    {
+      "id": "hgss1-51",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "attacks": [
+        {
+          "name": "Knock Away",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "51",
+      "artist": "sui",
+      "rarity": "Uncommon",
+      "flavorText": "The bloom on top of its head opens and closes as the temperature fluctuates up and down.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss1/51.png",
+        "large": "https://images.pokemontcg.io/hgss1/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss1.json",
+        "set": {
+          "id": "hgss1",
+          "name": "HeartGold & SoulSilver",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/02/10"
+        }
+      }
+    },
+    {
+      "id": "bw6-2",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "attacks": [
+        {
+          "name": "Bullet Seed",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 4 coins. This attack does 10 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-20"
+        }
+      ],
+      "number": "2",
+      "artist": "Suwama Chiaki",
+      "rarity": "Uncommon",
+      "flavorText": "It blooms when the weather warms. It floats in the sky to soak up as much sunlight as possible.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw6/2.png",
+        "large": "https://images.pokemontcg.io/bw6/2_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw6.json",
+        "set": {
+          "id": "bw6",
+          "name": "Dragons Exalted",
+          "series": "Black & White",
+          "releaseDate": "2012/08/15"
+        }
+      }
+    },
+    {
+      "id": "xy11-4",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "attacks": [
+        {
+          "name": "Splash",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "4",
+      "artist": "Eri Yamaki",
+      "rarity": "Uncommon",
+      "flavorText": "It spreads its petals to absorb sunlight. It also floats in the air to get closer to the sun.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy11/4.png",
+        "large": "https://images.pokemontcg.io/xy11/4_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy11.json",
+        "set": {
+          "id": "xy11",
+          "name": "Steam Siege",
+          "series": "XY",
+          "releaseDate": "2016/08/03"
+        }
+      }
+    },
+    {
+      "id": "sm8-13",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "abilities": [
+        {
+          "name": "Floral Path to the Sky",
+          "text": "Once during your turn (before your attack), you may search your deck for Jumpluff, put this Pokémon and all cards attached to it in the Lost Zone, and put that Jumpluff in its place. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "13",
+      "artist": "Hitoshi Ariga",
+      "rarity": "Uncommon",
+      "flavorText": "It spreads its petals to absorb sunlight. It also floats in the air to get closer to the sun.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm8/13.png",
+        "large": "https://images.pokemontcg.io/sm8/13_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm8.json",
+        "set": {
+          "id": "sm8",
+          "name": "Lost Thunder",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/11/02"
+        }
+      }
+    },
+    {
+      "id": "swsh7-3",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1",
+        "Rapid Strike"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "abilities": [
+        {
+          "name": "Solar Evolution",
+          "text": "When you attach an Energy card from your hand to this Pokémon during your turn, you may search your deck for a card that evolves from this Pokémon and put it onto this Pokémon to evolve it. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "number": "3",
+      "artist": "kirisAki",
+      "rarity": "Uncommon",
+      "flavorText": "It spreads its petals to absorb sunlight. It also floats in the air to get closer to the sun.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/3.png",
+        "large": "https://images.pokemontcg.io/swsh7/3_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "sv2-2",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Drifting Dodge",
+          "text": "If any damage is done to this Pokémon by attacks, flip a coin. If heads, prevent that damage."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Flowery Zephyr",
+          "damage": "30",
+          "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "2",
+      "artist": "Yoriyuki Ikegami",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/2.png",
+        "large": "https://images.pokemontcg.io/sv2/2_hires.png"
+      },
+      "flavorText": "Skiploom enthusiasts can apparently tell where a Skiploom was born by the scent drifting from the flower on the Pokémon's head.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-97",
+      "name": "Skiploom",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Hoppip",
+      "evolvesTo": [
+        "Jumpluff"
+      ],
+      "abilities": [
+        {
+          "name": "Drifting Dodge",
+          "text": "If any damage is done to this Pokémon by attacks, flip a coin. If heads, prevent that damage.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flowery Zephyr",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "97",
+      "artist": "Mizue",
+      "rarity": "Shiny Rare",
+      "flavorText": "Skiploom enthusiasts can apparently tell where a Skiploom was born by the scent drifting from the flower on the Pokémon's head.",
+      "nationalPokedexNumbers": [
+        188
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/97.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/97_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    }
+  ]
+}

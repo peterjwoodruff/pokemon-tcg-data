@@ -1,0 +1,742 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Meltan",
+  "nationalPokedexNumber": 808,
+  "cardCount": 10,
+  "cards": [
+    {
+      "id": "smp-SM177",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Multiply",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for Meltan and put it onto your Bench. Then, shuffle your deck."
+        },
+        {
+          "name": "Beam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SM177",
+      "artist": "Shin Nagasawa",
+      "rarity": "Promo",
+      "flavorText": "It melts particles of iron and other metals found in the subsoil, so it can absorb them into its body of molten steel.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM177.png",
+        "large": "https://images.pokemontcg.io/smp/SM177_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm10-128",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Steel Melt",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "If your opponent's Active Pokémon is a Metal Pokémon, this attack does 40 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "128",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "flavorText": "It melts particles of iron and other metals found in the subsoil, so it can absorb them into its body of molten steel.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm10/128.png",
+        "large": "https://images.pokemontcg.io/sm10/128_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm10.json",
+        "set": {
+          "id": "sm10",
+          "name": "Unbroken Bonds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/05/03"
+        }
+      }
+    },
+    {
+      "id": "swsh3-129",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Beam",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "129",
+      "artist": "HYOGONOSUKE",
+      "rarity": "Common",
+      "flavorText": "It dissolves and eats metal. Circulating liquid metal within its body is how it generates energy.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh3/129.png",
+        "large": "https://images.pokemontcg.io/swsh3/129_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh3.json",
+        "set": {
+          "id": "swsh3",
+          "name": "Darkness Ablaze",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/08/14"
+        }
+      }
+    },
+    {
+      "id": "swsh8-188",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Single Strike"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Iron Intake",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Heal 30 damage from this Pokémon."
+        },
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "188",
+      "artist": "Teeziro",
+      "rarity": "Common",
+      "flavorText": "It melts particles of iron and other metals found in the subsoil, so it can absorb them into its body of molten steel.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh8/188.png",
+        "large": "https://images.pokemontcg.io/swsh8/188_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh8.json",
+        "set": {
+          "id": "swsh8",
+          "name": "Fusion Strike",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/11/12"
+        }
+      }
+    },
+    {
+      "id": "pgo-45",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Thunder Shock",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "45",
+      "artist": "Sumiyoshi Kizuki",
+      "rarity": "Common",
+      "flavorText": "It melts particles of iron and other metals found in the subsoil, so it can absorb them into its body of molten steel.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/pgo/45.png",
+        "large": "https://images.pokemontcg.io/pgo/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pgo.json",
+        "set": {
+          "id": "pgo",
+          "name": "Pokémon GO",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/07/01"
+        }
+      }
+    },
+    {
+      "id": "sv3-152",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Melt",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "152",
+      "artist": "Nobuhiro Imagawa",
+      "rarity": "Common",
+      "flavorText": "They live as a group, but when the time comes, one strong Meltan will absorb all the others and evolve.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/152.png",
+        "large": "https://images.pokemontcg.io/sv3/152_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv5-116",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Metal",
+            "Metal"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "116",
+      "artist": "Taiga Kayama",
+      "rarity": "Common",
+      "flavorText": "It dissolves and eats metal. Circulating liquid metal within its body is how it generates energy.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv5/116.png",
+        "large": "https://images.pokemontcg.io/sv5/116_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv5.json",
+        "set": {
+          "id": "sv5",
+          "name": "Temporal Forces",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/03/22"
+        }
+      }
+    },
+    {
+      "id": "sv5-179",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Metal",
+            "Metal"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "179",
+      "artist": "Masa",
+      "rarity": "Illustration Rare",
+      "flavorText": "It dissolves and eats metal. Circulating liquid metal within its body is how it generates energy.",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv5/179.png",
+        "large": "https://images.pokemontcg.io/sv5/179_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv5.json",
+        "set": {
+          "id": "sv5",
+          "name": "Temporal Forces",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/03/22"
+        }
+      }
+    },
+    {
+      "id": "sv7-102",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Stampede",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Beam",
+          "cost": [
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "102",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv7/102.png",
+        "large": "https://images.pokemontcg.io/sv7/102_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv7.json",
+        "set": {
+          "id": "sv7",
+          "name": "Stellar Crown",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/09/13"
+        }
+      }
+    },
+    {
+      "id": "sv7-103",
+      "name": "Meltan",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesTo": [
+        "Melmetal"
+      ],
+      "attacks": [
+        {
+          "name": "Knickknack Carrying",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Pokémon Tool card, reveal it, and put it into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Ram",
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "103",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        808
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv7/103.png",
+        "large": "https://images.pokemontcg.io/sv7/103_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv7.json",
+        "set": {
+          "id": "sv7",
+          "name": "Stellar Crown",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/09/13"
+        }
+      }
+    }
+  ]
+}

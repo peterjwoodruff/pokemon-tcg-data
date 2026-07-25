@@ -1,0 +1,1905 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Luxray",
+  "nationalPokedexNumber": 405,
+  "cardCount": 27,
+  "cards": [
+    {
+      "id": "dp1-7",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "48",
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "name": "Gleam Eyes",
+          "text": "Once during your turn, when you play Luxray from your hand to evolve 1 of your Pokémon, you may look at your opponent's hand. If your opponent's Bench isn't full, choose 1 Basic Pokémon from your opponent's hand, and put it onto his or her Bench. Then, switch it with the Defending Pokémon.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Lightning Star",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "80",
+          "text": "Move all Lightning Energy attached to Luxray to 1 of your Benched Pokémon. (Ignore this effect if you don't have any Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+30"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "7",
+      "artist": "Mikiko Takeda",
+      "rarity": "Rare Holo",
+      "flavorText": "It has eyes that can see through anything. It spots and captures prey hiding behind objects.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp1/7.png",
+        "large": "https://images.pokemontcg.io/dp1/7_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp1.json",
+        "set": {
+          "id": "dp1",
+          "name": "Diamond & Pearl",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/05/01"
+        }
+      }
+    },
+    {
+      "id": "dp6-8",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "51",
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "name": "Rivalry",
+          "text": "If your opponent has any Pokémon LV.X in play, each of Luxray's attacks does 50 more damage to the Active Pokémon (before applying Weakness and Resistance).",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Plasma",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "Search your discard pile for a Lightning Energy card and attach it to Luxray."
+        },
+        {
+          "name": "Shock Bolt",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100",
+          "text": "Discard all Lightning Energy attached to Luxray."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+30"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "number": "8",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare Holo",
+      "flavorText": "It has eyes that can see through anything. It spots and captures prey hiding behind objects.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp6/8.png",
+        "large": "https://images.pokemontcg.io/dp6/8_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp6.json",
+        "set": {
+          "id": "dp6",
+          "name": "Legends Awakened",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/08/01"
+        }
+      }
+    },
+    {
+      "id": "pop8-3",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "45",
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "name": "Intimidating Fang",
+          "text": "As long as Luxray is your Active Pokémon, any damage done by an opponent's attack is reduced by 10 (before applying Weakness and Resistance).",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Thunder",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "120",
+          "text": "Flip a coin. If tails, Luxray does 40 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+30"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "3",
+      "artist": "Ken Sugimori",
+      "rarity": "Rare",
+      "flavorText": "When its eyes gleam gold, it can spot hiding prey–even those taking shelter behind a wall.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pop8/3.png",
+        "large": "https://images.pokemontcg.io/pop8/3_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pop8.json",
+        "set": {
+          "id": "pop8",
+          "name": "POP Series 8",
+          "series": "POP",
+          "releaseDate": "2008/09/01"
+        }
+      }
+    },
+    {
+      "id": "pl2-9",
+      "name": "Luxray GL",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "SP"
+      ],
+      "level": "48",
+      "hp": "80",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Trash Bolt",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "70",
+          "text": "Discard an Energy card from your hand. (If you can't discard a card from your hand, this attack does nothing.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "9",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl2/9.png",
+        "large": "https://images.pokemontcg.io/pl2/9_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl2.json",
+        "set": {
+          "id": "pl2",
+          "name": "Rising Rivals",
+          "series": "Platinum",
+          "releaseDate": "2009/05/16"
+        }
+      }
+    },
+    {
+      "id": "pl2-109",
+      "name": "Luxray GL LV.X",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Level-Up",
+        "SP"
+      ],
+      "level": "X",
+      "hp": "110",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxray GL",
+      "rules": [
+        "Put this card onto your Active Luxray GL. Luxray GL LV.X can use any attack, Poké-Power, or Poké-Body from its previous level."
+      ],
+      "abilities": [
+        {
+          "name": "Bright Look",
+          "text": "Once during your turn (before your attack), when you put Luxray GL LV.X from your hand onto your Active Luxray GL, you may switch the Defending Pokémon with 1 of your opponent's Benched Pokémon.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flash Impact",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": "Does 30 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "number": "109",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare Holo LV.X",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl2/109.png",
+        "large": "https://images.pokemontcg.io/pl2/109_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl2.json",
+        "set": {
+          "id": "pl2",
+          "name": "Rising Rivals",
+          "series": "Platinum",
+          "releaseDate": "2009/05/16"
+        }
+      }
+    },
+    {
+      "id": "pl4-5",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "53",
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Flash",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        },
+        {
+          "name": "Gadget Bolt",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "If Luxray has a Pokémon Tool card attached to it, you may do 100 damage instead of 60 to the Defending Pokémon. If you do, discard that Pokémon Tool card."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "+30"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "number": "5",
+      "artist": "kawayoo",
+      "rarity": "Rare Holo",
+      "flavorText": "It can see clearly through walls to track down its prey and seek its lost young.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl4/5.png",
+        "large": "https://images.pokemontcg.io/pl4/5_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl4.json",
+        "set": {
+          "id": "pl4",
+          "name": "Arceus",
+          "series": "Platinum",
+          "releaseDate": "2009/11/04"
+        }
+      }
+    },
+    {
+      "id": "bw4-46",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Flash Impact",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "60",
+          "text": "Does 20 damage to 1 of your Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Crunch",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "46",
+      "artist": "Shin Nagasawa",
+      "rarity": "Rare Holo",
+      "flavorText": "It can see clearly through walls to track down its prey and seek its lost young.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw4/46.png",
+        "large": "https://images.pokemontcg.io/bw4/46_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw4.json",
+        "set": {
+          "id": "bw4",
+          "name": "Next Destinies",
+          "series": "Black & White",
+          "releaseDate": "2012/02/08"
+        }
+      }
+    },
+    {
+      "id": "xy2-34",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Fang Snipe",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "Your opponent reveals his or her hand. Discard a Trainer card you find there."
+        },
+        {
+          "name": "Wild Charge",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "This Pokémon does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "34",
+      "artist": "Hitoshi Ariga",
+      "rarity": "Rare",
+      "flavorText": "When its eyes gleam gold, it can spot hiding prey–even those taking shelter behind a wall.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy2/34.png",
+        "large": "https://images.pokemontcg.io/xy2/34_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy2.json",
+        "set": {
+          "id": "xy2",
+          "name": "Flashfire",
+          "series": "XY",
+          "releaseDate": "2014/05/07"
+        }
+      }
+    },
+    {
+      "id": "xy9-46",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": ""
+        },
+        {
+          "name": "Snarl",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100",
+          "text": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (after applying Weakness and Resistance)."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "46",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Rare",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy9/46.png",
+        "large": "https://images.pokemontcg.io/xy9/46_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy9.json",
+        "set": {
+          "id": "xy9",
+          "name": "BREAKpoint",
+          "series": "XY",
+          "releaseDate": "2016/02/03"
+        }
+      }
+    },
+    {
+      "id": "xy9-47",
+      "name": "Luxray BREAK",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "BREAK"
+      ],
+      "hp": "170",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxray",
+      "rules": [
+        "BREAK Evolution Rule: Luxray BREAK retains the attacks, Abilities, Weakness, Resistance, and Retreat Cost of its previous Evolution."
+      ],
+      "attacks": [
+        {
+          "name": "Wild Fury",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "130+",
+          "text": "Flip a coin until you get tails. This attack does 40 more damage for each heads."
+        }
+      ],
+      "number": "47",
+      "artist": "5ban Graphics",
+      "rarity": "Rare BREAK",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy9/47.png",
+        "large": "https://images.pokemontcg.io/xy9/47_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy9.json",
+        "set": {
+          "id": "xy9",
+          "name": "BREAKpoint",
+          "series": "XY",
+          "releaseDate": "2016/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm5-48",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "name": "Intimidating Fang",
+          "text": "As long as this Pokémon is your Active Pokémon, your opponent's Active Pokémon's attacks do 30 less damage (before applying Weakness and Resistance).",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Volt Bolt",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Discard all Lightning Energy from this Pokémon. This attack does 150 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "number": "48",
+      "artist": "Akira Komayama",
+      "rarity": "Rare Holo",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm5/48.png",
+        "large": "https://images.pokemontcg.io/sm5/48_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm5.json",
+        "set": {
+          "id": "sm5",
+          "name": "Ultra Prism",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/02/02"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH023",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Raid",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "60+",
+          "text": "If this Pokémon evolved from Luxio during this turn, this attack does 100 more damage."
+        },
+        {
+          "name": "Head Bolt",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SWSH023",
+      "artist": "Megumi Higuchi",
+      "rarity": "Promo",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH023.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH023_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swsh2-62",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Raid",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "60+",
+          "text": "If this Pokémon evolved from Luxio during this turn, this attack does 100 more damage."
+        },
+        {
+          "name": "Head Bolt",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "62",
+      "artist": "Hasuno",
+      "rarity": "Rare Holo",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh2/62.png",
+        "large": "https://images.pokemontcg.io/swsh2/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh2.json",
+        "set": {
+          "id": "swsh2",
+          "name": "Rebel Clash",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/05/01"
+        }
+      }
+    },
+    {
+      "id": "swsh45-33",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Raid",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "60+",
+          "text": "If this Pokémon evolved from Luxio during this turn, this attack does 100 more damage."
+        },
+        {
+          "name": "Head Bolt",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "33",
+      "artist": "Hasuno",
+      "rarity": "Rare Holo",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh45/33.png",
+        "large": "https://images.pokemontcg.io/swsh45/33_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh45.json",
+        "set": {
+          "id": "swsh45",
+          "name": "Shining Fates",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/02/19"
+        }
+      }
+    },
+    {
+      "id": "swsh5-48",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "Rapid Strike"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Electrostep",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 40 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Switch this Pokémon with 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Scar Strikes",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "100+",
+          "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 100 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "48",
+      "artist": "Kazuma Koda",
+      "rarity": "Rare Holo",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh5/48.png",
+        "large": "https://images.pokemontcg.io/swsh5/48_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh5.json",
+        "set": {
+          "id": "swsh5",
+          "name": "Battle Styles",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/03/19"
+        }
+      }
+    },
+    {
+      "id": "cel25c-109_A",
+      "name": "Luxray GL LV.X",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Level-Up",
+        "SP"
+      ],
+      "level": "X",
+      "hp": "110",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxray GL",
+      "rules": [
+        "Put this card onto your Active Luxray GL. Luxray GL LV. X can use any attack, Poké-Power, or Poké-Body from its previous Level."
+      ],
+      "abilities": [
+        {
+          "type": "Poké-Power",
+          "name": "Bright Look",
+          "text": "Once during your turn (before your attack), when you put Luxray GL LV.X from your hand onto your Active Luxray GL, you may switch the Defending Pokémon with 1 of your opponent's Benched Pokémon."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Flash Impact",
+          "damage": "60",
+          "text": "Does 30 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage.",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Metal",
+          "value": "-20"
+        }
+      ],
+      "number": "109",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Classic Collection",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/cel25c/109_A.png",
+        "large": "https://images.pokemontcg.io/cel25c/109_A_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/cel25c.json",
+        "set": {
+          "id": "cel25c",
+          "name": "Celebrations: Classic Collection",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/10/08"
+        }
+      }
+    },
+    {
+      "id": "swsh8-93",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Thunder Claws",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "90",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "93",
+      "artist": "Atsushi Furusawa",
+      "rarity": "Rare",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh8/93.png",
+        "large": "https://images.pokemontcg.io/swsh8/93_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh8.json",
+        "set": {
+          "id": "swsh8",
+          "name": "Fusion Strike",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/11/12"
+        }
+      }
+    },
+    {
+      "id": "swsh9-51",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Energy Crush",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "50×",
+          "text": "This attack does 50 damage for each Energy attached to all of your opponent's Pokémon."
+        },
+        {
+          "name": "Flash Impact",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "110",
+          "text": "This attack also does 30 damage to 1 of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "51",
+      "artist": "Ayaka Yoshida",
+      "rarity": "Rare",
+      "flavorText": "Luxray can see through solid objects. It will instantly spot prey trying to hide behind walls, even if the walls are thick.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh9/51.png",
+        "large": "https://images.pokemontcg.io/swsh9/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh9.json",
+        "set": {
+          "id": "swsh9",
+          "name": "Brilliant Stars",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/02/25"
+        }
+      }
+    },
+    {
+      "id": "swsh10-50",
+      "name": "Luxray V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "210",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Fang Snipe",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Your opponent reveals their hand. Discard a Trainer card you find there."
+        },
+        {
+          "name": "Radiating Pulse",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Discard 2 Energy from this Pokémon. Your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "50",
+      "artist": "AKIRA EGAWA",
+      "rarity": "Rare Holo V",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/50.png",
+        "large": "https://images.pokemontcg.io/swsh10/50_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "swsh10-168",
+      "name": "Luxray V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "210",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Fang Snipe",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Your opponent reveals their hand. Discard a Trainer card you find there."
+        },
+        {
+          "name": "Radiating Pulse",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Discard 2 Energy from this Pokémon. Your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "168",
+      "artist": "MUGENUP",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/168.png",
+        "large": "https://images.pokemontcg.io/swsh10/168_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "swsh12pt5-43",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "Rapid Strike"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Electrostep",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 40 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Switch this Pokémon with 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Scar Strikes",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "100+",
+          "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 100 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "43",
+      "artist": "sui",
+      "rarity": "Rare",
+      "flavorText": "Luxray's ability to see through objects comes in handy when it's scouting for danger.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12pt5/43.png",
+        "large": "https://images.pokemontcg.io/swsh12pt5/43_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12pt5.json",
+        "set": {
+          "id": "swsh12pt5",
+          "name": "Crown Zenith",
+          "series": "Sword & Shield",
+          "releaseDate": "2023/01/20"
+        }
+      }
+    },
+    {
+      "id": "swsh12pt5-44",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "name": "Explosiveness",
+          "text": "If this Pokémon is in your hand when you are setting up to play, you may put it face down as your Active Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Seeking Fang",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "50",
+          "text": "Search your deck for up to 2 Trainer cards, reveal them, and put them into your hand. Then, shuffle your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "44",
+      "artist": "Ryota Murayama",
+      "rarity": "Rare",
+      "flavorText": "Luxray can see through solid objects. It will instantly spot prey trying to hide behind walls, even if the walls are thick.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12pt5/44.png",
+        "large": "https://images.pokemontcg.io/swsh12pt5/44_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12pt5.json",
+        "set": {
+          "id": "swsh12pt5",
+          "name": "Crown Zenith",
+          "series": "Sword & Shield",
+          "releaseDate": "2023/01/20"
+        }
+      }
+    },
+    {
+      "id": "sv2-71",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Swelling Flash",
+          "text": "Once during your turn, if this Pokémon is in your hand and you have more Prize cards remaining than your opponent, you may put this Pokémon onto your Bench."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Wild Charge",
+          "damage": "180",
+          "text": "This Pokémon also does 20 damage to itself.",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "71",
+      "artist": "aoki",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/71.png",
+        "large": "https://images.pokemontcg.io/sv2/71_hires.png"
+      },
+      "flavorText": "It can see clearly through walls to track down its prey and seek its lost young.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-137",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "abilities": [
+        {
+          "name": "Swelling Flash",
+          "text": "Once during your turn, if this Pokémon is in your hand and you have more Prize cards remaining than your opponent, you may put this Pokémon onto your Bench.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Wild Charge",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "This Pokémon also does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "137",
+      "artist": "kantaro",
+      "rarity": "Shiny Rare",
+      "flavorText": "It can see clearly through walls to track down its prey and seek its lost young.",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/137.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/137_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv6-68",
+      "name": "Luxray ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Piercing Gaze",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "Your opponent reveals their hand. Discard a card you find there."
+        },
+        {
+          "name": "Volt Strike",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "250",
+          "text": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "68",
+      "artist": "PLANETA Yamashita",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/68.png",
+        "large": "https://images.pokemontcg.io/sv6/68_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "sv6-195",
+      "name": "Luxray ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Piercing Gaze",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "Your opponent reveals their hand. Discard a card you find there."
+        },
+        {
+          "name": "Volt Strike",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "250",
+          "text": "Discard all Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "195",
+      "artist": "PLANETA Yamashita",
+      "rarity": "Ultra Rare",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/195.png",
+        "large": "https://images.pokemontcg.io/sv6/195_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "me3-28",
+      "name": "Luxray",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesFrom": "Luxio",
+      "attacks": [
+        {
+          "name": "Incessant Onslaught",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70×",
+          "text": "This attack does 70 damage for each Prize card you have taken."
+        },
+        {
+          "name": "Strong Volt",
+          "cost": [
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "200",
+          "text": "Discard 2 Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "28",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        405
+      ],
+      "legalities": {
+        "standard": "Not Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me3-28/small",
+        "large": "https://images.scrydex.com/pokemon/me3-28/large"
+      },
+      "_source": {
+        "file": "cards/en/me3.json",
+        "set": {
+          "id": "me3",
+          "name": "Perfect Order",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/03/27"
+        }
+      }
+    }
+  ]
+}
