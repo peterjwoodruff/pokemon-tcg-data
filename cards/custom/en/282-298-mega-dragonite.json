@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Dragonite",
+  "hitpoints": "150",
+  "prevolveName": "Dragonair",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "282",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Perching on cliffs, it surveys land and sea like a benevolent, mildly terrifying guardian.",
+  "moves": [
+    {
+      "id": "CavoWntJ-iwxfE5mxchVN",
+      "name": "Helpful Nature",
+      "description": "Once per game, during your turn, search your deck for 2 cards and put them into your hand. Then shuffle.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "rmXDchfPYh_McsBXP559n",
+      "name": "Tempest Dive",
+      "description": "You may declare this attack at the start of battle. If you do, this Pokémon attacks first. __(This includes Raid battles. This Pokémon can attack first, even if it is not the first in order for the Battle Phase. After it attacks, resolve all other attacks in the original order.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "160",
+      "energyCost": [
+        {
+          "id": "4SAYVwLavRIcG-gk8CoH4",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "NYE9jyOdS25la5JgRqDB4",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "BOcZFN13sF-0bZRuDApuy",
+          "amount": 1,
+          "typeId": "4"
+        }
+      ]
+    }
+  ]
+}

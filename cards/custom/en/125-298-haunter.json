@@ -1,0 +1,46 @@
+{
+  "name": "Haunter",
+  "backgroundColor": "white",
+  "cardNumber": "125",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Gastly",
+  "dexStats": "NO. 093  Gas Pokemon  HT: 5'03\"  WT: 0.2 lbs.",
+  "dexEntry": "It offers handshakes with a grin that screams ‘trust me’—duration of numbness scales with your gullibility.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Dream Eater",
+      "description": "This attack does 40 damage for each sleep counter on the Defending Pokemon. Heal damage from this Pokemon equal to the damage dealt by this attack.",
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

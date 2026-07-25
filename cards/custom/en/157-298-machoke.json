@@ -1,0 +1,50 @@
+{
+  "name": "Machoke",
+  "backgroundColor": "white",
+  "cardNumber": "157",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 110,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Machop",
+  "dexStats": "NO. 067  Superpower Pokemon  HT: 4'11\"  WT: 155.4 lbs.",
+  "dexEntry": "It wears its belt like a trophy and adjusts it before every task, no matter how small.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Fire Punch",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Burned.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 5,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

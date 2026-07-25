@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Skeledirge",
+  "hitpoints": "140",
+  "prevolveName": "Crocalor",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "55",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "I watched it lull a whole clearing to sleep with a single, haunting note; even the fire seemed to listen.",
+  "moves": [
+    {
+      "id": "u7hoWf8XQUHmWvJhpTSX9",
+      "name": "Ghostlight",
+      "description": "Once during your turn, choose any number of Basic [R] and Basic [P] Energy cards in your discard pile. Shuffle those cards into your deck and put Burn counters on any Pokémon equal to the number of Energies put into your deck this way.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "_RPhx70zfiOwAfhbvvqKg",
+      "name": "Infernal Aria",
+      "description": "Discard a [R] Energy from this Pokemon. The Defending Pokemon is now Burned.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "id": "Vu5vG9JgFPjrYCH4OGrrN",
+          "amount": 2,
+          "typeId": "2"
+        },
+        {
+          "id": "GY-3k4WzZDF1L0SJeDaMH",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

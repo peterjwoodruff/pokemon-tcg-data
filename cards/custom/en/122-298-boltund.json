@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Boltund",
+  "hitpoints": "110",
+  "prevolveName": "Yamper",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "122",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "After a long run, it flops at my feet, panting happily while my pedometer begs for mercy.",
+  "moves": [
+    {
+      "id": "dasupUPMOkEVypS8oHGFu",
+      "name": "Fetch",
+      "description": "Once during your turn, find an Item or a Tool card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "vqoRz0PVBOkzANTwLw981",
+      "name": "Dig Up",
+      "description": "Return up to 2 Items or Tools cards from your Discard Pile to your hand.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "taJUaNgF5ZBzk4mwt0hnw",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

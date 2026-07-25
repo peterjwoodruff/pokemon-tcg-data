@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Donphan",
+  "hitpoints": "120",
+  "prevolveName": "Phanpy",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "163",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "My seismograph now distinguishes between ‘earthquake’ and ‘Donphan having fun.’",
+  "moves": [
+    {
+      "id": "Qvb88o0XcRmo8wrSvwGE3",
+      "name": "Faithful Defender",
+      "description": "Once during your turn, you may discard a card. If you do, return up to 2 Battle cards from your discard pile to your hand.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "2lxbcTqgBm-iB9PvrYn-S",
+      "name": "Earthquake",
+      "description": "This attack does 50 damage to each other Active Pokémon (including yours).",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "50",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "TFWMYYfgGLlZhvjOlpG7E",
+          "amount": 1,
+          "typeId": "6"
+        },
+        {
+          "id": "WNuWWIRKcgA-AhUWAew_G",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

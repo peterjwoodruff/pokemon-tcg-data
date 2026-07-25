@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Slowbro",
+  "hitpoints": "120",
+  "prevolveName": "Slowpoke",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 4,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "135",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The Shellder on its tail looks far more aware of me than Slowbro does.",
+  "moves": [
+    {
+      "id": "tEscFmmpQcBZqb_FejF6Q",
+      "name": "Trick Room",
+      "description": "Pokémon attack in order from highest Retreat cost to lowest Retreat cost instead of from lowest to highest. If multiple Pokémon are tied for Retreat cost, resolve their attacks in the opposite order. In a Raid, resolve attacks in opposite order.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "POFhPAFtHQlVWIBqsalk9",
+      "name": "Surf",
+      "description": "This attack does 40 damage to each of your Opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "PMGQsREPK5FzGAxv3LQmX",
+          "amount": 2,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

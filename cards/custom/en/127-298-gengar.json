@@ -1,0 +1,59 @@
+{
+  "name": "Gengar",
+  "backgroundColor": "white",
+  "cardNumber": "127",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 120,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 0,
+  "prevolveName": "Haunter",
+  "dexStats": "NO. 094  Shadow Pokemon  HT: 4'11\"  WT: 89.3 lbs.",
+  "dexEntry": "Some nights my own shadow waves at me; if it waves back, I know Gengar has arrived.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Sweet Dreams",
+      "description": "When your opponent plays a Supporter, put 2 Sleep counters on an Active Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Shadow Ball",
+      "description": "",
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 6
+}

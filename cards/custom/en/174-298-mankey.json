@@ -1,0 +1,56 @@
+{
+  "name": "Mankey",
+  "backgroundColor": "white",
+  "cardNumber": "174",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 056  Pig Monkey Pokemon  HT: 1'08\"  WT: 61.7 lbs.",
+  "dexEntry": "When it calms down, it falls asleep instantly, leaving you wondering if you dreamed the chaos.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Low Kick",
+      "description": "This counts as a [F] attack.",
+      "damageAmount": "20",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Lick",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed.",
+      "damageAmount": "10",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 5,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Kabutops",
+  "hitpoints": "120",
+  "prevolveName": "Kabuto",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "181",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "In battle it stands utterly still until something moves—then the world narrows to a single, fatal slash.",
+  "moves": [
+    {
+      "id": "h89jLtxX92Ll2r0XQ-XIE",
+      "name": "Drag Under",
+      "description": "Once per Battle Phase, you may discard a Basic [W] Energy attached to this Pokémon. If you do, negate the effect of a Battle card. __(You may choose to do this once the Battle card is declared.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "HGfpGdVRUaE28OrtA29N3",
+      "name": "Hydro Cutter",
+      "description": "Flip a coin for each Basic [F] or [W] attached to the Active Pokémon on your team. This attack does 20 more damage for each heads.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "Q2COg6sTNFAs5PwM5NpdO",
+          "amount": 1,
+          "typeId": "6"
+        }
+      ]
+    }
+  ]
+}

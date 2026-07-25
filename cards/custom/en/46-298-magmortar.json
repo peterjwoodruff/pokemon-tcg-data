@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Magmortar",
+  "hitpoints": "120",
+  "prevolveName": "Magmar",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "46",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "After each blast it shakes its wrists as though they’re just slightly stiff, like an artist stretching between masterpieces.",
+  "moves": [
+    {
+      "id": "9ZvEcuIQYAF84iO_i6vpg",
+      "name": "Hot Metal",
+      "description": "When attacking, Pokémon on your team do 20 additional damage if the Defending Pokémon has a Tool attached.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "5LswQSef54mfsvmUZEQVH",
+      "name": "Heat Wave",
+      "description": "Put 2 Burn counters on each of your Opponent's Active Pokémon that has a Tool attached.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "50",
+      "energyCost": [
+        {
+          "id": "uYQgJdHv4hivK6QEMi90N",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "V9Abc32n5F-9NErM1Wriq",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

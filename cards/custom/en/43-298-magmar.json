@@ -1,0 +1,65 @@
+{
+  "name": "Magmar",
+  "backgroundColor": "white",
+  "cardNumber": "43",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 126  Spitfire Pokemon  HT: 4'03\"  WT: 98.1 lbs.",
+  "dexEntry": "Leaves soot fingerprints on everything it touches; my field bag now resembles a charcoal sketch.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Fire Punch",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Burned.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Smog",
+      "description": "The Defending Pokemon is now Poisoned.",
+      "damageAmount": "10",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

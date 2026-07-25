@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "resistanceTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Alolan Raichu",
+  "hitpoints": "120",
+  "prevolveName": "Pikachu",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "108",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It floats on its tail like a psychic surfboard, lazily circling my head while I take notes.",
+  "moves": [
+    {
+      "id": "23E6PUgmg5ca3kMoHgPZ4",
+      "name": "Amp Up",
+      "description": "When you play an Item card, this Pokemon gets +2 Atk. At the start of your turn, remove all Atk stat changes on this Pokemon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "gOKntqTp_izbd3hqzYljV",
+      "name": "Mindbolt",
+      "description": "Look at your Opponent's hand and choose a Supporter card there. They put that card on the bottom of their deck. __(In a Raid, look at and select from the remaining Boss's cards.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "p5g7Rjy6UgLnfHSwhiWaO",
+          "amount": 1,
+          "typeId": "4"
+        },
+        {
+          "id": "kV2-kQVlRObF-L-NygsNT",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

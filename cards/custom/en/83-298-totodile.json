@@ -1,0 +1,46 @@
+{
+  "name": "Totodile",
+  "backgroundColor": "white",
+  "cardNumber": "83",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 158  Big Jaw Pokemon  HT: 2'00\"  WT: 20.9 lbs.",
+  "dexEntry": "It chomps anything that looks remotely chewable, including my boots, my notes, and once a camera tripod.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Water Gun",
+      "description": "This attack does 30 additional damage for each Basic [W] energy attached to this Pokemon, not used to pay for this attack's cost.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 3
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

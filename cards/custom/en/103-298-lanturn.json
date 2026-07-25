@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Lanturn",
+  "hitpoints": "100",
+  "prevolveName": "Chinchou",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "103",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It herds small fish with gentle pulses of light, like a shepherd with a very fancy flashlight.",
+  "moves": [
+    {
+      "id": "UDNF7F5CAOaK4xB72aYDu",
+      "name": "Electric Field",
+      "description": "When an Active Pokémon on your team takes damage from an attack, it gets +1 Atk for each Basic [L] Energy attached to it.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "5XiOBFYsB_GbIlJFjdzRC",
+      "name": "Electro Ball",
+      "description": "This attack does 30 damage to each of your Opponent's Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "30",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "tZ6SF7R6ReAp7FRrWIsvw",
+          "amount": 1,
+          "typeId": "4"
+        }
+      ]
+    }
+  ]
+}

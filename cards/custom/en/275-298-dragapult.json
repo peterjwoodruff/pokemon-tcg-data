@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Dragapult",
+  "hitpoints": "110",
+  "prevolveName": "Drakloak",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "275",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Launches Dreepy like living missiles; the Dreepy cheer, which is frankly the most alarming part.",
+  "moves": [
+    {
+      "id": "tjtsWDH2-SYxC2AEsRk7S",
+      "name": "Dreepy Launcher",
+      "description": "When 1 of your [R], [D], or [N] Pokémon attacks, you may remove a Dreepy or Drakloak card from under this Pokémon from the game. If you do, that attack does 40 more damage to the Defending Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "8eWJ1RlP4SpK6qDCdsdlw",
+      "name": "Spectral Crossfire",
+      "description": "If this Pokémon has at least 1 extra Basic [D] Energy attached (in addition to this attack's cost), do 60 damage to another of your opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "YlRzKSgrEPBn-P7yfEruQ",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "wRmnKp_TM9XWx-r7gdPDV",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

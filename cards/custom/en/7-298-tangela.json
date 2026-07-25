@@ -1,0 +1,56 @@
+{
+  "name": "Tangela",
+  "backgroundColor": "white",
+  "cardNumber": "7",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 114  Vine Pokemon  HT: 3'03\"  WT: 77.2 lbs.",
+  "dexEntry": "It presents me with stolen berries wrapped in vines like awkward gifts, then hides deeper in its own tangle when I thank it.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Call for Family",
+      "description": "Find a Pokemon that evolves from one of your Pokemon.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Bind",
+      "description": "Remove all Atk and Def stat changes from the Defending Pokemon.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

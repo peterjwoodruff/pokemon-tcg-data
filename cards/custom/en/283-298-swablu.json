@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "11",
+  "subtypeId": "1",
+  "weaknessTypeId": "4",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Swablu",
+  "hitpoints": "70",
+  "dexStats": "NO. 333  Cotton Bird Pokemon  HT: 1'04\"  WT: 2.6 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "283",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It insists on cleaning my hair with its cottony wings, chirping disapproval at every tangle.",
+  "moves": [
+    {
+      "id": "fWgzif01NkaxRi8DWBeKI",
+      "name": "Cloud Drift",
+      "description": "Draw a card. You may switch this Pokemon with 1 of your Benched Pokemon.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": []
+    },
+    {
+      "id": "qYkbiOMZqr6zbjI-m6m0L",
+      "name": "Storm Chirp",
+      "description": "If this Pokémon has any Basic [L] Energy attached, this attack also does 20 damage to each of your Opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "id": "BUmuaxMo8ApyIo7gRF5zO",
+          "amount": 1,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Magnezone",
+  "hitpoints": "120",
+  "prevolveName": "Magneton",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "216",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It hovers silently, a metal saucer judging all your outdated electronics.",
+  "moves": [
+    {
+      "id": "FifDpID5dHK9VPRcZ6Nph",
+      "name": "Magnetic Orbit",
+      "description": "Pokémon on your team with a Basic [M] Energy attached can have up to 2 Tools cards attached to them.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "GOlVyhWSDuMnoSdg8d9sZ",
+      "name": "Polar Cannon",
+      "description": "If this Pokemon has a Tool equipped, the Defending Pokemon can't retreat during your opponent's next turn.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "v3S0572OS39fcefdeV2vU",
+          "amount": 1,
+          "typeId": "8"
+        }
+      ]
+    }
+  ]
+}

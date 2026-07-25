@@ -1,0 +1,60 @@
+{
+  "name": "Wailmer",
+  "backgroundColor": "white",
+  "cardNumber": "80",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 320  Ball Whale Pokemon  HT: 6'07\"  WT: 286.6 lbs.",
+  "dexEntry": "It will happily push drifting boats back to shore, then bump them once more for fun.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Water Spout",
+      "description": "Find any number of Basic [W] energy cards from the top 5 cards of your deck.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Heavy Slam",
+      "description": "",
+      "damageAmount": "70",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 8
+        },
+        {
+          "amount": 2,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

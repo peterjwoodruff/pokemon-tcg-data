@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Wailord",
+  "hitpoints": "160",
+  "prevolveName": "Wailmer",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "82",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Despite its size, it is careful around fishing boats, adjusting its course with a gentleness that feels almost deliberate.",
+  "moves": [
+    {
+      "id": "h7PXeHBZe-sXgFUpG2pip",
+      "name": "Flooded Battlefield",
+      "description": "When your opponent plays a Battle card, you may return a Basic [W] Energy from this Pokémon to your hand. If you do, negate the effect of that card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "eDTNr02xb8wUxcz7mPmEI",
+      "name": "Harbor Wall",
+      "description": "Until the end of this Battle Phase, attacks do 20 less damage to Active Pokémon on your team.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "id": "e6fI2JuoKct5Cin7IDKYV",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "vKjvQwP02xQrPXUIScPBR",
+          "amount": 1,
+          "typeId": "8"
+        },
+        {
+          "id": "qRKLvcLTKZRvypWstuZGY",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

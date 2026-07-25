@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Steelix",
+  "hitpoints": "110",
+  "prevolveName": "Onix",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 4,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "219",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It can burrow straight through bedrock, leaving polished tunnels and terrified geologists behind.",
+  "moves": [
+    {
+      "id": "QUU4KTGt5O6IURPIOfeTu",
+      "name": "Sturdy",
+      "description": "Pokémon on your team take 10 less damage from attacks if they have a Basic [M] Energy attached to them.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "bjJbUfwZPmFhGd_INM4nw",
+      "name": "Tail Slam",
+      "description": "Flip 3 coins. This attack does 20 damage for each heads.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20x",
+      "energyCost": [
+        {
+          "id": "dxUgOKrdjXdBfkgPiDcqN",
+          "amount": 1,
+          "typeId": "8"
+        }
+      ]
+    }
+  ]
+}

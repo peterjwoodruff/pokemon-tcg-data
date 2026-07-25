@@ -1,0 +1,56 @@
+{
+  "name": "Gastly",
+  "backgroundColor": "white",
+  "cardNumber": "123",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 092  Gas Pokemon  HT: 4'03\"  WT: 0.2 lbs.",
+  "dexEntry": "Smells faintly of balloons and pranks; my field assistants refuse to camp near it anymore.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Lick",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed.",
+      "damageAmount": "10",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Smokescreen",
+      "description": "The Defending Pokemon gets -1 Atk, plus an additional -1 Atk for each time this Pokemon has evolved.",
+      "damageAmount": "Atk-",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 5,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 6
+}

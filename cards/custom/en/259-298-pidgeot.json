@@ -1,0 +1,55 @@
+{
+  "name": "Pidgeot",
+  "backgroundColor": "white",
+  "cardNumber": "259",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 130,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 0,
+  "prevolveName": "Pidgeotto",
+  "dexStats": "NO. 018  Bird Pokemon  HT: 4'11\"  WT: 87.1 lbs.",
+  "dexEntry": "At maximum speed, it’s a streak of color and a lingering gust; my hat is still missing.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Sky Survey",
+      "description": "Once during your turn, find a card from the top 3 cards of your deck.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Aerial Ace",
+      "description": "You may switch this Pokemon with one of your Benched Pokemon.",
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "amount": 3,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 6
+}

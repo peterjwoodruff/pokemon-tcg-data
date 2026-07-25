@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "11",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Bibarel",
+  "hitpoints": "110",
+  "prevolveName": "Bidoof",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "247",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "An accomplished dam builder; it has redesigned the local river and, unintentionally, my research schedule.",
+  "moves": [
+    {
+      "id": "_HePFPtwt-OMddXWPesHt",
+      "name": "Driftwood Salvage",
+      "description": "Once during your turn, you may choose 3 cards from your discard pile and remove them from the game. If you do, draw a card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "dktRIjSQbrkc25fN15BDy",
+      "name": "Dam Break",
+      "description": "This attack does 20 damage to each of your Opponent's Active Pokémon for each Basic [W] Energy used to pay for this attack.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "id": "-FL-UTRe8hJFtwG0us-Rl",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mamoswine",
+  "hitpoints": "140",
+  "prevolveName": "Piloswine",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "77",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Flocks of smaller Pokemon take shelter under its fur during storms, turning it into a grumbling, mobile cave.",
+  "moves": [
+    {
+      "id": "sBTo6FfMzBqKWsUarZbQn",
+      "name": "Permafrost Shield",
+      "description": "Whenever one of your Opponent's Active Pokémon gets one or more Freeze counters, heal 20 damage from each Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "AbqU8ySFJwM-67uANCDn3",
+      "name": "Icequake",
+      "description": "This attack does 60 damage to all Active Frozen Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "dcQZB6xcvG-mfAyaUnJdL",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "KN3AMyboIg9rPFW7jAI5L",
+          "amount": 1,
+          "typeId": "6"
+        }
+      ]
+    }
+  ]
+}

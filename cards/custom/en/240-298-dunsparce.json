@@ -1,0 +1,56 @@
+{
+  "name": "Dunsparce",
+  "backgroundColor": "white",
+  "cardNumber": "240",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 206  Land Snake Pokemon  HT: 4'11\"  WT: 30.9 lbs.",
+  "dexEntry": "It seems content to simply exist, occasionally wiggling in a way that confuses predators and researchers alike.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Rummage",
+      "description": "Discard 1 card from your hand. Draw 2 cards.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Mud-Slap",
+      "description": "The Defending Pokemon gets -1 Def, plus an additional -1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

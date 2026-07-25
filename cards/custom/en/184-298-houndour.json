@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "1",
+  "weaknessTypeId": "3",
+  "resistanceTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Houndour",
+  "hitpoints": "50",
+  "dexStats": "NO. 228  Dark Pokemon  HT: 2'00\"  WT: 23.8 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "184",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Guards my campsite at night yet steals my breakfast in the morning—apparently both are its duties.",
+  "moves": [
+    {
+      "id": "NaLEw512Vdo18HzzKNgT7",
+      "name": "Snarl",
+      "description": "",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "id": "b3goGex1ZTP6OMtW6KuQS",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    },
+    {
+      "id": "08o5QzSTTgmuEhXEBQZPn",
+      "name": "Puppy Pile",
+      "description": "This attack does 10 damage, plus damage equal to the damage dealt by the last Puppy Pile attack this Battle Phase.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "10",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "hA0tIiZzMxElFVsU3MItD",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

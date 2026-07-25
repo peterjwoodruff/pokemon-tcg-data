@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Bellossom",
+  "hitpoints": "130",
+  "prevolveName": "Gloom",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "16",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it dances, nearby flowers subtly lean in the same direction, as if it were conducting a very cheerful photosynthesis orchestra.",
+  "moves": [
+    {
+      "id": "gh1xBUQpkTax_axETzDKI",
+      "name": "Sunlit Search",
+      "description": "Once during your turn, you may search your deck for an Pokemon card, reveal it, and put it into your hand. Shuffle.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "IGvwawOTxrDYeGyK7-An7",
+      "name": "Flower Dance",
+      "description": "Heal 30 damage from each of your Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "90",
+      "energyCost": [
+        {
+          "id": "-uxcaIDdQe6QwaXyCG-Vt",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "KKuY7WWBcgzX3fR7xP-sA",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

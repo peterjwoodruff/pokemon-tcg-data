@@ -1,0 +1,59 @@
+{
+  "name": "Raichu",
+  "backgroundColor": "white",
+  "cardNumber": "107",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 0,
+  "prevolveName": "Pikachu",
+  "dexStats": "NO. 026  Mouse Pokemon  HT: 2'07\"  WT: 66.1 lbs.",
+  "dexEntry": "In battle it stores charge until its fur stands on end, then releases it all in one smug thunderclap.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Electric Relay",
+      "description": "Whenever one of your Pokemon becomes active (including this one), it gets +1 Atk.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Thunderbolt",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed. If tails, this Pokemon does 40 damage to itself.",
+      "damageAmount": "70",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 8
+}

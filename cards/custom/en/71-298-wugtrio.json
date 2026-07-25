@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Wugtrio",
+  "hitpoints": "100",
+  "prevolveName": "Wiglett",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "71",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Three heads, one body, zero agreement on which way to wriggle—watching it move is like observing an argument.",
+  "moves": [
+    {
+      "id": "beBHduvHCsTz7uCkz6LcD",
+      "name": "Wriggling Bait",
+      "description": "Once during your turn, you may discard a card and give this Pokémon -1 Def. If you do, switch 1 of your Opponent's Active Pokémon with 1 of their Benched Pokémon. __(You choose both. You can't use this in a Raid.)__ ",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "gVVV0m_EAqf2nuDwpJTPG",
+      "name": "Triple Dive",
+      "description": "Flip 3 coins. This attack does 20 damage to 1 of your Opponent's Active Pokémon for each heads. If you got at least 2 heads, instead this attack does that much damage to each of your Opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "Xzo_jXXMwZsvijuyzX9km",
+          "amount": 1,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

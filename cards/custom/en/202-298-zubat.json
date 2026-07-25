@@ -1,0 +1,61 @@
+{
+  "name": "Zubat",
+  "backgroundColor": "white",
+  "cardNumber": "202",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 041  Bat Pokemon  HT: 2'07\"  WT: 16.5 lbs.",
+  "dexEntry": "In swarms, they form a chittering cloud that moves like a single, squeaky organism.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Quick Attack",
+      "description": "You may declare this attack at the start of battle. If you do, this Pokemon attacks first.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Gust",
+      "description": "Switch the Defending Pokemon with one of your opponent's Benched Pokemon. (They choose.)",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 6
+}

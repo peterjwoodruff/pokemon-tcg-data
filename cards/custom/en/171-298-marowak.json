@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Marowak",
+  "hitpoints": "110",
+  "prevolveName": "Cubone",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "171",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Campfire stories are never the same once Marowak begins tapping a rhythm that sounds eerily like marching.",
+  "moves": [
+    {
+      "id": "dN87xtS1oXZRXCPZ3yhgB",
+      "name": "Bone Rhythm",
+      "description": "When you flip a coin(s) during the Battle Phase, you may re-flip 1 of those coins. You may use this ability, equal to the number of Basic [F] Energy attached to Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "WRbyUNjqwx4PFTJQr1ryp",
+      "name": "Bonemerang",
+      "description": "Flip a coin. If heads, this Pokémon can use this attack again.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "BBh4Uzhc_zJ8jFLWuoHLE",
+          "amount": 1,
+          "typeId": "6"
+        }
+      ]
+    }
+  ]
+}

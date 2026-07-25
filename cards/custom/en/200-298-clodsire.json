@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Clodsire",
+  "hitpoints": "120",
+  "prevolveName": "Paldean Wooper",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "200",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Despite its dopey grin, it quietly steps between me and danger with surprising reliability.",
+  "moves": [
+    {
+      "id": "d9TqsFRGb2aNPizMM7Wu_",
+      "name": "Stuck in the Muck",
+      "description": "Your opponent's Poisoned Active Pokémon's Retreat cost is [C][C] more.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "MKQkEN0hiIWND-GNvvu_h",
+      "name": "Mud Shot",
+      "description": "Remove any number of cards from your Opponent's discard pile. Put Poison counters on the Defending Pokémon equal to half the cards removed this way, rounded down. __(In a Raid, put the removed cards on the bottom of the Boss's deck.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "POWH-4290LeQio-m24ca5",
+          "amount": 2,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

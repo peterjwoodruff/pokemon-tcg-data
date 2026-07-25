@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Walrein",
+  "hitpoints": "150",
+  "prevolveName": "Sealeo",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "93",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It lounges at the edge of floes like a royal on a chilly throne, letting smaller Pokemon climb over its bulk.",
+  "moves": [
+    {
+      "id": "pM38M9KlNn147i7OEJqOH",
+      "name": "Deep Freeze",
+      "description": "Once during your turn, you may discard a card. If you do, choose 1 of your Opponent's Active Pokémon. Put 2 Freeze counters on that Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "y6G8ktgt5ryWUOF2wZj7Z",
+      "name": "Icequake",
+      "description": "This attack does 60 damage to all Active Frozen Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "kqAdeFDVTg9McGm9hDe0p",
+          "amount": 1,
+          "typeId": "3"
+        },
+        {
+          "id": "rBFxllVoDaoKtr7Nx8hKd",
+          "amount": 1,
+          "typeId": "6"
+        }
+      ]
+    }
+  ]
+}

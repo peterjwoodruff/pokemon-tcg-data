@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "7",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Alakazam",
+  "hitpoints": "110",
+  "prevolveName": "Kadabra",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "148",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Every time it opens its eyes fully, the air vibrates as if my thoughts have just been audited.",
+  "moves": [
+    {
+      "id": "35FhpOxjeKdHQQTtQLjdK",
+      "name": "Psychic Wall",
+      "description": "When an attack would do more than 50 damage to this Pokémon, it does 0 damage instead. __(In a Raid, the Boss will use the strongest attack that is 50 base damage or under against this Pokémon.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "O6boUDyI86ph8BtacWNPV",
+      "name": "Mind Pulse",
+      "description": "Your opponent reveals their hand. Choose one card from those cards and they put it on the bottom of their deck. __(In a Raid, look at and select from the remaining Boss cards.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "PMaEmmkTsR8vkjPWOduTr",
+          "amount": 2,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

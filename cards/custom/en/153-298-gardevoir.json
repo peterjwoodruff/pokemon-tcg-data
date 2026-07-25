@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Gardevoir",
+  "hitpoints": "120",
+  "prevolveName": "Kirlia",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "153",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It steps between danger and its trainer without hesitation, eyes burning with protective resolve.",
+  "moves": [
+    {
+      "id": "OomRxMXZE_3jgbFLRasZq",
+      "name": "Healing Glow",
+      "description": "During your turn, you may remove 1 status counter from each Active Pokémon on your team. Heal 10 damage from that Pokémon for each counter removed this way.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "QaJo4_izJdRDvFHT1xRdg",
+      "name": "Moonblast",
+      "description": "The Defending Pokémon gets -2 Atk.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "id": "gQ_2XQ68CTbv-Ns2PSw0E",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "jBTqjUDYEmmeUZXsh7FmR",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

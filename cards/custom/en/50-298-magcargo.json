@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Magcargo",
+  "hitpoints": "130",
+  "prevolveName": "Slugma",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "50",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it tucks in its head, the shell glows from the inside like a kiln full of secrets.",
+  "moves": [
+    {
+      "id": "d1xRblBNuOxjshCz8s_3d",
+      "name": "Smelt",
+      "description": "Once during your turn, you may discard a Basic [R] Energy from your hand. If you do, destroy all Tools attached to your opponent's Active Pokémon. Pokémon with Tools destroyed this way are now Burned.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "XjgNDOFUYFynw4IC_Q4p-",
+      "name": "Lava Plume",
+      "description": "If the non-Boss Defending Pokémon is Burned, it is KO'd.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "70",
+      "energyCost": [
+        {
+          "id": "06WE6qFwPsTF0S0QhYy4O",
+          "amount": 2,
+          "typeId": "2"
+        }
+      ]
+    }
+  ]
+}

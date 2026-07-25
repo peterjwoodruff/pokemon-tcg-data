@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Gardevoir",
+  "hitpoints": "130",
+  "prevolveName": "Kirlia",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "154",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its gown-like body seems to ripple like starlight when it channels power.",
+  "moves": [
+    {
+      "id": "59Q5rHdGwtchc0BC-Sqne",
+      "name": "Fairy Veil",
+      "description": "When you play a Supporter, draw a card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "w9gKxsVIQrPGOtdSri0uh",
+      "name": "Dazzle Cannon",
+      "description": "Put 3 Confusion counters on the Defending Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "energyCost": [
+        {
+          "id": "6295ndfQcJtkCDzvozKqw",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "fT2aa4Mp1n32zWNehspu5",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "DmU3HiNKTyBcTvN_14V8l",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

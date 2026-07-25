@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "1",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Spheal",
+  "hitpoints": "60",
+  "dexStats": "NO. 363  Clap Pokemon  HT: 2'07\"  WT: 87.1 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "90",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The rounder it gets, the happier it seems; I suspect a direct correlation between circumference and joy.",
+  "moves": [
+    {
+      "id": "0gxq5-yB9bhaIOivceboy",
+      "name": "Icy Tackle",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Frozen",
+      "order": 0,
+      "isAbility": false,
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "id": "s_JOE4_ObXLoemHSPwbvQ",
+          "amount": 1,
+          "typeId": "3"
+        }
+      ]
+    },
+    {
+      "id": "jKKx7zOe8kMB1YyKqrPZY",
+      "name": "Puppy Pile",
+      "description": "This attack does 10 damage, plus damage equal to the damage dealt by the last Puppy Pile attack this Battle Phase.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "10",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "i4h1lHHtLitEnBtN8o9hD",
+          "amount": 2,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

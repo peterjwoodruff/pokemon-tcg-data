@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Hydreigon",
+  "hitpoints": "130",
+  "prevolveName": "Zweilous",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "297",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Legends call it the Brutal Pokemon; after seeing it reduce boulders to dust mid-flight, I see their point.",
+  "moves": [
+    {
+      "id": "4adNTPqRqzXbMKYD6Gq02",
+      "name": "Plotting Heads",
+      "description": "Once per game, during your turn, you may discard a card. If you do, this Pokémon gets +3 Atk and +3 Def.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "DB4OHnDrN_9J_1f3d52bW",
+      "name": "Tyrant's Hex",
+      "description": "This attack does damage to up to 3 of your opponent's Active Pokémon, equal to 20 times the number of cards in your opponent's hand. __(A Raid Boss's hand is the cards it drew this turn, including Minion Attack cards.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "N1oKRakvw4LH1cdCnrKUX",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "zgNHvqldqKD3-x2kCp1UP",
+          "amount": 1,
+          "typeId": "7"
+        },
+        {
+          "id": "5-EiPnWKrWHzK_WafNotv",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

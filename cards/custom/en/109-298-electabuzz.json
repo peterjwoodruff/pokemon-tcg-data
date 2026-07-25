@@ -1,0 +1,56 @@
+{
+  "name": "Electabuzz",
+  "backgroundColor": "white",
+  "cardNumber": "109",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 125  Electric Pokemon  HT: 3'07\"  WT: 66.1 lbs.",
+  "dexEntry": "Crackles with static even at rest; streetlights flicker as it strolls past like a living power surge.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Charge Beam",
+      "description": "You may attach a Basic [L] Energy card from your discard pile to this Pokemon.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Focus Energy",
+      "description": "This Pokemon gets +1 Atk, plus an additional +1 Atk for each time this Pokemon has evolved.",
+      "damageAmount": "Atk+",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 8
+}

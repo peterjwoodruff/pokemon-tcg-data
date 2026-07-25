@@ -1,0 +1,59 @@
+{
+  "name": "Charizard",
+  "backgroundColor": "white",
+  "cardNumber": "61",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 140,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Charmeleon",
+  "dexStats": "NO. 006  Flame Pokemon  HT: 5'07\"  WT: 199.5 lbs.",
+  "dexEntry": "When it unleashes a full blast, the rock face glows orange; my notes describe it as ‘majestic’ and ‘please don’t do that again.’",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Energy Burn",
+      "description": "Once during your turn, you may discard a card from your hand. If you do, attach any number of Basic [R] Energy card from your discard pile to your Active Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Fire Spin",
+      "description": "You may discard any number of Basic [R] Energy from this Pokemon. If you do, this attack does 60 more damage for each discarded energy.",
+      "damageAmount": "60+",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 2
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 6
+}

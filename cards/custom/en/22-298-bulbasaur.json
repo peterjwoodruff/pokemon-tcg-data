@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "1",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Bulbasaur",
+  "hitpoints": "50",
+  "dexStats": "NO. 001  Seed Pokemon  HT: 2'04\"  WT: 15.2 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "22",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It sniffs new plants before it eats them, as if reviewing their flavor and life choices simultaneously.",
+  "moves": [
+    {
+      "id": "Ym4L-KeSwPkSuPrScTEaS",
+      "name": "Sweet Scent",
+      "description": "Heal 10 damage from each Active Pokémon on your team, or remove up to 3 Status Counters from among Pokémon on your team.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": []
+    },
+    {
+      "id": "l4JuzznbQY5z1DXib7cSh",
+      "name": "Leech Seed",
+      "description": "This attack does 20 more damage for each time this Pokemon has evolved. Heal damage from this Pokemon equal to half the damage dealt by this attack (rounded down).",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "id": "ONboEaMHgaEHkinefVJPV",
+          "amount": 1,
+          "typeId": "1"
+        }
+      ]
+    }
+  ]
+}

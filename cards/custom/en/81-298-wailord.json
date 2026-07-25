@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "3",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Wailord",
+  "hitpoints": "160",
+  "prevolveName": "Wailmer",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "81",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its shadow alone darkens the waves; seeing it surface is like watching a living island draw breath.",
+  "moves": [
+    {
+      "id": "XJMif9oOWY4IsWYqIGcS6",
+      "name": "Deep-Sea Reservoir",
+      "description": "Once during your turn, you may move 1 Basic [W] Energy from 1 of your Benched Pokémon to 1 of your Active Pokémon. If you do, heal 60 damage from that Active Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "L-wCTRTxx4CgMjoWb2spk",
+      "name": "Tsunami",
+      "description": "This attack does 100 damage to each of your opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "100",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "m3f0LRhB-X_beA7Bgz0qT",
+          "amount": 4,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

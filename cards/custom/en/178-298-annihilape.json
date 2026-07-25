@@ -1,0 +1,59 @@
+{
+  "name": "Annihilape",
+  "backgroundColor": "white",
+  "cardNumber": "178",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 130,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Primeape",
+  "dexStats": "NO. 979  Rage Monkey Pokemon  HT: 3'11\"  WT: 123.5 lbs.",
+  "dexEntry": "It pummels the ground in rhythmic bursts, each blow echoing like a drum of some long-dead war.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Grudge Spirit Transfer",
+      "description": "Once during your turn, you may move 2 damage counter from this Pokemon to 1 of your opponent's Active Pokemon.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Poltergeist Pummel",
+      "description": "The Defending Pokemon and this Pokemon are now Confused.",
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        },
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 5,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

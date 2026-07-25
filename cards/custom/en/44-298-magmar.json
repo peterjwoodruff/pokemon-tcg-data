@@ -1,0 +1,60 @@
+{
+  "name": "Magmar",
+  "backgroundColor": "white",
+  "cardNumber": "44",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 80,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 126  Spitfire Pokemon  HT: 4'03\"  WT: 98.1 lbs.",
+  "dexEntry": "It waddles with a kind of molten swagger, confidently ignoring the concept of fire safety.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Thunder Punch",
+      "description": "Flip a coin. If heads, this attack does 20 more damage. If tails, this Pokemon does 20 damage to itself.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Leer",
+      "description": "The Defending Pokemon gets -1 Def, plus an additional -1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def-",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

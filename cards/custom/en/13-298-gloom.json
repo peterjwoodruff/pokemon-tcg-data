@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "2",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Gloom",
+  "hitpoints": "100",
+  "prevolveName": "Oddish",
+  "prevolveImageSize": 0.5,
+  "dexStats": "NO. 044  Weed Pokemon  HT: 2'07\"  WT: 19.0 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "13",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its aroma is so potent that I now conduct interviews with it from a respectful upwind distance.",
+  "moves": [
+    {
+      "id": "680AgwJShJz_A2K-WTwTQ",
+      "name": "Solar Beam",
+      "description": "This attack does 30 more damage for each Basic [R] Energy attached to Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "30+",
+      "energyCost": [
+        {
+          "id": "SQUMyvL2S1uwxC2Wq6ZDS",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "GooK38Kp6etr0Sqmo88lY",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

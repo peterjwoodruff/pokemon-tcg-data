@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "6",
+  "resistanceTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Weavile",
+  "hitpoints": "110",
+  "prevolveName": "Sneasel",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "209",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The jewel on its forehead gleams in moonlight right before it strikes from the shadows.",
+  "moves": [
+    {
+      "id": "IGfOLOhXgBX8H5P_YA4c_",
+      "name": "Black Ice",
+      "description": "At the start of the Battle Phase, if any of your Opponent's Active Pokémon is Frozen, your Opponent randomly puts a card from their hand on the bottom of their deck. __(In a Raid, choose from the cards in the Boss's hand, including Minion Attack cards.)__",
+      "order": 0,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "mtAjhyKoO9OUKXHMhAm_r",
+      "name": "Icy Claws",
+      "description": "If the Defending Pokemon is Frozen, this attack does 40 more damage. The Defending Pokemon is now Frozen.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "id": "MY_HiF0afLOzzcL9PDt4_",
+          "amount": 1,
+          "typeId": "3"
+        }
+      ]
+    }
+  ]
+}

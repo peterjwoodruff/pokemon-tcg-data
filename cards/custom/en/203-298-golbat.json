@@ -1,0 +1,46 @@
+{
+  "name": "Golbat",
+  "backgroundColor": "white",
+  "cardNumber": "203",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "Zubat",
+  "dexStats": "NO. 042  Bat Pokemon  HT: 5'03\"  WT: 121.3 lbs.",
+  "dexEntry": "They seem particularly fond of my hair; I’ve stopped asking why.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Poison Fang",
+      "description": "The Defending Pokemon is now Poisoned.",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 6
+}

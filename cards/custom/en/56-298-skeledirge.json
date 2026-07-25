@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Skeledirge",
+  "hitpoints": "150",
+  "prevolveName": "Crocalor",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "56",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it sings, pale fire spirits dance along its back—the sort of phenomenon you document from behind a rock.",
+  "moves": [
+    {
+      "id": "Kig36x9wyn4R5Y078aU-L",
+      "name": "Haunted Harmony",
+      "description": "Once during your turn, you may put 1 damage counter on each of your opponent's Active Pokémon for each Basic [P] Energy attached to Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "SfGXXn5VXBqai0mt57wTd",
+      "name": "Hex Chant",
+      "description": "If the Defending Pokémon has any Special Conditions, this attack does 40 additional damage.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "80",
+      "damageModifier": "plus",
+      "energyCost": [
+        {
+          "id": "jmNinuGiXXJpyDqBcCQ4a",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "9KoSRMYMTGvc2s18y_Abv",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

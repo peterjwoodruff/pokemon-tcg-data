@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Altaria",
+  "hitpoints": "100",
+  "prevolveName": "Swablu",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "285",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its song wraps around the landscape like a soft blanket, smoothing out tempers and rough edges.",
+  "moves": [
+    {
+      "id": "j1kL9MH8M_wY56fbE6-MF",
+      "name": "Saving Hum",
+      "description": "Once per game, when a [L], [M], or [N] Pokémon would be KO'd by damage from an attack, you may remove 2 cards from your hand from the game. If you do, that Pokémon is not KO'd and it has 10 HP remaining instead.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "RHJlNbe9x6g9eH_gdXQTe",
+      "name": "Tempest Aria",
+      "description": "All of your Opponent's Active Pokémon get -1 Atk.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "tl_Aj65ZYeI1ESCsPZLJl",
+          "amount": 1,
+          "typeId": "4"
+        },
+        {
+          "id": "QqVZ0Y5oFPYysx56w-RdG",
+          "amount": 1,
+          "typeId": "8"
+        }
+      ]
+    }
+  ]
+}

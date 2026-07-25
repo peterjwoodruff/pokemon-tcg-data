@@ -1,0 +1,50 @@
+{
+  "name": "Weepinbell",
+  "backgroundColor": "white",
+  "cardNumber": "4",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 90,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Bellsprout",
+  "dexStats": "NO. 070  Flycatcher Pokemon  HT: 3'03\"  WT: 14.1 lbs.",
+  "dexEntry": "Keeps scooting closer when I’m not looking; my tape measure always comes back slightly sticky.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Mind Whip",
+      "description": "The Defending Pokemon is now Confused. Draw a card.",
+      "damageAmount": "30",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 5
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

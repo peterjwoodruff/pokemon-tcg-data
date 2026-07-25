@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "resistanceTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Houndoom",
+  "hitpoints": "100",
+  "prevolveName": "Houndour",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "185",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Its howl crawls down your spine like smoke; even veteran trainers straighten up when it starts.",
+  "moves": [
+    {
+      "id": "uvTfqfwttSKyIjhsty2_J",
+      "name": "Pursuit",
+      "description": "When your opponent puts a card into their hand from their deck or discard pile, excluding the first card they draw for turn, put 1 damage counter on one of their Active Pokémon.__ (10 damage per card. This includes cards drawn by a Boss Pokémon, including Minion attack cards.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "J1wWrjdaoIo2bsB0pjvTk",
+      "name": "Dark Fang",
+      "description": "During your opponent's next turn, the Defending Pokemon can't retreat.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "id": "G4ZWzswjrynTM1xTQVHI3",
+          "amount": 1,
+          "typeId": "7"
+        },
+        {
+          "id": "iIP3M6RYd-j383d31vydK",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

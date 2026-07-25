@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Chandelure",
+  "hitpoints": "120",
+  "prevolveName": "Lampent",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "141",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Rooms it inhabits grow eerily quiet, as if sound itself is wary of approaching.",
+  "moves": [
+    {
+      "id": "t3_2xo7hQwn3m_3t7YXg3",
+      "name": "Soul Flicker",
+      "description": "Once during your turn, you may move 1 damage counter from each of the Active Pokémon on your team that has a Basic [R] or [P] Energy attached to it to one of your opponent's Active Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "LC2Li_vpGRU2V_J3AELXy",
+      "name": "Spirit Inferno",
+      "description": "If the Defending Pokemon has any Special Condition then this attack does 60 more damage.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "id": "YonymB8bTVoCYZiDT4DeF",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "nTlvH1dWmmNOKaRvJP7uK",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

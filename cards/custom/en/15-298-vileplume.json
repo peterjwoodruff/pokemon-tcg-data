@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Vileplume",
+  "hitpoints": "140",
+  "prevolveName": "Gloom",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "15",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Each heavy step releases a shimmering cloud of spores; I measure exposure in sneezes per minute.",
+  "moves": [
+    {
+      "id": "VG5F3WtSzFJWuOrq5hmom",
+      "name": "Verdant Aroma",
+      "description": "When you or your teammate attaches a Basic [G] Energy to a Pokémon, remove all Special Conditions and heal 20 damage from that Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "OAXbeNcmFfORSKrQhV7OL",
+      "name": "Petal Dance",
+      "description": "Flip 4 coins. This attack does 40 damage for each heads. After doing damage, this Pokemon is now Confused.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "30x",
+      "energyCost": [
+        {
+          "id": "bWYAGtGApi009SB0O6oHy",
+          "amount": 2,
+          "typeId": "1"
+        }
+      ]
+    }
+  ]
+}

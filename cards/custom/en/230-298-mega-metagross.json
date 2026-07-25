@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "8",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Metagross",
+  "hitpoints": "140",
+  "prevolveName": "Metang",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "230",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Standing beneath it feels like being evaluated by a very large, very judgmental math problem.",
+  "moves": [
+    {
+      "id": "K8VsLVhmkVPyKmzQlk5UW",
+      "name": "Neural Net",
+      "description": "If this Pokémon has a Tool attached, each of your Opponent's, non-Boss, Pokémon have no Abilities.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "4XoyFfJbuNWz2B6I4oiS0",
+      "name": "Psy Meteor",
+      "description": "If this Pokémon has any Basic [P] Energy attached, this attack does 40 more damage.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60+",
+      "energyCost": [
+        {
+          "id": "EA2xGOgI8KRojS0qwfWQ-",
+          "amount": 1,
+          "typeId": "8"
+        },
+        {
+          "id": "2WGHrIxayRFNV5C-hKTno",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Zweilous",
+  "backgroundColor": "white",
+  "cardNumber": "296",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 0,
+  "weaknessModifier": "",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Deino",
+  "dexStats": "NO. 634  Hostile Pokemon  HT: 4'07\"  WT: 110.2 lbs.",
+  "dexEntry": "One head once bit my sleeve while the other tried to apologize; I’m still not sure which I trust less.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Breaking Swipes",
+      "description": "This attack does 30 damages to each of your opponent's Pokemon. Those Pokemon get -1 Atk.",
+      "damageAmount": "30x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        },
+        {
+          "amount": 1,
+          "typeId": 8
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 10,
+  "weaknessTypeId": 0,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

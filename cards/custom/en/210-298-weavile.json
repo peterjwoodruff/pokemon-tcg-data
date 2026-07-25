@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "6",
+  "resistanceTypeId": "5",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Weavile",
+  "hitpoints": "110",
+  "prevolveName": "Sneasel",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 0,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "210",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Every motion is quick, sharp, and stylish, like a ninja with an overdeveloped sense of fashion.",
+  "moves": [
+    {
+      "id": "7iM2F2IHNpF4HU83liFH9",
+      "name": "Critical Hit",
+      "description": "If you have a Critical Hit card in your discard pile, you may play it on this Pokémon. If you do, remove it from the game.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "C4skrx6NIJgH_uOa0XXZi",
+      "name": "Night Slash",
+      "description": "This attack does 10 additional damage for each card in your opponent's hand. __(In a Raid, count all of the cards, including Minion Attack cards, drawn by the Boss)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "10+",
+      "energyCost": [
+        {
+          "id": "zPJ5L7V7LPCpc8qdlUh9R",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Machoke",
+  "backgroundColor": "white",
+  "cardNumber": "158",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Machop",
+  "dexStats": "NO. 067  Superpower Pokemon  HT: 4'11\"  WT: 155.4 lbs.",
+  "dexEntry": "It offers to carry my pack, then jogs ahead, turning a gentle hike into an urgent workout.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Thunder Punch",
+      "description": "Flip a coin. If heads, this attack does 20 more damage. If tails, this Pokemon does 20 damage to itself.",
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 5,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

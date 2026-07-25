@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Tangrowth",
+  "hitpoints": "110",
+  "prevolveName": "Tangela",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "10",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It collects lost items in its vines like a walking junk drawer—today it returned my watch, three spoons, and someone else’s Poké Ball.",
+  "moves": [
+    {
+      "id": "xPMFsdWLAPz9NKg5Pa53i",
+      "name": "Rooted Giant",
+      "description": "Once during your turn, you may remove any number of cards from your discard pile. Heal 10 damage for each card removed this way from an Active Pokémon on your team.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "PH4zjWTIYKvnA_54HNdHV",
+      "name": "Spore",
+      "description": "The Defending Pokemon is now Asleep, Poisoned, and Confused.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "id": "9IH56beSsT0LhdwxkNAn7",
+          "amount": 1,
+          "typeId": "1"
+        }
+      ]
+    }
+  ]
+}

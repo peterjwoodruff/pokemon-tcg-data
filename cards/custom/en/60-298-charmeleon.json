@@ -1,0 +1,50 @@
+{
+  "name": "Charmeleon",
+  "backgroundColor": "white",
+  "cardNumber": "60",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Charmander",
+  "dexStats": "NO. 005  Flame Pokemon  HT: 3'07\"  WT: 41.9 lbs.",
+  "dexEntry": "Other Pokemon treat it like a hotheaded older sibling; it absolutely leans into the ‘hot’ part.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Metal Slash",
+      "description": "This Pokemon gets +1 Def.",
+      "damageAmount": "60",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 8
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 2,
+  "weaknessTypeId": 3,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

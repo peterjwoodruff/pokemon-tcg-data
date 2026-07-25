@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Magcargo",
+  "hitpoints": "120",
+  "prevolveName": "Slugma",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "49",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Carries a hardened shell of cooled magma; tapping it sounds like clinking glass over a volcano.",
+  "moves": [
+    {
+      "id": "GuehnHD7CfLKbmEyvnvRV",
+      "name": "Scorched Trail",
+      "description": "Once during your turn, you may discard a Basic [R] or Basic [F] Energy card from your hand. If you do put 2 Burn counters on 1 of your opponent's Active Pokémon, chosen at random.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "qxOt1flt7eqV16U1rTHfh",
+      "name": "Magma Scatter",
+      "description": "Choose 1 Burned Active Pokémon at random 3 times. This attack does 60 damage to those Pokémon. If there are fewer than 3 Burned Active Pokémon, choose a non-Burned Active Pokémon for the remaining selections. __(Including Pokémon on your team.)__",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "60",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "1m--9amKkFFYHIsYwwp0C",
+          "amount": 2,
+          "typeId": "2"
+        }
+      ]
+    }
+  ]
+}

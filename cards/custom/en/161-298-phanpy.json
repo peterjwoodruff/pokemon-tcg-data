@@ -1,0 +1,56 @@
+{
+  "name": "Phanpy",
+  "backgroundColor": "white",
+  "cardNumber": "161",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 231  Long Nose Pokemon  HT: 1'08\"  WT: 73.9 lbs.",
+  "dexEntry": "It joyfully sprays water from its trunk, then charges through the puddle like a living skipping stone.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Flail",
+      "description": "This attack does damage equal to the number of damage counters on this Pokemon.",
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Defense Curl",
+      "description": "This Pokemon gets +1 Def, plus an additional +1 Def for each time this Pokemon has evolved.",
+      "damageAmount": "Def+",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 4
+}

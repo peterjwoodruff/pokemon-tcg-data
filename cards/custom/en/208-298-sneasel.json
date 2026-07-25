@@ -1,0 +1,56 @@
+{
+  "name": "Sneasel",
+  "backgroundColor": "white",
+  "cardNumber": "208",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 70,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 215  Sharp Claw Pokemon  HT: 2'11\"  WT: 61.7 lbs.",
+  "dexEntry": "In packs, they play cruel tricks on slower Pokemon, then vanish into the snow laughing.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Snatch",
+      "description": "If the Defending Pokemon has an attached Tool, attach it to this Pokemon.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Icy Tackle",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Frozen",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 3
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 6,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 5
+}

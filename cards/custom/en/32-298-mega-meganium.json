@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "8",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Meganium",
+  "hitpoints": "140",
+  "prevolveName": "Bayleef",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "32",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "The petals around its neck glow softly at night, turning it into a luminous, wandering greenhouse.",
+  "moves": [
+    {
+      "id": "8WLC2q9CJtvNdcUb2ce88",
+      "name": "Gaia Heart",
+      "description": "Once during your turn, heal 20 damage and remove all status conditions from each Pokémon on your team with a Basic [G] or [P] attached.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "W9gZQJViCIiT0dGeKVYzH",
+      "name": "Harvest Moon Blast",
+      "description": "The Defending Pokemon gets -3 Atk.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "id": "PUYKAlr3xVnUWfw2zH7nX",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "eQ9gcWvx0ie6FRocme7-C",
+          "amount": 1,
+          "typeId": "5"
+        },
+        {
+          "id": "rr9oucB1O6GbAX97XsHaT",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Dragonair",
+  "backgroundColor": "white",
+  "cardNumber": "280",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 0,
+  "weaknessModifier": "",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Dratini",
+  "dexStats": "NO. 148  Dragon Pokemon  HT: 13'01\"  WT: 36.4 lbs.",
+  "dexEntry": "Rainbows appear suspiciously often after it passes, and I doubt that’s coincidence.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Twisting Thunder",
+      "description": "This attack does 40 damage to each of your opponent's Active Pokemon.",
+      "damageAmount": "40x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 3
+        },
+        {
+          "amount": 1,
+          "typeId": 4
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 10,
+  "weaknessTypeId": 0,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}

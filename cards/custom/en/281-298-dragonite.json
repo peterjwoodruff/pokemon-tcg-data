@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "10",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Dragonite",
+  "hitpoints": "150",
+  "prevolveName": "Dragonair",
+  "prevolveImageSize": 0.5,
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "281",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It has a habit of delivering lost items—and occasionally lost people—to shore with a warm grin.",
+  "moves": [
+    {
+      "id": "2_E52BBzKLeV0A-xOL3Pj",
+      "name": "Special Delivery",
+      "description": "Once per game, during your turn, you may put your hand on the bottom of your deck. Then draw 5 cards.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "1T16_EMwOSFFFkfFfRIiI",
+      "name": "Twin Gale",
+      "description": "This attack also does 80 damage to another of your Opponent's Active Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "80",
+      "energyCost": [
+        {
+          "id": "0e57Ya0acpPNkNEAajq0E",
+          "amount": 1,
+          "typeId": "1"
+        },
+        {
+          "id": "a8xro_UC8pDCYRvjhV6nr",
+          "amount": 1,
+          "typeId": "4"
+        },
+        {
+          "id": "pBYt3p8pKTAfdf0l9vaye",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

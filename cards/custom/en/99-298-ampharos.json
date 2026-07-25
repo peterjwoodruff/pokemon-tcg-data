@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Ampharos",
+  "hitpoints": "130",
+  "prevolveName": "Flaaffy",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "99",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It acts as a living lighthouse, tail shining a warm beam across even the thickest fog.",
+  "moves": [
+    {
+      "id": "sfCIFxOP8EvSzGS04NbQE",
+      "name": "Bright Beacon",
+      "description": "When this Pokémon evolves, return up to 3 cards in any combination of Item, Tool, or Basic [L] Cards from your discard to your hand.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "GeJ0Y_oI-ibgUbmS_TCMA",
+      "name": "Thunder",
+      "description": "Flip a coin. If heads, the Defending Pokemon is now Paralyzed. If tails, this Pokemon does 60 damage to itself.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "120",
+      "energyCost": [
+        {
+          "id": "lrZ1YZCdDH4jrrw8xLJyO",
+          "amount": 1,
+          "typeId": "4"
+        },
+        {
+          "id": "sEqyLPnHZStSP0IILG0H4",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

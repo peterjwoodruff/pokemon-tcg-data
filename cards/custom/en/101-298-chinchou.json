@@ -1,0 +1,56 @@
+{
+  "name": "Chinchou",
+  "backgroundColor": "white",
+  "cardNumber": "101",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "",
+  "dexStats": "NO. 170  Angler Pokemon  HT: 1'08\"  WT: 26.5 lbs.",
+  "dexEntry": "Its antenna lights blink in complex patterns; I suspect sophisticated communication, my notes suspect ‘pranks.’",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Surf",
+      "description": "This attack does 40 damage to each of your opponent's Active Pokemon.",
+      "damageAmount": "40x",
+      "energyCost": [
+        {
+          "amount": 2,
+          "typeId": 3
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Rummage",
+      "description": "Discard 1 card from your hand. Draw 2 cards.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 4,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

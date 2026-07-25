@@ -1,0 +1,56 @@
+{
+  "name": "Porygon",
+  "backgroundColor": "white",
+  "cardNumber": "250",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 50,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 137  Virtual Pokemon  HT: 2'07\"  WT: 80.5 lbs.",
+  "dexEntry": "The more code I show it, the more it tilts its head, as if critiquing my programming style.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Glitch Peek",
+      "description": "Look at the top card of either player's deck. You may put that card on the bottom of that deck.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Hyper Beam",
+      "description": "Discard 2 Energy attached to this Pokemon.",
+      "damageAmount": "160",
+      "energyCost": [
+        {
+          "amount": 4,
+          "typeId": 11
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 11,
+  "weaknessTypeId": 7,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

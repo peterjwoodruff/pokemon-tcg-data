@@ -1,0 +1,55 @@
+{
+  "name": "Mega Venusaur",
+  "backgroundColor": "white",
+  "cardNumber": "26",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 140,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 2,
+  "prevolveName": "Ivysaur",
+  "dexStats": "NO. 003  Seed Pokemon  HT: 7'10\"  WT: 342.8 lbs.",
+  "dexEntry": "Smaller Pokemon hold meetings under its petals, while it pretends not to listen and absolutely judges everyone there.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Wide Bloom",
+      "description": "When you evolve one of your Pokemon (including this Pokemon), draw a card.",
+      "damageAmount": "",
+      "order": 1,
+      "isAbility": true
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Vine Surge",
+      "description": "If this Pokemon has a Basic [W] energy attached, double the damage from this attack. Double again if it has a Basic [R] energy attached. (Double after other damage modifers have been applied.)",
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 1
+        }
+      ],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 1,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 3,
+  "rotationIconId": -1,
+  "subtypeId": 3,
+  "resistanceTypeId": 0
+}

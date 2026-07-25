@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "resistanceTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Mega Chandelure",
+  "hitpoints": "130",
+  "prevolveName": "Lampent",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "142",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It turns battlefields into ballrooms of flickering light and far too many shadows.",
+  "moves": [
+    {
+      "id": "aMrq0cVDpkBpN45R3vjOu",
+      "name": "Soul Burn",
+      "description": "Once during your turn, put a damage counter on each of your Opponent's Active Pokémon for each status counter on that Pokémon.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "9ziRhvvQVNNQ8w5lUWOTW",
+      "name": "Hexfire Coil",
+      "description": "Put 2 Burn and 2 Confusion counters on the Defending Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "energyCost": [
+        {
+          "id": "RBL1s6ie_RZvk9kI-w248",
+          "amount": 1,
+          "typeId": "2"
+        },
+        {
+          "id": "0l0pS7sZo00dVoGwnk5sj",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

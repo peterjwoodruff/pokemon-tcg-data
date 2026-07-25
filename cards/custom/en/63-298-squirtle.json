@@ -1,0 +1,46 @@
+{
+  "name": "Squirtle",
+  "backgroundColor": "white",
+  "cardNumber": "63",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 3,
+  "prevolveName": "",
+  "dexStats": "NO. 007  Tiny Turtle Pokemon  HT: 1'08\"  WT: 19.8 lbs.",
+  "dexEntry": "Insists on ambushing me with tiny water jets—never harmful, just annoyingly accurate and smug.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Water Gun",
+      "description": "This attack does 30 additional damage for each Basic [W] energy attached to this Pokemon, not used to pay for this attack's cost.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 3
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 3,
+  "weaknessTypeId": 4,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 0
+}

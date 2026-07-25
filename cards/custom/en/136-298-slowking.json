@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "5",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Slowking",
+  "hitpoints": "110",
+  "prevolveName": "Slowpoke",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 4,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "136",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It wears its Shellder crown with royal gravitas, though it sometimes forgets why it entered a room.",
+  "moves": [
+    {
+      "id": "nNo3c2mAUmjl8uNidSsJn",
+      "name": "Royal Order",
+      "description": "When your Opponent plays a Supporter, you may flip 3 coins. If at least 2 are heads, that Supporter has no effect and instead your opponent puts it on the top or bottom of their deck (their choice). __(In a Raid, bottom.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "UCV3Ai1bAdYjUHWSLMaKU",
+      "name": "Future Sight",
+      "description": "Choose one of your Opponent's Pokémon. At the start of the next Battle phase, if this Pokémon and that Pokémon are active, do 80 damage to that Pokémon.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": [
+        {
+          "id": "htNrh5dEXgoYIurVXS20_",
+          "amount": 1,
+          "typeId": "5"
+        }
+      ]
+    }
+  ]
+}

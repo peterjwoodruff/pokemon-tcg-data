@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "2",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "3",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Typhlosion",
+  "hitpoints": "140",
+  "prevolveName": "Quilava",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "41",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "In calm moments its flames vanish and it looks almost sleepy—right up until the air around it starts to shimmer with heat.",
+  "moves": [
+    {
+      "id": "bXId2PTijxyqaD3OdBbfB",
+      "name": "Lava Flow",
+      "description": "Once during your turn, you may discard a Basic [R] Energy card from your hand. If you do, find a Supporter Card.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "dE8Px4oRyPF2wC8AuJ0X3",
+      "name": "Lava Burst",
+      "description": "",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "70",
+      "energyCost": [
+        {
+          "id": "tMHMRlHR57fPBbz5tSXvp",
+          "amount": 1,
+          "typeId": "2"
+        }
+      ]
+    }
+  ]
+}

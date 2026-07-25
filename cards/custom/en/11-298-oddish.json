@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "1",
+  "subtypeId": "1",
+  "weaknessTypeId": "2",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "1",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Oddish",
+  "hitpoints": "60",
+  "dexStats": "NO. 043  Weed Pokemon  HT: 1'08\"  WT: 11.9 lbs.",
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "11",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "Sneaks out at night to bask in moonlight, leaving muddy little root prints across my notes.",
+  "moves": [
+    {
+      "id": "pzjmoToe1qFvLAhWVfSWm",
+      "name": "Sweet Scent",
+      "description": "Heal 10 damage from each Active Pokémon on your team, or remove up to 3 Status Counters from among Pokémon on your team.",
+      "order": 1,
+      "isAbility": false,
+      "damageAmount": "",
+      "energyCost": []
+    },
+    {
+      "id": "COFKcbGPNbR2uuCYElDLi",
+      "name": "Acid",
+      "description": "Flip 2 coins. Put a Poison counter on the Defending Pokemon for each heads.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "10",
+      "energyCost": [
+        {
+          "id": "J5ESCszvakSf86aXndNDO",
+          "amount": 1,
+          "typeId": "7"
+        }
+      ]
+    }
+  ]
+}

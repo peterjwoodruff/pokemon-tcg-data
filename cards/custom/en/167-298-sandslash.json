@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "6",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Sandslash",
+  "hitpoints": "120",
+  "prevolveName": "Sandshrew",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 2,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "167",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it spins into a ball, the spines glitter dangerously, a rolling warning sign.",
+  "moves": [
+    {
+      "id": "mxHualQ_dLtD3oJL2I8kW",
+      "name": "Spiky Defense Curl",
+      "description": "When this Pokemon is damaged by an attack from your opponent's Active Pokemon, you may skip this Pokemon's attack for the Battle phase. If you do, it gets +2 Def and put 5 damage counters on the attacking Pokemon. You cannot use this ability if this Pokemon has already attacked this phase.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "0Dd4d6LRJSf_GHQLdh0Ob",
+      "name": "Sandstorm",
+      "description": "This attack does 40 damage to each Active Pokémon without an attached Basic [F] Energy.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40",
+      "damageModifier": "times",
+      "energyCost": [
+        {
+          "id": "cPwxvzJkmqv0lFa1uR9-g",
+          "amount": 1,
+          "typeId": "6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "4",
+  "subtypeId": "3",
+  "rarityId": "2",
+  "weaknessTypeId": "6",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Pawmot",
+  "hitpoints": "130",
+  "prevolveName": "Pawmo",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "retreatCost": 1,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "118",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "When it sprints, you hear it before you see it—a rising buzz like a battery deciding to go for a run.",
+  "moves": [
+    {
+      "id": "bsW50sl-nYH3VgkteoVz7",
+      "name": "Trail Runner",
+      "description": "The Active Pokémon on your team with an equipped Tool  have [C][C] less Retreat Cost.",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "AYSSCY6PapksUPfAUNc1V",
+      "name": "Zapping Uppercut",
+      "description": "This Pokémon gets -2 Def until it leaves the Active spot.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "130",
+      "energyCost": [
+        {
+          "id": "vjU4NL2kcoufdsAxJ0iBm",
+          "amount": 1,
+          "typeId": "4"
+        },
+        {
+          "id": "MIwOjceJqFvrzcGpSCG0b",
+          "amount": 1,
+          "typeId": "6"
+        },
+        {
+          "id": "xkoL2_2zXQj_URQu1mcsG",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

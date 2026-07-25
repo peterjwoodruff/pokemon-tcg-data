@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "baseSetId": "3",
+  "supertypeId": "1",
+  "typeId": "7",
+  "subtypeId": "2",
+  "rarityId": "2",
+  "weaknessTypeId": "1",
+  "resistanceTypeId": "4",
+  "retreatTypeId": "11",
+  "regulationMarkId": "-1",
+  "setIconId": "42",
+  "rarityIconId": "3",
+  "typeImageId": "-1",
+  "backgroundColor": "white",
+  "name": "Clodsire",
+  "hitpoints": "110",
+  "prevolveName": "Paldean Wooper",
+  "prevolveImageSize": 0.5,
+  "weaknessModifier": "plus",
+  "weaknessAmount": "20",
+  "resistanceModifier": "minus",
+  "resistanceAmount": "20",
+  "retreatCost": 3,
+  "illustrator": "",
+  "customSetIconText": "PCA",
+  "cardNumber": "199",
+  "totalInSet": "298",
+  "typeImageAmount": 1,
+  "flavorText": "It flops onto the mud with a contented sigh, becoming an immovable, poisonous beanbag.",
+  "moves": [
+    {
+      "id": "PJhskaq_zJJn5kE9wGj3A",
+      "name": "Hide in the Swamp",
+      "description": "Once during your turn, you may remove 5 cards from your opponent's discard pile. If you do, this Pokémon gets +1 Def. __(In a Raid, put the removed cards on the bottom of the Boss's deck.)__",
+      "order": 1,
+      "isAbility": true,
+      "abilityImageId": "1"
+    },
+    {
+      "id": "AMZMJeVIWxtjpds9cOMad",
+      "name": "Toxic Bog",
+      "description": "If the Defending Pokemon is Poisoned, this attack does 40 more damage. The Defending Pokemon is now Poisoned.",
+      "order": 2,
+      "isAbility": false,
+      "damageAmount": "40+",
+      "energyCost": [
+        {
+          "id": "99Pt_Rl7tfsVtl4pXm-mY",
+          "amount": 1,
+          "typeId": "7"
+        },
+        {
+          "id": "CE9Jggq1P7f_xp4MWGOvr",
+          "amount": 1,
+          "typeId": "11"
+        }
+      ]
+    }
+  ]
+}

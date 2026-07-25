@@ -1,0 +1,50 @@
+{
+  "name": "Pupitar",
+  "backgroundColor": "white",
+  "cardNumber": "189",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 100,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 3,
+  "prevolveName": "Larvitar",
+  "dexStats": "NO. 247  Hard Shell Pokemon  HT: 3'11\"  WT: 335.1 lbs.",
+  "dexEntry": "Encased in armor, it rockets around with bursts of gas, an angry, airborne cocoon.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Earthquake",
+      "description": "This attack does 50 damage to each other Active Pokemon (including yours).",
+      "damageAmount": "50x",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 6
+        },
+        {
+          "amount": 1,
+          "typeId": 11
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 7,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 4
+}

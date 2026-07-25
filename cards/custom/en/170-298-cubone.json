@@ -1,0 +1,56 @@
+{
+  "name": "Cubone",
+  "backgroundColor": "white",
+  "cardNumber": "170",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 60,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 20,
+  "resistanceModifier": "-",
+  "retreatCost": 2,
+  "prevolveName": "",
+  "dexStats": "NO. 104  Lonely Pokemon  HT: 1'04\"  WT: 14.3 lbs.",
+  "dexEntry": "It collects small stones and arranges them beside familiar cliffs, like makeshift gravestones.",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Shadow Bone",
+      "description": "If the Defending Pokemon already has any damage counters on it, this attack does 20 more damage.",
+      "damageAmount": "20+",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 7
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    },
+    {
+      "id": "002",
+      "type": "default",
+      "name": "Plot",
+      "description": "You may put up to three Battle cards from your discard pile on the bottom of your deck.",
+      "damageAmount": "",
+      "energyCost": [],
+      "order": 2,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 6,
+  "weaknessTypeId": 1,
+  "setIconId": 42,
+  "rarityIconId": 1,
+  "rotationIconId": -1,
+  "subtypeId": 1,
+  "resistanceTypeId": 4
+}

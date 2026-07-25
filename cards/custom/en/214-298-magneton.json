@@ -1,0 +1,46 @@
+{
+  "name": "Magneton",
+  "backgroundColor": "white",
+  "cardNumber": "214",
+  "totalInSet": "298",
+  "regulationMarkId": "7",
+  "regulationMarkText": "A",
+  "hitpoints": 90,
+  "illustrator": "",
+  "weaknessAmount": 20,
+  "weaknessModifier": "+",
+  "resistanceAmount": 0,
+  "resistanceModifier": "",
+  "retreatCost": 1,
+  "prevolveName": "Magnemite",
+  "dexStats": "NO. 082  Magnet Pokemon  HT: 3'03\"  WT: 132.3 lbs.",
+  "dexEntry": "Has begun rearranging my tools into precise geometric patterns; I’m afraid to disturb its ‘art.’",
+  "customRotationIconText": "G",
+  "customSetIconText": "PCA",
+  "moves": [
+    {
+      "id": "001",
+      "type": "default",
+      "name": "Static Electricity",
+      "description": "Find a Tool and attach it to this Pokemon. If this Pokemon already has a Tool attached, you cannot use this attack.",
+      "damageAmount": "20",
+      "energyCost": [
+        {
+          "amount": 1,
+          "typeId": 4
+        }
+      ],
+      "order": 1,
+      "isAbility": false
+    }
+  ],
+  "baseSetId": 3,
+  "supertypeId": 1,
+  "typeId": 8,
+  "weaknessTypeId": 2,
+  "setIconId": 42,
+  "rarityIconId": 2,
+  "rotationIconId": -1,
+  "subtypeId": 2,
+  "resistanceTypeId": 0
+}
