@@ -1,0 +1,2651 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Growlithe",
+  "nationalPokedexNumber": 58,
+  "cardCount": 39,
+  "cards": [
+    {
+      "id": "base1-28",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "18",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "28",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "flavorText": "Very protective of its territory. It will bark and bite to repel intruders from its space.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base1/28.png",
+        "large": "https://images.pokemontcg.io/base1/28_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base1.json",
+        "set": {
+          "id": "base1",
+          "name": "Base",
+          "series": "Base",
+          "releaseDate": "1999/01/09"
+        }
+      }
+    },
+    {
+      "id": "base4-42",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "18",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "42",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "flavorText": "Very protective of its territory. It will bark and bite to repel intruders from its space.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base4/42.png",
+        "large": "https://images.pokemontcg.io/base4/42_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base4.json",
+        "set": {
+          "id": "base4",
+          "name": "Base Set 2",
+          "series": "Base",
+          "releaseDate": "2000/02/24"
+        }
+      }
+    },
+    {
+      "id": "gym1-35",
+      "name": "Blaine's Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "17",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Shake",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "If your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with the Defending Pokémon. (Do the damage before switching the Pokémon.)"
+        },
+        {
+          "name": "Fire Tackle",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Blaine's Growlithe does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "35",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym1/35.png",
+        "large": "https://images.pokemontcg.io/gym1/35_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym1.json",
+        "set": {
+          "id": "gym1",
+          "name": "Gym Heroes",
+          "series": "Gym",
+          "releaseDate": "2000/08/14"
+        }
+      }
+    },
+    {
+      "id": "gym1-62",
+      "name": "Blaine's Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "15",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Blaze",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Does 10 damage to each Grass Pokémon on your opponent's Bench. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "62",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym1/62.png",
+        "large": "https://images.pokemontcg.io/gym1/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym1.json",
+        "set": {
+          "id": "gym1",
+          "name": "Gym Heroes",
+          "series": "Gym",
+          "releaseDate": "2000/08/14"
+        }
+      }
+    },
+    {
+      "id": "gym2-62",
+      "name": "Blaine's Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "20",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Stoke",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Fire Energy card and attach it to Blaine's Growlithe. Shuffle your deck afterward."
+        },
+        {
+          "name": "Body Slam",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "20",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "62",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym2/62.png",
+        "large": "https://images.pokemontcg.io/gym2/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym2.json",
+        "set": {
+          "id": "gym2",
+          "name": "Gym Challenge",
+          "series": "Gym",
+          "releaseDate": "2000/10/16"
+        }
+      }
+    },
+    {
+      "id": "neo4-68",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "14",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "68",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "flavorText": "It fears nothing, not even opponents larger than itself.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo4/68.png",
+        "large": "https://images.pokemontcg.io/neo4/68_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo4.json",
+        "set": {
+          "id": "neo4",
+          "name": "Neo Destiny",
+          "series": "Neo",
+          "releaseDate": "2002/02/28"
+        }
+      }
+    },
+    {
+      "id": "base6-45",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "18",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "45",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "flavorText": "Very protective of its territory. It will bark and bite to repel intruders from its space.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base6/45.png",
+        "large": "https://images.pokemontcg.io/base6/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base6.json",
+        "set": {
+          "id": "base6",
+          "name": "Legendary Collection",
+          "series": "Other",
+          "releaseDate": "2002/05/24"
+        }
+      }
+    },
+    {
+      "id": "ecard2-51",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard a Fire Energy card attached to Growlithe."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "51",
+      "artist": "Kyoko Umemoto",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/51.png",
+        "large": "https://images.pokemontcg.io/ecard2/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ecard2-80",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Roar",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "If your opponent has any Benched Pokémon, he or she chooses 1 of them and switches the Defending Pokémon with it."
+        },
+        {
+          "name": "Firebreathing",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "80",
+      "artist": "Yukiko Baba",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/80.png",
+        "large": "https://images.pokemontcg.io/ecard2/80_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ecard3-62",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Double Kick",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "62",
+      "artist": "Masako Yamashita",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard3/62.png",
+        "large": "https://images.pokemontcg.io/ecard3/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard3.json",
+        "set": {
+          "id": "ecard3",
+          "name": "Skyridge",
+          "series": "E-Card",
+          "releaseDate": "2003/05/12"
+        }
+      }
+    },
+    {
+      "id": "ex2-65",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "abilities": [
+        {
+          "name": "Fire Veil",
+          "text": "If Growlithe is your Active Pokémon and is damaged by an opponent's attack (even if Growlithe is Knocked Out), the Attacking Pokémon is now Burned.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "65",
+      "artist": "Hajime Kusajima",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex2/65.png",
+        "large": "https://images.pokemontcg.io/ex2/65_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex2.json",
+        "set": {
+          "id": "ex2",
+          "name": "Sandstorm",
+          "series": "EX",
+          "releaseDate": "2003/09/18"
+        }
+      }
+    },
+    {
+      "id": "ex6-64",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "64",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex6/64.png",
+        "large": "https://images.pokemontcg.io/ex6/64_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex6.json",
+        "set": {
+          "id": "ex6",
+          "name": "FireRed & LeafGreen",
+          "series": "EX",
+          "releaseDate": "2004/09/01"
+        }
+      }
+    },
+    {
+      "id": "ex12-55",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Body Slam",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Firebreathing",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "55",
+      "artist": "Kanako Eo",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex12/55.png",
+        "large": "https://images.pokemontcg.io/ex12/55_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex12.json",
+        "set": {
+          "id": "ex12",
+          "name": "Legend Maker",
+          "series": "EX",
+          "releaseDate": "2006/02/01"
+        }
+      }
+    },
+    {
+      "id": "tk2b-4",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "4",
+      "artist": "Ken Sugimori",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/tk2b/4.png",
+        "large": "https://images.pokemontcg.io/tk2b/4_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/tk2b.json",
+        "set": {
+          "id": "tk2b",
+          "name": "EX Trainer Kit 2 Minun",
+          "series": "EX",
+          "releaseDate": "2006/03/01"
+        }
+      }
+    },
+    {
+      "id": "dp3-89",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "20",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Roar",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+        },
+        {
+          "name": "Dig Claws",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "89",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "A Pokémon with a loyal nature. It will remain motionless until it is given an order by its Trainer.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp3/89.png",
+        "large": "https://images.pokemontcg.io/dp3/89_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp3.json",
+        "set": {
+          "id": "dp3",
+          "name": "Secret Wonders",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/11/01"
+        }
+      }
+    },
+    {
+      "id": "pl2-63",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "26",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Stoke",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Fire Energy card and attach it to Growlithe. Shuffle your deck afterward."
+        },
+        {
+          "name": "Take Down",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50",
+          "text": "Growlithe does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "63",
+      "artist": "Naoyo Kimura",
+      "rarity": "Common",
+      "flavorText": "A Pokémon with a loyal nature. It will remain motionless until it is given an order by its Trainer.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl2/63.png",
+        "large": "https://images.pokemontcg.io/pl2/63_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl2.json",
+        "set": {
+          "id": "pl2",
+          "name": "Rising Rivals",
+          "series": "Platinum",
+          "releaseDate": "2009/05/16"
+        }
+      }
+    },
+    {
+      "id": "pl3-108",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "15",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Smash Kick",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Fireworks",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": "Flip a coin. If tails, discard a Fire Energy attached to Growlithe."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "108",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "flavorText": "A Pokémon with a loyal nature. It will remain motionless until it is given an order by its Trainer.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl3/108.png",
+        "large": "https://images.pokemontcg.io/pl3/108_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl3.json",
+        "set": {
+          "id": "pl3",
+          "name": "Supreme Victors",
+          "series": "Platinum",
+          "releaseDate": "2009/08/19"
+        }
+      }
+    },
+    {
+      "id": "hgss1-65",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "65",
+      "artist": "Naoki Saito",
+      "rarity": "Common",
+      "flavorText": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss1/65.png",
+        "large": "https://images.pokemontcg.io/hgss1/65_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss1.json",
+        "set": {
+          "id": "hgss1",
+          "name": "HeartGold & SoulSilver",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/02/10"
+        }
+      }
+    },
+    {
+      "id": "bw4-10",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Stoke",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, search your deck for a Fire Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+        },
+        {
+          "name": "Firebreathing",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "10",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Common",
+      "flavorText": "A Pokémon with a loyal nature, it will remain motionless until it is given an order by its Trainer.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw4/10.png",
+        "large": "https://images.pokemontcg.io/bw4/10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw4.json",
+        "set": {
+          "id": "bw4",
+          "name": "Next Destinies",
+          "series": "Black & White",
+          "releaseDate": "2012/02/08"
+        }
+      }
+    },
+    {
+      "id": "bw4-11",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "11",
+      "artist": "Mizue",
+      "rarity": "Common",
+      "flavorText": "A Pokémon with a loyal nature, it will remain motionless until it is given an order by its Trainer.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw4/11.png",
+        "large": "https://images.pokemontcg.io/bw4/11_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw4.json",
+        "set": {
+          "id": "bw4",
+          "name": "Next Destinies",
+          "series": "Black & White",
+          "releaseDate": "2012/02/08"
+        }
+      }
+    },
+    {
+      "id": "bw11-RC4",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Rest",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Heal all damage from this Pokémon. This Pokémon is now Asleep."
+        },
+        {
+          "name": "Lunge",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "RC4",
+      "artist": "Sanosuke Sakuma",
+      "rarity": "Uncommon",
+      "flavorText": "Extremely loyal to its Trainer, it will bark at those who approach the Trainer unexpectedly and run them out of town.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw11/RC4.png",
+        "large": "https://images.pokemontcg.io/bw11/RC4_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw11.json",
+        "set": {
+          "id": "bw11",
+          "name": "Legendary Treasures",
+          "series": "Black & White",
+          "releaseDate": "2013/11/06"
+        }
+      }
+    },
+    {
+      "id": "xy9-10",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Bite",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "10",
+      "artist": "match",
+      "rarity": "Common",
+      "flavorText": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy9/10.png",
+        "large": "https://images.pokemontcg.io/xy9/10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy9.json",
+        "set": {
+          "id": "xy9",
+          "name": "BREAKpoint",
+          "series": "XY",
+          "releaseDate": "2016/02/03"
+        }
+      }
+    },
+    {
+      "id": "xy12-17",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "18",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Hind Kick",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Switch this Pokémon with 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "17",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "Very friendly and faithful to people. It will try to repel enemies by barking and biting.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy12/17.png",
+        "large": "https://images.pokemontcg.io/xy12/17_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy12.json",
+        "set": {
+          "id": "xy12",
+          "name": "Evolutions",
+          "series": "XY",
+          "releaseDate": "2016/11/02"
+        }
+      }
+    },
+    {
+      "id": "sm1-21",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Take Down",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "This Pokémon does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "21",
+      "artist": "MAHOU",
+      "rarity": "Common",
+      "flavorText": "It's both clever and loyal, but if a stranger tries to invade its territory, it barks threateningly.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm1/21.png",
+        "large": "https://images.pokemontcg.io/sm1/21_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm1.json",
+        "set": {
+          "id": "sm1",
+          "name": "Sun & Moon",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "mcd18-1",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Take Down",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "This Pokémon does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "1",
+      "artist": "MAHOU",
+      "flavorText": "It's both clever and loyal, but if a stranger tries to invade its territory, it barks threateningly.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/mcd18/1.png",
+        "large": "https://images.pokemontcg.io/mcd18/1_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/mcd18.json",
+        "set": {
+          "id": "mcd18",
+          "name": "McDonald's Collection 2018",
+          "series": "Other",
+          "releaseDate": "2018/10/16"
+        }
+      }
+    },
+    {
+      "id": "sm10-21",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Live Coal",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "21",
+      "artist": "tetsuya koizumi",
+      "rarity": "Common",
+      "flavorText": "While it's quite friendly toward humans once it's grown used to them, in the wild it must be quite fierce to defend its territory from Rockruff.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm10/21.png",
+        "large": "https://images.pokemontcg.io/sm10/21_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm10.json",
+        "set": {
+          "id": "sm10",
+          "name": "Unbroken Bonds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/05/03"
+        }
+      }
+    },
+    {
+      "id": "swsh2-27",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Odor Sleuth",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, put a card from your discard pile into your hand."
+        },
+        {
+          "name": "Fire Claws",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "27",
+      "artist": "Ryota Murayama",
+      "rarity": "Common",
+      "flavorText": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh2/27.png",
+        "large": "https://images.pokemontcg.io/swsh2/27_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh2.json",
+        "set": {
+          "id": "swsh2",
+          "name": "Rebel Clash",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/05/01"
+        }
+      }
+    },
+    {
+      "id": "swsh8-32",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Warm Up",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Fire Energy card and attach it to 1 of your Pokémon. Then, shuffle your deck."
+        },
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "32",
+      "artist": "Narumi Sato",
+      "rarity": "Common",
+      "flavorText": "Extremely loyal, it will fearlessly bark at any opponent to protect its own Trainer from harm.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh8/32.png",
+        "large": "https://images.pokemontcg.io/swsh8/32_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh8.json",
+        "set": {
+          "id": "swsh8",
+          "name": "Fusion Strike",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/11/12"
+        }
+      }
+    },
+    {
+      "id": "swsh10-70",
+      "name": "Hisuian Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Defensive Posture",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+        },
+        {
+          "name": "Bite",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "70",
+      "artist": "Akira Komayama",
+      "rarity": "Common",
+      "flavorText": "They patrol their territory in pairs. I believe the igneous rock components in the fur of this species are the result of volcanic activity in its habitat.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/70.png",
+        "large": "https://images.pokemontcg.io/swsh10/70_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "mcd22-4",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Warm Up",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Fire Energy card and attach it to 1 of your Pokémon. Then, shuffle your deck."
+        },
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "4",
+      "artist": "Narumi Sato",
+      "flavorText": "Extremely loyal, it will fearlessly bark at any opponent to protect its own Trainer from harm.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/mcd22/4.png",
+        "large": "https://images.pokemontcg.io/mcd22/4_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/mcd22.json",
+        "set": {
+          "id": "mcd22",
+          "name": "McDonald's Collection 2022",
+          "series": "Other",
+          "releaseDate": "2022/08/03"
+        }
+      }
+    },
+    {
+      "id": "swsh11-83",
+      "name": "Hisuian Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Singe",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "83",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "flavorText": "They patrol their territory in pairs. I believe the igneous rock components in the fur of this species are the result of volcanic activity in its habitat.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh11/83.png",
+        "large": "https://images.pokemontcg.io/swsh11/83_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh11.json",
+        "set": {
+          "id": "swsh11",
+          "name": "Lost Origin",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/09/09"
+        }
+      }
+    },
+    {
+      "id": "swsh12-19",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Ram",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "19",
+      "artist": "sowsow",
+      "rarity": "Common",
+      "flavorText": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12/19.png",
+        "large": "https://images.pokemontcg.io/swsh12/19_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12.json",
+        "set": {
+          "id": "swsh12",
+          "name": "Silver Tempest",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "svp-24",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Stoke",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for up to 2 Basic Fire Energy cards and attach them to this Pokémon. Then, shuffle your deck."
+        },
+        {
+          "name": "Fire Claws",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "70",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "24",
+      "artist": "Uta",
+      "rarity": "Promo",
+      "flavorText": "It's very friendly and faithful to people. It will try to repel enemies by barking and biting.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/24.png",
+        "large": "https://images.pokemontcg.io/svp/24_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "sv1-30",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fire"
+          ],
+          "name": "Relentless Flames",
+          "damage": "30×",
+          "text": "Flip a coin until you get tails. This attack does 30 damage for each heads.",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "30",
+      "artist": "kawayoo",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/30.png",
+        "large": "https://images.pokemontcg.io/sv1/30_hires.png"
+      },
+      "flavorText": "It's very friendly and faithful to people. It will try to repel enemies by barking and biting.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv1-31",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Stoke",
+          "damage": "",
+          "text": "Search your deck for up to 2 Basic Fire Energy cards and attach them to this Pokémon. Then, shuffle your deck.",
+          "convertedEnergyCost": 1
+        },
+        {
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire"
+          ],
+          "name": "Fire Claws",
+          "damage": "70",
+          "text": "",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "31",
+      "artist": "Tika Matsuno",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/31.png",
+        "large": "https://images.pokemontcg.io/sv1/31_hires.png"
+      },
+      "flavorText": "It's very friendly and faithful to people. It will try to repel enemies by barking and biting.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv3pt5-58",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Vaporize",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Discard a Water Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "58",
+      "artist": "Atsushi Furusawa",
+      "rarity": "Common",
+      "flavorText": "It has a brave and trustworthy nature. It fearlessly stands up to bigger and stronger foes.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3pt5/58.png",
+        "large": "https://images.pokemontcg.io/sv3pt5/58_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3pt5.json",
+        "set": {
+          "id": "sv3pt5",
+          "name": "151",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/09/22"
+        }
+      }
+    },
+    {
+      "id": "sv6-99",
+      "name": "Hisuian Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Blazing Destruction",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Discard a Stadium in play."
+        },
+        {
+          "name": "Take Down",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "99",
+      "artist": "Whisker",
+      "rarity": "Common",
+      "flavorText": "They patrol their territory in pairs. I believe the igneous rock components in the fur of this species are the result of volcanic activity in its habitat.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/99.png",
+        "large": "https://images.pokemontcg.io/sv6/99_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "sv6-181",
+      "name": "Hisuian Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Blazing Destruction",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Discard a Stadium in play."
+        },
+        {
+          "name": "Take Down",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "181",
+      "artist": "GIDORA",
+      "rarity": "Illustration Rare",
+      "flavorText": "They patrol their territory in pairs. I believe the igneous rock components in the fur of this species are the result of volcanic activity in its habitat.",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/181.png",
+        "large": "https://images.pokemontcg.io/sv6/181_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "sv10-27",
+      "name": "Growlithe",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Arcanine"
+      ],
+      "attacks": [
+        {
+          "name": "Live Coal",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Dig Claws",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "27",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        58
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/27.png",
+        "large": "https://images.pokemontcg.io/sv10/27_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    }
+  ]
+}

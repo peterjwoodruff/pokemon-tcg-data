@@ -1,0 +1,522 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Pawmi",
+  "nationalPokedexNumber": 921,
+  "cardCount": 8,
+  "cards": [
+    {
+      "id": "svp-40",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Static Slap",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "40",
+      "artist": "Ryuta Fuse",
+      "rarity": "Promo",
+      "flavorText": "It has underdeveloped electric sacs on its cheeks. These sacs can produce electricity only if Pawmi rubs them furiously with the pads on its forepaws.",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/40.png",
+        "large": "https://images.pokemontcg.io/svp/40_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "sv1-73",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning"
+          ],
+          "name": "Jolt",
+          "damage": "",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "73",
+      "artist": "Tika Matsuno",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/73.png",
+        "large": "https://images.pokemontcg.io/sv1/73_hires.png"
+      },
+      "flavorText": "The pads of its paws are electricity-discharging organs. Pawmi fires electricity from its forepaws while standing unsteadily on its hind legs.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv1-74",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Light Punch",
+          "damage": "10",
+          "text": "",
+          "convertedEnergyCost": 1
+        },
+        {
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Zap Kick",
+          "damage": "20",
+          "text": "",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "74",
+      "artist": "kantaro",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/74.png",
+        "large": "https://images.pokemontcg.io/sv1/74_hires.png"
+      },
+      "flavorText": "The pads of its paws are electricity-discharging organs. Pawmi fires electricity from its forepaws while standing unsteadily on its hind legs.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv2-74",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Lightning"
+          ],
+          "name": "Static Shock",
+          "damage": "20",
+          "text": "",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "74",
+      "artist": "sowsow",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/74.png",
+        "large": "https://images.pokemontcg.io/sv2/74_hires.png"
+      },
+      "flavorText": "It has underdeveloped electric sacs on its cheeks. These sacs can produce electricity only if Pawmi rubs them furiously with the pads on its forepaws.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-142",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Light Punch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Zap Kick",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "142",
+      "artist": "kurumitsu",
+      "rarity": "Shiny Rare",
+      "flavorText": "The pads of its paws are electricity-discharging organs. Pawmi fires electricity from its forepaws while standing unsteadily on its hind legs.",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/142.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/142_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-226",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Light Punch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Zap Kick",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "226",
+      "artist": "REND",
+      "rarity": "Illustration Rare",
+      "flavorText": "The pads of its paws are electricity-discharging organs. Pawmi fires electricity from its forepaws while standing unsteadily on its hind legs.",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/226.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/226_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv7-56",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Targeted Spark",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "56",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv7/56.png",
+        "large": "https://images.pokemontcg.io/sv7/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv7.json",
+        "set": {
+          "id": "sv7",
+          "name": "Stellar Crown",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/09/13"
+        }
+      }
+    },
+    {
+      "id": "me2-32",
+      "name": "Pawmi",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "name": "Growl",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, attacks used by the Defending Pokémon do 30 less damage (before applying Weakness and Resistance)."
+        },
+        {
+          "name": "Tiny Charge",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "32",
+      "artist": "Shimaris Yukichi",
+      "rarity": "Common",
+      "flavorText": "It has underdeveloped electric sacs on its cheeks. These sacs can produce electricity only if Pawmi rubs them furiously with the pads on its forepaws.",
+      "nationalPokedexNumbers": [
+        921
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/me2/32.png",
+        "large": "https://images.pokemontcg.io/me2/32_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/me2.json",
+        "set": {
+          "id": "me2",
+          "name": "Phantasmal Flames",
+          "series": "Mega Evolution",
+          "releaseDate": "2025/11/14"
+        }
+      }
+    }
+  ]
+}

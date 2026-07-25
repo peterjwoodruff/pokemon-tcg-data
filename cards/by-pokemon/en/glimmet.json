@@ -1,0 +1,442 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Glimmet",
+  "nationalPokedexNumber": 969,
+  "cardCount": 7,
+  "cards": [
+    {
+      "id": "sv2-124",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Ascension",
+          "damage": "",
+          "text": "Search your deck for a card that evolves from this Pokémon and put it onto this Pokémon to evolve it. Then, shuffle your deck.",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "124",
+      "artist": "Mizue",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/124.png",
+        "large": "https://images.pokemontcg.io/sv2/124_hires.png"
+      },
+      "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv2-125",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Rock Throw",
+          "damage": "20",
+          "text": "",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "125",
+      "artist": "Sekio",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/125.png",
+        "large": "https://images.pokemontcg.io/sv2/125_hires.png"
+      },
+      "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv3-121",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Glimmora"
+      ],
+      "attacks": [
+        {
+          "name": "Iron Defense",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+        },
+        {
+          "name": "Hang Down",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "121",
+      "artist": "Sanosuke Sakuma",
+      "rarity": "Common",
+      "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/121.png",
+        "large": "https://images.pokemontcg.io/sv3/121_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv3-122",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Glimmora"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Shard",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "122",
+      "artist": "GIDORA",
+      "rarity": "Common",
+      "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/122.png",
+        "large": "https://images.pokemontcg.io/sv3/122_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-179",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Ascension",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a card that evolves from this Pokémon and put it onto this Pokémon to evolve it. Then, shuffle your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "179",
+      "artist": "nagimiso",
+      "rarity": "Shiny Rare",
+      "flavorText": "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison.",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/179.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/179_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv6-108",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Rock Shot",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "Discard an Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "108",
+      "artist": "Miki Tanaka",
+      "rarity": "Common",
+      "flavorText": "Glimmet's toxic mineral crystals look just like flower petals. This Pokémon scatters poisonous powder like pollen to protect itself.",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/108.png",
+        "large": "https://images.pokemontcg.io/sv6/108_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "sv8-114",
+      "name": "Glimmet",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Rock Hurl",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "This attack's damage isn't affected by Resistance."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "114",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        969
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv8/114.png",
+        "large": "https://images.pokemontcg.io/sv8/114_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv8.json",
+        "set": {
+          "id": "sv8",
+          "name": "Surging Sparks",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/11/08"
+        }
+      }
+    }
+  ]
+}

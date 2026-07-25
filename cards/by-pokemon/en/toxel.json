@@ -1,0 +1,805 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Toxel",
+  "nationalPokedexNumber": 848,
+  "cardCount": 12,
+  "cards": [
+    {
+      "id": "swshp-SWSH209",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Fusion Strike"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Growl",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, the Defending Pokémon's attacks do 30 less damage (before applying Weakness and Resistance)."
+        },
+        {
+          "name": "Tiny Bolt",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SWSH209",
+      "artist": "Souichirou Gunjima",
+      "rarity": "Promo",
+      "flavorText": "It manipulates the chemical makeup of its poison to produce electricity. The voltage is weak, but it can cause a tingling paralysis.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH209.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH209_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swsh2-68",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Tight Jaw",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "68",
+      "artist": "nagimiso",
+      "rarity": "Common",
+      "flavorText": "It stores poison in an internal poison sac and secretes that poison through its skin. If you touch this Pokémon, a tingling sensation follows.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh2/68.png",
+        "large": "https://images.pokemontcg.io/swsh2/68_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh2.json",
+        "set": {
+          "id": "swsh2",
+          "name": "Rebel Clash",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/05/01"
+        }
+      }
+    },
+    {
+      "id": "swsh3-62",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Slap",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Static Shock",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "62",
+      "artist": "Akira Komayama",
+      "rarity": "Common",
+      "flavorText": "It stores poison in an internal poison sac and secretes that poison through its skin. If you touch this Pokémon, a tingling sensation follows.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh3/62.png",
+        "large": "https://images.pokemontcg.io/swsh3/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh3.json",
+        "set": {
+          "id": "swsh3",
+          "name": "Darkness Ablaze",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/08/14"
+        }
+      }
+    },
+    {
+      "id": "swsh45sv-SV041",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Slap",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Static Shock",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SV041",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare Shiny",
+      "flavorText": "It stores poison in an internal poison sac and secretes that poison through its skin. If you touch this Pokémon, a tingling sensation follows.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh45sv/SV041.png",
+        "large": "https://images.pokemontcg.io/swsh45sv/SV041_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh45sv.json",
+        "set": {
+          "id": "swsh45sv",
+          "name": "Shining Fates Shiny Vault",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/02/19"
+        }
+      }
+    },
+    {
+      "id": "swsh8-105",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "105",
+      "artist": "Mina Nakai",
+      "rarity": "Common",
+      "flavorText": "It manipulates the chemical makeup of its poison to produce electricity. The voltage is weak, but it can cause a tingling paralysis.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh8/105.png",
+        "large": "https://images.pokemontcg.io/swsh8/105_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh8.json",
+        "set": {
+          "id": "swsh8",
+          "name": "Fusion Strike",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/11/12"
+        }
+      }
+    },
+    {
+      "id": "swsh8-106",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Fusion Strike"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Growl",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, the Defending Pokémon's attacks do 30 less damage (before applying Weakness and Resistance)."
+        },
+        {
+          "name": "Tiny Bolt",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "106",
+      "artist": "kodama",
+      "rarity": "Common",
+      "flavorText": "It manipulates the chemical makeup of its poison to produce electricity. The voltage is weak, but it can cause a tingling paralysis.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh8/106.png",
+        "large": "https://images.pokemontcg.io/swsh8/106_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh8.json",
+        "set": {
+          "id": "swsh8",
+          "name": "Fusion Strike",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/11/12"
+        }
+      }
+    },
+    {
+      "id": "svp-119",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "119",
+      "artist": "Natsumi Yoshida",
+      "rarity": "Promo",
+      "flavorText": "It has no problem drinking dirty water. An organ inside Toxel's body filters such water into a poisonous liquid that is harmless to Toxel.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/119.png",
+        "large": "https://images.pokemontcg.io/svp/119_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "sv1-71",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Gnaw",
+          "damage": "20",
+          "text": "",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "71",
+      "artist": "Yuu Nishida",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/71.png",
+        "large": "https://images.pokemontcg.io/sv1/71_hires.png"
+      },
+      "flavorText": "This selfish, attention-seeking Pokémon stores poison and electricity in two different sacs inside its body.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv3-71",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "71",
+      "artist": "AKIRA EGAWA",
+      "rarity": "Common",
+      "flavorText": "It has no problem drinking dirty water. An organ inside Toxel's body filters such water into a poisonous liquid that is harmless to Toxel.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/71.png",
+        "large": "https://images.pokemontcg.io/sv3/71_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv4-69",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Whimsy Tackle",
+          "cost": [
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "69",
+      "artist": "Yuka Morii",
+      "rarity": "Common",
+      "flavorText": "This selfish, attention-seeking Pokémon stores poison and electricity in two different sacs inside its body.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4/69.png",
+        "large": "https://images.pokemontcg.io/sv4/69_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4.json",
+        "set": {
+          "id": "sv4",
+          "name": "Paradox Rift",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/11/03"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-140",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "140",
+      "artist": "Lee HyunJung",
+      "rarity": "Shiny Rare",
+      "flavorText": "It has no problem drinking dirty water. An organ inside Toxel's body filters such water into a poisonous liquid that is harmless to Toxel.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/140.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/140_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "me2-67",
+      "name": "Toxel",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Toxtricity"
+      ],
+      "attacks": [
+        {
+          "name": "Call for Family",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+        },
+        {
+          "name": "Playful Kick",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "67",
+      "artist": "OKACHEKE",
+      "rarity": "Common",
+      "flavorText": "It has no problem drinking dirty water. An organ inside Toxel's body filters such water into a poisonous liquid that is harmless to Toxel.",
+      "nationalPokedexNumbers": [
+        848
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/me2/67.png",
+        "large": "https://images.pokemontcg.io/me2/67_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/me2.json",
+        "set": {
+          "id": "me2",
+          "name": "Phantasmal Flames",
+          "series": "Mega Evolution",
+          "releaseDate": "2025/11/14"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Quilava",
+  "nationalPokedexNumber": 156,
+  "cardCount": 14,
+  "cards": [
+    {
+      "id": "neo1-46",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "28",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard 1 Fire Energy card attached to Quilava in order to use this attack."
+        },
+        {
+          "name": "Fire Wind",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "If your opponent has any Benched Pokémon, choose 1 of them. Flip 2 coins. For each heads, this attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "46",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "flavorText": "This Pokémon is fully covered by nonflammable fur. It can withstand any kind of fire attack.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo1/46.png",
+        "large": "https://images.pokemontcg.io/neo1/46_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo1.json",
+        "set": {
+          "id": "neo1",
+          "name": "Neo Genesis",
+          "series": "Neo",
+          "releaseDate": "2000/12/16"
+        }
+      }
+    },
+    {
+      "id": "neo1-47",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "35",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Smokescreen",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        },
+        {
+          "name": "Char",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": "If the Defending Pokémon doesn't have a Char counter on it, flip a coin. If heads, put a Char counter on it. A Char counter requires your opponent to flip a coin after every turn. If tails, put 2 damage counters on the Pokémon with that Char counter. (Char counters stay on the Pokémon as long as it's in play.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "47",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "flavorText": "Be careful if it turns its back during battle. It means that it will attack with the fire on its back.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo1/47.png",
+        "large": "https://images.pokemontcg.io/neo1/47_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo1.json",
+        "set": {
+          "id": "neo1",
+          "name": "Neo Genesis",
+          "series": "Neo",
+          "releaseDate": "2000/12/16"
+        }
+      }
+    },
+    {
+      "id": "neo4-39",
+      "name": "Dark Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "27",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Incinerate",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Show the top card of your opponent's deck to all players. If it's a Trainer card, discard it."
+        },
+        {
+          "name": "Rushing Magma",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Discard the top 5 cards of your deck. (If there are fewer than 5 cards in your deck, discard all of them.) This attack does 20 damage for each Fire Energy card you discarded in this way."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "39",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Uncommon",
+      "flavorText": "If it turns its back to an opponent, it is a sign that it is getting ready to attack.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo4/39.png",
+        "large": "https://images.pokemontcg.io/neo4/39_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo4.json",
+        "set": {
+          "id": "neo4",
+          "name": "Neo Destiny",
+          "series": "Neo",
+          "releaseDate": "2002/02/28"
+        }
+      }
+    },
+    {
+      "id": "ecard1-91",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Super Singe",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+        },
+        {
+          "name": "Tackle",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "91",
+      "artist": "Asuka Iwashita",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard1/91.png",
+        "large": "https://images.pokemontcg.io/ecard1/91_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard1.json",
+        "set": {
+          "id": "ecard1",
+          "name": "Expedition Base Set",
+          "series": "E-Card",
+          "releaseDate": "2002/09/15"
+        }
+      }
+    },
+    {
+      "id": "ex2-51",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Slash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Burning Claw",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "You may discard a Fire Energy card attached to Quilava. If you do, the Defending Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "51",
+      "artist": "Naoyo Kimura",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex2/51.png",
+        "large": "https://images.pokemontcg.io/ex2/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex2.json",
+        "set": {
+          "id": "ex2",
+          "name": "Sandstorm",
+          "series": "EX",
+          "releaseDate": "2003/09/18"
+        }
+      }
+    },
+    {
+      "id": "ex10-45",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Smokescreen",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        },
+        {
+          "name": "Tackle",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "45",
+      "artist": "Hajime Kusajima",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex10/45.png",
+        "large": "https://images.pokemontcg.io/ex10/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex10.json",
+        "set": {
+          "id": "ex10",
+          "name": "Unseen Forces",
+          "series": "EX",
+          "releaseDate": "2005/08/01"
+        }
+      }
+    },
+    {
+      "id": "ex15-36",
+      "name": "Quilava δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Smash Kick",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Quick Attack",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30+",
+          "text": "Flip a coin. If heads, this attack does 30 damage plus 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "36",
+      "artist": "Midori Harada",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex15/36.png",
+        "large": "https://images.pokemontcg.io/ex15/36_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex15.json",
+        "set": {
+          "id": "ex15",
+          "name": "Dragon Frontiers",
+          "series": "EX",
+          "releaseDate": "2006/11/01"
+        }
+      }
+    },
+    {
+      "id": "dp2-60",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "25",
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Fireworks",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "Flip a coin. If tails, discard a Fire Energy attached to Quilava."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "60",
+      "artist": "Atsuko Nishida",
+      "rarity": "Uncommon",
+      "flavorText": "It intimidates foes with the heat of its flames. The fire burn more strongly when it readies to fight.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp2/60.png",
+        "large": "https://images.pokemontcg.io/dp2/60_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp2.json",
+        "set": {
+          "id": "dp2",
+          "name": "Mysterious Treasures",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/08/01"
+        }
+      }
+    },
+    {
+      "id": "hgss1-49",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Flamethrower",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "Discard an Energy attached to Quilava."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "49",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Uncommon",
+      "flavorText": "This Pokémon is fully covered by nonflammable fur. It can withstand any kind of fire attack.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss1/49.png",
+        "large": "https://images.pokemontcg.io/hgss1/49_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss1.json",
+        "set": {
+          "id": "hgss1",
+          "name": "HeartGold & SoulSilver",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/02/10"
+        }
+      }
+    },
+    {
+      "id": "col1-49",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Flamethrower",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "Discard an Energy attached to Quilava."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "49",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Uncommon",
+      "flavorText": "This Pokémon is fully covered by nonflammable fur. It can withstand any kind of fire attack.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/col1/49.png",
+        "large": "https://images.pokemontcg.io/col1/49_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/col1.json",
+        "set": {
+          "id": "col1",
+          "name": "Call of Legends",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2011/02/09"
+        }
+      }
+    },
+    {
+      "id": "xy8-19",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Mini Eruption",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "Discard the top card of your deck. If that card is an Energy card, this attack does 30 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "19",
+      "artist": "Shin Nagasawa",
+      "rarity": "Uncommon",
+      "flavorText": "Be careful if it turns its back during battle. It means that it will attack with the fire on its back.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy8/19.png",
+        "large": "https://images.pokemontcg.io/xy8/19_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy8.json",
+        "set": {
+          "id": "xy8",
+          "name": "BREAKthrough",
+          "series": "XY",
+          "releaseDate": "2015/11/04"
+        }
+      }
+    },
+    {
+      "id": "sm8-41",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Hammer In",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Super Singe",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "Your opponent's Active Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "41",
+      "artist": "Miki Tanaka",
+      "rarity": "Uncommon",
+      "flavorText": "Be careful if it turns its back during battle. It means that it will attack with the fire on its back.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm8/41.png",
+        "large": "https://images.pokemontcg.io/sm8/41_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm8.json",
+        "set": {
+          "id": "sm8",
+          "name": "Lost Thunder",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/11/02"
+        }
+      }
+    },
+    {
+      "id": "swsh10-24",
+      "name": "Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "24",
+      "artist": "Pani Kobayashi",
+      "rarity": "Uncommon",
+      "flavorText": "This creature's fur is most mysterious—it is wholly impervious to the burning touch of flame. Should Quilava turn its back to you, take heed! Such a posture indicates a forthcoming attack.",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/24.png",
+        "large": "https://images.pokemontcg.io/swsh10/24_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "sv10-33",
+      "name": "Ethan's Quilava",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Fire"
+      ],
+      "evolvesFrom": "Ethan's Cyndaquil",
+      "evolvesTo": [
+        "Typhlosion"
+      ],
+      "abilities": [
+        {
+          "name": "Bonded by the Journey",
+          "text": "Once during your turn, you may search your deck for an Ethan's Adventure card, reveal it, and put it into your hand. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Combustion",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "33",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        156
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/33.png",
+        "large": "https://images.pokemontcg.io/sv10/33_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    }
+  ]
+}

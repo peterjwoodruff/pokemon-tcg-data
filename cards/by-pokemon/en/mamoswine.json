@@ -1,0 +1,845 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Mamoswine",
+  "nationalPokedexNumber": 473,
+  "cardCount": 11,
+  "cards": [
+    {
+      "id": "dp6-9",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "54",
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Ice Fang",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and discard an Energy card attached to the Defending Pokémon."
+        },
+        {
+          "name": "Charge Through",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "60+",
+          "text": "You may do 60 damage plus 40 more damage and 40 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) If you do, Mamoswine does 40 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "+40"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Lightning",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "9",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare Holo",
+      "flavorText": "Its impressive tusks are made of ice. The population thinned when it turned warm after the ice age.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp6/9.png",
+        "large": "https://images.pokemontcg.io/dp6/9_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp6.json",
+        "set": {
+          "id": "dp6",
+          "name": "Legends Awakened",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/08/01"
+        }
+      }
+    },
+    {
+      "id": "dp7-21",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "56",
+      "hp": "140",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Ramming Strike",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "Flip a coin until you get tails. This attack does 30 damage times the number of heads or you may start again. Each time you start again, put 2 damage counters on Mamoswine. (If Mamoswine would be Knocked Out, you can't start again.)"
+        },
+        {
+          "name": "Parade",
+          "cost": [
+            "Water",
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "60+",
+          "text": "Does 60 damage plus 10 more damage for each Swinub on your Bench, plus 20 more damage for each Piloswine on your Bench, and 40 more damage for each Mamoswine on your Bench."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+30"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Lightning",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 5,
+      "number": "21",
+      "artist": "Kent Kanetsuna",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp7/21.png",
+        "large": "https://images.pokemontcg.io/dp7/21_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp7.json",
+        "set": {
+          "id": "dp7",
+          "name": "Stormfront",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/11/01"
+        }
+      }
+    },
+    {
+      "id": "pl2-27",
+      "name": "Mamoswine GL",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "SP"
+      ],
+      "level": "61",
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "abilities": [
+        {
+          "name": "Icy Aura",
+          "text": "As long as Mamoswine GL is your Active Pokémon, put 1 damage counter on each Active Pokémon (excluding Water Pokémon) (both yours and your opponent's) between turns.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Avalanche",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "60",
+          "text": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Lightning",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "27",
+      "artist": "Atsuko Nishida",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl2/27.png",
+        "large": "https://images.pokemontcg.io/pl2/27_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl2.json",
+        "set": {
+          "id": "pl2",
+          "name": "Rising Rivals",
+          "series": "Platinum",
+          "releaseDate": "2009/05/16"
+        }
+      }
+    },
+    {
+      "id": "hgss4-5",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Icy Wind",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "The Defending Pokémon is now Asleep."
+        },
+        {
+          "name": "Snowstorm",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "70",
+          "text": "Does 20 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "5",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Rare Holo",
+      "flavorText": "A frozen Mamoswine was dug from ice dating back 10,000 years. This Pokémon has been around a long, long, long time.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss4/5.png",
+        "large": "https://images.pokemontcg.io/hgss4/5_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss4.json",
+        "set": {
+          "id": "hgss4",
+          "name": "HS—Triumphant",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/11/03"
+        }
+      }
+    },
+    {
+      "id": "bw8-28",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Frost Stone",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage and the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Continuous Headbutt",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "90×",
+          "text": "Flip a coin until you get tails. This attack does 90 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "28",
+      "artist": "match",
+      "rarity": "Rare",
+      "flavorText": "When the temperature rose at the end of the ice age, most Mamoswine disappeared.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw8/28.png",
+        "large": "https://images.pokemontcg.io/bw8/28_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw8.json",
+        "set": {
+          "id": "bw8",
+          "name": "Plasma Storm",
+          "series": "Black & White",
+          "releaseDate": "2013/02/06"
+        }
+      }
+    },
+    {
+      "id": "xy8-82",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Piloswine",
+      "abilities": [
+        {
+          "name": "Thick Fat",
+          "text": "Any damage done to this Pokémon by attacks from your opponent's Fire or Water Pokémon is reduced by 30 (after applying Weakness and Resistance).",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Primordial Boom",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "80+",
+          "text": "If you have a Stadium card in play, this attack does 40 more damage. If your opponent has a Stadium card in play, heal 40 damage from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "82",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Rare Holo",
+      "flavorText": "Its impressive tusks are made of ice. The population thinned when it turned warm after the ice age.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy8/82.png",
+        "large": "https://images.pokemontcg.io/xy8/82_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy8.json",
+        "set": {
+          "id": "xy8",
+          "name": "BREAKthrough",
+          "series": "XY",
+          "releaseDate": "2015/11/04"
+        }
+      }
+    },
+    {
+      "id": "sm4-21",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Double Stomp",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "Flip 2 coins. This attack does 30 more damage for each heads."
+        },
+        {
+          "name": "Forceful Tackle",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "90+",
+          "text": "You may put up to 9 damage counters on this Pokémon. This attack does 10 more damage for each damage counter you placed in this way."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "21",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare",
+      "flavorText": "A frozen Mamoswine was dug from ice dating back 10,000 years. This Pokémon has been around a long, long, long time.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm4/21.png",
+        "large": "https://images.pokemontcg.io/sm4/21_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm4.json",
+        "set": {
+          "id": "sm4",
+          "name": "Crimson Invasion",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/11/03"
+        }
+      }
+    },
+    {
+      "id": "swsh10-33",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Blizzard",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "This attack also does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Iceberg Press",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "170",
+          "text": "Discard an Energy from this Pokémon. During your opponent's next turn, the Defending Pokémon can't attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "33",
+      "artist": "Uta",
+      "rarity": "Rare",
+      "flavorText": "This Pokémon can be spotted in wall paintings from as far back as 10,000 years ago. For a while, it was thought to have gone extinct.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/33.png",
+        "large": "https://images.pokemontcg.io/swsh10/33_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "sv9-79",
+      "name": "Mamoswine ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "340",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Piloswine",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Mammoth Hauler",
+          "text": "Once during your turn, you may search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Rumbling March",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "180+",
+          "text": "This attack does 40 more damage for each Stage 2 Pokémon on your Bench."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "79",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv9/79.png",
+        "large": "https://images.pokemontcg.io/sv9/79_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv9.json",
+        "set": {
+          "id": "sv9",
+          "name": "Journey Together",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/03/28"
+        }
+      }
+    },
+    {
+      "id": "sv9-174",
+      "name": "Mamoswine ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "340",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Piloswine",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Mammoth Hauler",
+          "text": "Once during your turn, you may search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Rumbling March",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "180+",
+          "text": "This attack does 40 more damage for each Stage 2 Pokémon on your Bench."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "174",
+      "rarity": "Ultra Rare",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv9/174.png",
+        "large": "https://images.pokemontcg.io/sv9/174_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv9.json",
+        "set": {
+          "id": "sv9",
+          "name": "Journey Together",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/03/28"
+        }
+      }
+    },
+    {
+      "id": "me2-25",
+      "name": "Mamoswine",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "evolvesFrom": "Piloswine",
+      "attacks": [
+        {
+          "name": "Wreck",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120+",
+          "text": "If a Stadium is in play, this attack does 120 more damage. Then, discard that Stadium."
+        },
+        {
+          "name": "Blizzard Edge",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "200",
+          "text": "Discard 2 Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 4,
+      "number": "25",
+      "artist": "Takumi Wada",
+      "rarity": "Uncommon",
+      "flavorText": "A frozen Mamoswine was dug from ice dating back 10,000 years. This Pokémon has been around a long, long, long time.",
+      "nationalPokedexNumbers": [
+        473
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/me2/25.png",
+        "large": "https://images.pokemontcg.io/me2/25_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/me2.json",
+        "set": {
+          "id": "me2",
+          "name": "Phantasmal Flames",
+          "series": "Mega Evolution",
+          "releaseDate": "2025/11/14"
+        }
+      }
+    }
+  ]
+}

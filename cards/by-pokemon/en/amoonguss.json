@@ -1,0 +1,786 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Amoonguss",
+  "nationalPokedexNumber": 591,
+  "cardCount": 11,
+  "cards": [
+    {
+      "id": "bw3-10",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "attacks": [
+        {
+          "name": "Toxic",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on that Pokémon between turns."
+        },
+        {
+          "name": "Body Slam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "10",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Uncommon",
+      "flavorText": "They show off their Poké Ball caps to lure prey, but very few Pokémon are fooled by this.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw3/10.png",
+        "large": "https://images.pokemontcg.io/bw3/10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw3.json",
+        "set": {
+          "id": "bw3",
+          "name": "Noble Victories",
+          "series": "Black & White",
+          "releaseDate": "2011/11/16"
+        }
+      }
+    },
+    {
+      "id": "bw4-9",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "abilities": [
+        {
+          "name": "Sporprise",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may use this Ability. If you do, your opponent's Active Pokémon is now Confused and Poisoned.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Rising Lunge",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 30 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "9",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare",
+      "flavorText": "It lures prey close by dancing and waving its arm caps, which resemble Poké Balls, in a swaying motion.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw4/9.png",
+        "large": "https://images.pokemontcg.io/bw4/9_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw4.json",
+        "set": {
+          "id": "bw4",
+          "name": "Next Destinies",
+          "series": "Black & White",
+          "releaseDate": "2012/02/08"
+        }
+      }
+    },
+    {
+      "id": "bw8-13",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1",
+        "Team Plasma"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "attacks": [
+        {
+          "name": "Astonish",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose a random card from your opponent's hand. Your opponent reveals that card and shuffles it into his or her deck."
+        },
+        {
+          "name": "Miracle Powder",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Flip a coin. If heads, choose a Special Condition. The Defending Pokémon is now affected by that Special Condition."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "13",
+      "artist": "5ban Graphics",
+      "rarity": "Uncommon",
+      "flavorText": "It moves the caps on both arms and does a dance to lure prey. It prefers damp places.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw8/13.png",
+        "large": "https://images.pokemontcg.io/bw8/13_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw8.json",
+        "set": {
+          "id": "bw8",
+          "name": "Plasma Storm",
+          "series": "Black & White",
+          "releaseDate": "2013/02/06"
+        }
+      }
+    },
+    {
+      "id": "xy11-13",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "attacks": [
+        {
+          "name": "Crazy Spore",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Confused and Poisoned."
+        },
+        {
+          "name": "Strange Reaction",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "If your opponent's Active Pokémon is Confused, it is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "13",
+      "artist": "Ken Sugimori",
+      "rarity": "Rare",
+      "flavorText": "It lures prey close by dancing and waving its arm caps, which resemble Poké Balls, in a swaying motion.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy11/13.png",
+        "large": "https://images.pokemontcg.io/xy11/13_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy11.json",
+        "set": {
+          "id": "xy11",
+          "name": "Steam Siege",
+          "series": "XY",
+          "releaseDate": "2016/08/03"
+        }
+      }
+    },
+    {
+      "id": "smp-SM202",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "abilities": [
+        {
+          "name": "Bursting Spores",
+          "text": "Whenever you play a Pokémon that has the Spore attack from your hand during your turn, you may leave your opponent's Active Pokémon Asleep and Poisoned.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venoshock",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "If your opponent's Active Pokémon is Poisoned, this attack does 70 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SM202",
+      "artist": "MAHOU",
+      "rarity": "Promo",
+      "flavorText": "They show off their Poké Ball caps to lure prey, but very few Pokémon are fooled by this.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM202.png",
+        "large": "https://images.pokemontcg.io/smp/SM202_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm11-14",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "abilities": [
+        {
+          "name": "Bursting Spores",
+          "text": "Whenever you play a Pokémon that has the Spore attack from your hand during your turn, you may leave your opponent's Active Pokémon Asleep and Poisoned.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venoshock",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "If your opponent's Active Pokémon is Poisoned, this attack does 70 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "14",
+      "artist": "Midori Harada",
+      "rarity": "Rare",
+      "flavorText": "They show off their Poké Ball caps to lure prey, but very few Pokémon are fooled by this.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm11/14.png",
+        "large": "https://images.pokemontcg.io/sm11/14_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm11.json",
+        "set": {
+          "id": "sm11",
+          "name": "Unified Minds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/08/02"
+        }
+      }
+    },
+    {
+      "id": "swsh12-12",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "abilities": [
+        {
+          "name": "Surprise Spores",
+          "text": "During your opponent's turn, if this Pokémon is discarded from your hand by an effect of an attack or Ability from your opponent's Pokémon, or by an effect of your opponent's Item or Supporter cards, discard your opponent's hand.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Hypno Hammer",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "12",
+      "artist": "GOSSAN",
+      "rarity": "Rare",
+      "flavorText": "This Pokémon puffs poisonous spores at its foes. If the spores aren't washed off quickly, they'll grow into mushrooms wherever they land.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12/12.png",
+        "large": "https://images.pokemontcg.io/swsh12/12_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12.json",
+        "set": {
+          "id": "swsh12",
+          "name": "Silver Tempest",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "sv3-10",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "attacks": [
+        {
+          "name": "Dangerous Spores",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed and Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "10",
+      "artist": "Nobuhiro Imagawa",
+      "rarity": "Uncommon",
+      "flavorText": "Be wary of the poisonous spores it releases. Mushrooms resembling Amoonguss's caps will grow out of anywhere the spores touch.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/10.png",
+        "large": "https://images.pokemontcg.io/sv3/10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    },
+    {
+      "id": "sv9-11",
+      "name": "Amoonguss ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "260",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Spore Ball",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "Your opponent's Active Pokémon is now Asleep."
+        },
+        {
+          "name": "Champignon's Swing",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "100+",
+          "text": "Flip a coin. If heads, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "11",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv9/11.png",
+        "large": "https://images.pokemontcg.io/sv9/11_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv9.json",
+        "set": {
+          "id": "sv9",
+          "name": "Journey Together",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/03/28"
+        }
+      }
+    },
+    {
+      "id": "zsv10pt5-11",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "attacks": [
+        {
+          "name": "Dangerous Reaction",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30+",
+          "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+        },
+        {
+          "name": "Seed Bomb",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "11",
+      "artist": "Kurata So",
+      "rarity": "Uncommon",
+      "flavorText": "It lures prey close by dancing and waving its arm caps, which resemble Poké Balls, in a swaying motion.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/zsv10pt5/11.png",
+        "large": "https://images.pokemontcg.io/zsv10pt5/11_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/zsv10pt5.json",
+        "set": {
+          "id": "zsv10pt5",
+          "name": "Black Bolt",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    },
+    {
+      "id": "zsv10pt5-96",
+      "name": "Amoonguss",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Foongus",
+      "attacks": [
+        {
+          "name": "Dangerous Reaction",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30+",
+          "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 120 more damage."
+        },
+        {
+          "name": "Seed Bomb",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "96",
+      "artist": "OKUBO",
+      "rarity": "Illustration Rare",
+      "flavorText": "It lures prey close by dancing and waving its arm caps, which resemble Poké Balls, in a swaying motion.",
+      "nationalPokedexNumbers": [
+        591
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/zsv10pt5/96.png",
+        "large": "https://images.pokemontcg.io/zsv10pt5/96_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/zsv10pt5.json",
+        "set": {
+          "id": "zsv10pt5",
+          "name": "Black Bolt",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    }
+  ]
+}

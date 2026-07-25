@@ -1,0 +1,708 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Chien-Pao",
+  "nationalPokedexNumber": 1002,
+  "cardCount": 10,
+  "cards": [
+    {
+      "id": "svp-30",
+      "name": "Chien-Pao ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Water"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Shivery Chill",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may search your deck for up to 2 Basic Water Energy cards, reveal them, and put them into your hand. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Hail Blade",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "You may discard any amount of Water Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "30",
+      "artist": "aky CG Works",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/30.png",
+        "large": "https://images.pokemontcg.io/svp/30_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "svp-152",
+      "name": "Chien-Pao",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Water"
+      ],
+      "abilities": [
+        {
+          "name": "Snow Sink",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may discard a Stadium in play.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Icicle Loop",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Put an Energy attached to this Pokémon into your hand."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "152",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/svp/152.png",
+        "large": "https://images.pokemontcg.io/svp/152_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/svp.json",
+        "set": {
+          "id": "svp",
+          "name": "Scarlet & Violet Black Star Promos",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/01/01"
+        }
+      }
+    },
+    {
+      "id": "sv2-61",
+      "name": "Chien-Pao ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Water"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Shivery Chill",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may search your deck for up to 2 Basic Water Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "name": "Hail Blade",
+          "damage": "60×",
+          "text": "You may discard any amount of Water Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way.",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "61",
+      "artist": "aky CG Works",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/61.png",
+        "large": "https://images.pokemontcg.io/sv2/61_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv2-236",
+      "name": "Chien-Pao ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Water"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Shivery Chill",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may search your deck for up to 2 Basic Water Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "name": "Hail Blade",
+          "damage": "60×",
+          "text": "You may discard any amount of Water Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way.",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "236",
+      "artist": "aky CG Works",
+      "rarity": "Ultra Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/236.png",
+        "large": "https://images.pokemontcg.io/sv2/236_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv2-261",
+      "name": "Chien-Pao ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Water"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Shivery Chill",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may search your deck for up to 2 Basic Water Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "name": "Hail Blade",
+          "damage": "60×",
+          "text": "You may discard any amount of Water Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way.",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "261",
+      "artist": "kodama",
+      "rarity": "Special Illustration Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/261.png",
+        "large": "https://images.pokemontcg.io/sv2/261_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv2-274",
+      "name": "Chien-Pao ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Water"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "type": "Ability",
+          "name": "Shivery Chill",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may search your deck for up to 2 Basic Water Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+        }
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "name": "Hail Blade",
+          "damage": "60×",
+          "text": "You may discard any amount of Water Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way.",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "274",
+      "artist": "aky CG Works",
+      "rarity": "Hyper Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/274.png",
+        "large": "https://images.pokemontcg.io/sv2/274_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv4-57",
+      "name": "Chien-Pao",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Water"
+      ],
+      "attacks": [
+        {
+          "name": "Snow Bringer",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach up to 2 Basic Water Energy cards from your discard pile to 1 of your Pokémon."
+        },
+        {
+          "name": "Wrathful Blade",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "130",
+          "text": "Discard 2 Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "57",
+      "artist": "Anesaki Dynamic",
+      "rarity": "Rare",
+      "flavorText": "The hatred of those who perished by the sword long ago has clad itself in snow and become a Pokémon.",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4/57.png",
+        "large": "https://images.pokemontcg.io/sv4/57_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4.json",
+        "set": {
+          "id": "sv4",
+          "name": "Paradox Rift",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/11/03"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-242",
+      "name": "Chien-Pao ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Water"
+      ],
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Shivery Chill",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may search your deck for up to 2 Basic Water Energy cards, reveal them, and put them into your hand. Then, shuffle your deck.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Hail Blade",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "You may discard any amount of Water Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "242",
+      "artist": "aky CG Works",
+      "rarity": "Hyper Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/242.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/242_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv8-56",
+      "name": "Chien-Pao",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Water"
+      ],
+      "abilities": [
+        {
+          "name": "Snow Sink",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may discard a Stadium in play.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Icicle Loop",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Put an Energy attached to this Pokémon into your hand."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Metal",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "56",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv8/56.png",
+        "large": "https://images.pokemontcg.io/sv8/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv8.json",
+        "set": {
+          "id": "sv8",
+          "name": "Surging Sparks",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/11/08"
+        }
+      }
+    },
+    {
+      "id": "me3-54",
+      "name": "Chien-Pao",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Darkness"
+      ],
+      "attacks": [
+        {
+          "name": "Strafe",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "You may switch this Pokémon with 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Rising Blade",
+          "cost": [
+            "Darkness",
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80+",
+          "text": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "54",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        1002
+      ],
+      "legalities": {
+        "standard": "Not Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me3-54/small",
+        "large": "https://images.scrydex.com/pokemon/me3-54/large"
+      },
+      "_source": {
+        "file": "cards/en/me3.json",
+        "set": {
+          "id": "me3",
+          "name": "Perfect Order",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/03/27"
+        }
+      }
+    }
+  ]
+}

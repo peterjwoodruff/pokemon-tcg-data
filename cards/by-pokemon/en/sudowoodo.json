@@ -1,0 +1,1344 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Sudowoodo",
+  "nationalPokedexNumber": 185,
+  "cardCount": 20,
+  "cards": [
+    {
+      "id": "neo1-77",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "29",
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Flail",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Does 10 damage times the number of damage counters on Sudowoodo."
+        },
+        {
+          "name": "Rock Throw",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "77",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "Although it always pretends to be a tree, its composition appears to be closer to a rock than a plant.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo1/77.png",
+        "large": "https://images.pokemontcg.io/neo1/77_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo1.json",
+        "set": {
+          "id": "neo1",
+          "name": "Neo Genesis",
+          "series": "Neo",
+          "releaseDate": "2000/12/16"
+        }
+      }
+    },
+    {
+      "id": "neo3-26",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "27",
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "abilities": [
+        {
+          "name": "Mimic",
+          "text": "As long as Sudowoodo is your Active Pokémon, it copies all of the Defending Pokémon's attacks, including their costs. This power can't be used if Sudowoodo is Asleep, Confused, or Paralyzed.",
+          "type": "Pokémon Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Slam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "26",
+      "artist": "Sumiyoshi Kizuki",
+      "rarity": "Rare",
+      "flavorText": "It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo3/26.png",
+        "large": "https://images.pokemontcg.io/neo3/26_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo3.json",
+        "set": {
+          "id": "neo3",
+          "name": "Neo Revelation",
+          "series": "Neo",
+          "releaseDate": "2001/09/21"
+        }
+      }
+    },
+    {
+      "id": "ecard2-36",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Copy",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of the Defending Pokémon's attacks. Copy copies that attack. This attack does nothing if Sudowoodo doesn't have the Energy necessary to use that attack. (You must still do anything else required in order to use that attack.)"
+        },
+        {
+          "name": "Energy Draw",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a basic Energy card and attach it to Sudowoodo. Shuffle your deck afterward."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "36",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/36.png",
+        "large": "https://images.pokemontcg.io/ecard2/36_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ecard2-H24",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Copy",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of the Defending Pokémon's attacks. Copy copies that attack. This attack does nothing if Sudowoodo doesn't have the Energy necessary to use that attack. (You must still do anything else required in order to use that attack.)"
+        },
+        {
+          "name": "Energy Draw",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a basic Energy card and attach it to Sudowoodo. Shuffle your deck afterward."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "H24",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/H24.png",
+        "large": "https://images.pokemontcg.io/ecard2/H24_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ex10-15",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Copy",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of the Defending Pokémon's attacks. Copy copies that attack. This attack does nothing if Sudowoodo doesn't have the Energy necessary to use that attack. (You must still do anything else required for that attack.) Sudowoodo performs that attack."
+        },
+        {
+          "name": "Karate Chop",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50-",
+          "text": "Does 50 damage minus 10 damage for each damage counter on Sudowoodo."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "15",
+      "artist": "Tomokazu Komiya",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex10/15.png",
+        "large": "https://images.pokemontcg.io/ex10/15_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex10.json",
+        "set": {
+          "id": "ex10",
+          "name": "Unseen Forces",
+          "series": "EX",
+          "releaseDate": "2005/08/01"
+        }
+      }
+    },
+    {
+      "id": "dp2-35",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "22",
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Sidestep",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "If Bonsly is anywhere under Sudowoodo, flip a coin. If heads, prevent all effects of an attack, including damage, done to Sudowoodo during your opponent's next turn."
+        },
+        {
+          "name": "Persuade",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon. The new Defending Pokémon can't retreat during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "35",
+      "artist": "Atsuko Nishida",
+      "rarity": "Rare",
+      "flavorText": "Despite appearing to be a tree, its body is closer to rocks and stones. It is very weak to water.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp2/35.png",
+        "large": "https://images.pokemontcg.io/dp2/35_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp2.json",
+        "set": {
+          "id": "dp2",
+          "name": "Mysterious Treasures",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/08/01"
+        }
+      }
+    },
+    {
+      "id": "dp5-48",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "25",
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Flail",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Does 10 damage times the number of damage counters on Sudowoodo."
+        },
+        {
+          "name": "Wood Hammer",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": "Sudowoodo does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "48",
+      "artist": "Kouki Saitou",
+      "rarity": "Uncommon",
+      "flavorText": "It stands along paths pretending to be a tree. If it starts raining, it seems to disappear.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp5/48.png",
+        "large": "https://images.pokemontcg.io/dp5/48_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp5.json",
+        "set": {
+          "id": "dp5",
+          "name": "Majestic Dawn",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/05/01"
+        }
+      }
+    },
+    {
+      "id": "hgss2-9",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Push Over",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20×",
+          "text": "Does 20 damage times the amount of Fighting Energy attached to Sudowoodo."
+        },
+        {
+          "name": "Rumble",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "The Defending Pokémon can't retreat during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "9",
+      "artist": "Sachiko Adachi",
+      "rarity": "Rare Holo",
+      "flavorText": "It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss2/9.png",
+        "large": "https://images.pokemontcg.io/hgss2/9_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss2.json",
+        "set": {
+          "id": "hgss2",
+          "name": "HS—Unleashed",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/05/12"
+        }
+      }
+    },
+    {
+      "id": "xy9-67",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Watch and Learn",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "If your opponent's Pokémon used an attack during his or her last turn, use it as this attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "67",
+      "artist": "Hitoshi Ariga",
+      "rarity": "Uncommon",
+      "flavorText": "It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy9/67.png",
+        "large": "https://images.pokemontcg.io/xy9/67_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy9.json",
+        "set": {
+          "id": "xy9",
+          "name": "BREAKpoint",
+          "series": "XY",
+          "releaseDate": "2016/02/03"
+        }
+      }
+    },
+    {
+      "id": "smp-SM207",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Low Kick",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        },
+        {
+          "name": "Territorial Strike",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "80",
+          "text": "If you don't have a Stadium card in play, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SM207",
+      "artist": "Akira Komayama",
+      "rarity": "Promo",
+      "flavorText": "It's so popular with the elderly that there's a magazine devoted to this Pokémon. Fans obsess over the particular length and angle of its arms.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM207.png",
+        "large": "https://images.pokemontcg.io/smp/SM207_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm2-66",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "abilities": [
+        {
+          "name": "Roadblock",
+          "text": "Your opponent can't have more than 4 Benched Pokémon. If they have 5 or more Benched Pokémon, they discard Benched Pokémon until they have 4 Pokémon on the Bench. If more than one effect changes the number of Benched Pokémon allowed, use the smaller number.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Rock Throw",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "66",
+      "artist": "Hajime Kusajima",
+      "rarity": "Uncommon",
+      "flavorText": "To avoid attack, it mimics a tree. It will run off if splashed with water, which it hates.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm2/66.png",
+        "large": "https://images.pokemontcg.io/sm2/66_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm2.json",
+        "set": {
+          "id": "sm2",
+          "name": "Guardians Rising",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/05/05"
+        }
+      }
+    },
+    {
+      "id": "sm8-110",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Reply Strongly",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20+",
+          "text": "If this Pokémon was damaged by an attack during your opponent's last turn while it was your Active Pokémon, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "110",
+      "artist": "Ken Sugimori",
+      "rarity": "Uncommon",
+      "flavorText": "Apparently, the larger the green parts of this Pokémon, the more collectors value it. It's a particular favorite among elderly people.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm8/110.png",
+        "large": "https://images.pokemontcg.io/sm8/110_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm8.json",
+        "set": {
+          "id": "sm8",
+          "name": "Lost Thunder",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/11/02"
+        }
+      }
+    },
+    {
+      "id": "sma-SV20",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "abilities": [
+        {
+          "name": "Roadblock",
+          "text": "Your opponent can't have more than 4 Benched Pokémon. If they have 5 or more Benched Pokémon, they discard Benched Pokémon until they have 4 Pokémon on the Bench. If more than one effect changes the number of Benched Pokémon allowed, use the smaller number.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Rock Throw",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SV20",
+      "artist": "Kyoko Umemoto",
+      "rarity": "Rare Shiny",
+      "flavorText": "To avoid attack, it mimics a tree. It will run off if splashed with water, which it hates.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sma/SV20.png",
+        "large": "https://images.pokemontcg.io/sma/SV20_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sma.json",
+        "set": {
+          "id": "sma",
+          "name": "Hidden Fates Shiny Vault",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/08/23"
+        }
+      }
+    },
+    {
+      "id": "swsh1-100",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Double Draw",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw 2 cards."
+        },
+        {
+          "name": "Flail",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "This attack does 10 damage for each damage counter on this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "100",
+      "artist": "Yukiko Baba",
+      "rarity": "Uncommon",
+      "flavorText": "If a tree branch shakes when there is no wind, it's a Sudowoodo, not a tree. It hides from the rain.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh1/100.png",
+        "large": "https://images.pokemontcg.io/swsh1/100_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh1.json",
+        "set": {
+          "id": "swsh1",
+          "name": "Sword & Shield",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/02/07"
+        }
+      }
+    },
+    {
+      "id": "swsh10-74",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "abilities": [
+        {
+          "name": "Vamoose",
+          "text": "If this Pokémon has any damage counters on it, it has no Retreat Cost.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Double-Edge",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "90",
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "74",
+      "artist": "HYOGONOSUKE",
+      "rarity": "Common",
+      "flavorText": "Though it pretends to be a tree, it fails to fool even children. To the touch, its body feels more like rock than tree bark. Sudowoodo's extreme aversion to water merits special note.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh10/74.png",
+        "large": "https://images.pokemontcg.io/swsh10/74_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh10.json",
+        "set": {
+          "id": "swsh10",
+          "name": "Astral Radiance",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/05/27"
+        }
+      }
+    },
+    {
+      "id": "swsh11-94",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Joust",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Before doing damage, discard all Pokémon Tools from your opponent's Active Pokémon."
+        },
+        {
+          "name": "Impound",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "94",
+      "artist": "AKIRA EGAWA",
+      "rarity": "Common",
+      "flavorText": "Though it pretends to be a tree, it fails to fool even children. To the touch, its body feels more like rock than tree bark. Sudowoodo's extreme aversion to water merits special note.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh11/94.png",
+        "large": "https://images.pokemontcg.io/swsh11/94_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh11.json",
+        "set": {
+          "id": "swsh11",
+          "name": "Lost Origin",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/09/09"
+        }
+      }
+    },
+    {
+      "id": "sv2-109",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Hit and Hide",
+          "damage": "20",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon.",
+          "convertedEnergyCost": 1
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Elbow Strike",
+          "damage": "90",
+          "text": "",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "109",
+      "artist": "Jerky",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/109.png",
+        "large": "https://images.pokemontcg.io/sv2/109_hires.png"
+      },
+      "flavorText": "Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv2-219",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Hit and Hide",
+          "damage": "20",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon.",
+          "convertedEnergyCost": 1
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Elbow Strike",
+          "damage": "90",
+          "text": "",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "219",
+      "artist": "Narumi Sato",
+      "rarity": "Illustration Rare",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/219.png",
+        "large": "https://images.pokemontcg.io/sv2/219_hires.png"
+      },
+      "flavorText": "Although it always pretends to be a tree, its composition appears more similar to rock than to vegetation.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv10-93",
+      "name": "Ethan's Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Impound",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        },
+        {
+          "name": "Try to Imitate",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose 1 of your opponent's Active Pokémon's attacks and use it as this attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "93",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/93.png",
+        "large": "https://images.pokemontcg.io/sv10/93_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    },
+    {
+      "id": "me4-43",
+      "name": "Sudowoodo",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Trials and Trip-ulations",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for up to 2 Transformation Tome cards, reveal them, and put them into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Rock Hurl",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This attack's damage isn't affected by Resistance."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "43",
+      "artist": "GOTO minori",
+      "rarity": "Uncommon",
+      "flavorText": "To avoid being attacked, it does nothing but mimic a tree. It hates water and flees from rain.",
+      "nationalPokedexNumbers": [
+        185
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me4-43/small",
+        "large": "https://images.scrydex.com/pokemon/me4-43/large"
+      },
+      "_source": {
+        "file": "cards/en/me4.json",
+        "set": {
+          "id": "me4",
+          "name": "Chaos Rising",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/05/22"
+        }
+      }
+    }
+  ]
+}

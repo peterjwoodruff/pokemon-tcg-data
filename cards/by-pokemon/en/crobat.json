@@ -1,0 +1,2595 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Crobat",
+  "nationalPokedexNumber": 169,
+  "cardCount": 37,
+  "cards": [
+    {
+      "id": "neo3-4",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "51",
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Triggered Poison",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "If your opponent attaches an Energy card to the Defending Pokémon during his or her next turn, that Pokémon becomes Poisoned."
+        },
+        {
+          "name": "Cross Attack",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "20×",
+          "text": "Flip 4 coins. This attack does 20 damage times the number of heads. If you get 2 or more heads, the Defending Pokémon is now Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "4",
+      "artist": "Shin-ichi Yoshida",
+      "rarity": "Rare Holo",
+      "flavorText": "It flies so silently through the dark on its four wings that it may not be noticed even when nearby.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo3/4.png",
+        "large": "https://images.pokemontcg.io/neo3/4_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo3.json",
+        "set": {
+          "id": "neo3",
+          "name": "Neo Revelation",
+          "series": "Neo",
+          "releaseDate": "2001/09/21"
+        }
+      }
+    },
+    {
+      "id": "neo4-2",
+      "name": "Dark Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "39",
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Dark Golbat",
+      "abilities": [
+        {
+          "name": "Surprise Bite",
+          "text": "When you play Dark Crobat from your hand, you may choose 1 of your opponent's Pokémon. This power does 20 damage to that Pokémon. (Don't apply Weakness and Resistance.)",
+          "type": "Pokémon Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dark Drain",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Flip a coin for each of your opponent's Pokémon. For each heads, this attack does 10 damage to that Pokémon. Don't apply Weakness and Resistance. Remove a number of damage counters from Dark Crobat equal to the damage dealt. If Dark Crobat has fewer damage counters than that, remove all of them."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "2",
+      "artist": "Shin-ichi Yoshikawa, CR CG gangs",
+      "rarity": "Rare Holo",
+      "flavorText": "Although the wings it has evolved on its feet allow it to fly at high speeds, they unfortunately make it difficult to perch.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo4/2.png",
+        "large": "https://images.pokemontcg.io/neo4/2_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo4.json",
+        "set": {
+          "id": "neo4",
+          "name": "Neo Destiny",
+          "series": "Neo",
+          "releaseDate": "2002/02/28"
+        }
+      }
+    },
+    {
+      "id": "ecard3-6",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Carry Off",
+          "text": "Once during your turn (before your attack), you may flip a coin. If heads, look at your opponent's hand. If your opponent has any Baby Pokémon, Basic Pokémon, or Evolution cards there, choose 1 of them. Your opponent shuffles that card into his or her deck. This power can't be used if Crobat is affected by a Special Condition.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Double Cross",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40×",
+          "text": "Flip 2 coins. This attack does 40 damage times the number of heads. If both of them are tails, the Defending Pokémon is now Confused and Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "6",
+      "artist": "Kimiya Masago",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard3/6.png",
+        "large": "https://images.pokemontcg.io/ecard3/6_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard3.json",
+        "set": {
+          "id": "ecard3",
+          "name": "Skyridge",
+          "series": "E-Card",
+          "releaseDate": "2003/05/12"
+        }
+      }
+    },
+    {
+      "id": "ecard3-147",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Crystal Type",
+          "text": "Whenever you attach a Grass, Fire, or Psychic basic Energy card from your hand to Crobat, Crobat's type (color) becomes the same as that type of Energy until the end of the turn.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Poison Flame",
+          "cost": [
+            "Grass",
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "20",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Burned and Poisoned."
+        },
+        {
+          "name": "Squared Attack",
+          "cost": [
+            "Grass",
+            "Psychic",
+            "Psychic"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "20×",
+          "text": "Flip 4 coins. This attack does 20 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "147",
+      "artist": "Atsuko Nishida",
+      "rarity": "Rare Secret",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard3/147.png",
+        "large": "https://images.pokemontcg.io/ecard3/147_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard3.json",
+        "set": {
+          "id": "ecard3",
+          "name": "Skyridge",
+          "series": "E-Card",
+          "releaseDate": "2003/05/12"
+        }
+      }
+    },
+    {
+      "id": "ecard3-H5",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Carry Off",
+          "text": "Once during your turn (before your attack), you may flip a coin. If heads, look at your opponent's hand. If your opponent has any Baby Pokémon, Basic Pokémon, or Evolution cards there, choose 1 of them. Your opponent shuffles that card into his or her deck. This power can't be used if Crobat is affected by a Special Condition.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Double Cross",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40×",
+          "text": "Flip 2 coins. This attack does 40 damage times the number of heads. If both of them are tails, the Defending Pokémon is now Confused and Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "H5",
+      "artist": "Kimiya Masago",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard3/H5.png",
+        "large": "https://images.pokemontcg.io/ecard3/H5_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard3.json",
+        "set": {
+          "id": "ecard3",
+          "name": "Skyridge",
+          "series": "E-Card",
+          "releaseDate": "2003/05/12"
+        }
+      }
+    },
+    {
+      "id": "ex5-3",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Flutter Trick",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Flip a coin. If heads, look at your opponent's hand and choose 1 card. Your opponent discards the card you chose."
+        },
+        {
+          "name": "Triple Poison",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10",
+          "text": "The Defending Pokémon is now Poisoned. Put 3 damage counters instead of 1 on the Defending Pokémon between turns."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "3",
+      "artist": "Midori Harada",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex5/3.png",
+        "large": "https://images.pokemontcg.io/ex5/3_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex5.json",
+        "set": {
+          "id": "ex5",
+          "name": "Hidden Legends",
+          "series": "EX",
+          "releaseDate": "2004/06/01"
+        }
+      }
+    },
+    {
+      "id": "ex7-3",
+      "name": "Dark Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass",
+        "Darkness"
+      ],
+      "evolvesFrom": "Dark Golbat",
+      "rules": [
+        "This Pokémon is both Grass Darkness type."
+      ],
+      "abilities": [
+        {
+          "name": "Black Beam",
+          "text": "Once during your turn (before your attack), if Dark Crobat is your Active Pokémon, you may choose 1 of the Defending Pokémon. That Pokémon is now Poisoned. This power can't be used if Dark Crobat is affected by a Special Condition.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dark Drain",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Remove from Dark Crobat a number of damage counters equal to the number of your opponent's Pokémon in play."
+        },
+        {
+          "name": "Skill Dive",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Does 30 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "3",
+      "artist": "Kyoko Koizumi",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex7/3.png",
+        "large": "https://images.pokemontcg.io/ex7/3_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex7.json",
+        "set": {
+          "id": "ex7",
+          "name": "Team Rocket Returns",
+          "series": "EX",
+          "releaseDate": "2004/11/01"
+        }
+      }
+    },
+    {
+      "id": "ex8-96",
+      "name": "Crobat ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Golbat",
+      "rules": [
+        "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Distortion",
+          "text": "Once during your turn (before your attack), if Crobat ex is your Active Pokémon, you may put 1 damage counter on 1 of your opponent's Pokémon. This power can't be used if Crobat ex is affected by a Special Condition.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Cross Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 4 coins. This attack does 20 damage times the number of heads. If you get 2 or more heads, the Defending Pokémon is now Confused."
+        },
+        {
+          "name": "Pester",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "If the Defending Pokémon is affected by a Special Condition, this attack does 60 damage plus 40 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "96",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex8/96.png",
+        "large": "https://images.pokemontcg.io/ex8/96_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex8.json",
+        "set": {
+          "id": "ex8",
+          "name": "Deoxys",
+          "series": "EX",
+          "releaseDate": "2005/02/01"
+        }
+      }
+    },
+    {
+      "id": "ex11-2",
+      "name": "Crobat δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass",
+        "Metal"
+      ],
+      "evolvesFrom": "Golbat",
+      "rules": [
+        "This Pokémon is both Grass Metal type."
+      ],
+      "attacks": [
+        {
+          "name": "Radar Jam",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Your opponent can't play any Trainer cards (except for Supporter cards) from his or her hand during your opponent's next turn."
+        },
+        {
+          "name": "Target Attack",
+          "cost": [
+            "Grass",
+            "Metal",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. If that Pokémon already has damage counters on it, this attack does 60 damage instead. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "2",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex11/2.png",
+        "large": "https://images.pokemontcg.io/ex11/2_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex11.json",
+        "set": {
+          "id": "ex11",
+          "name": "Delta Species",
+          "series": "EX",
+          "releaseDate": "2005/10/31"
+        }
+      }
+    },
+    {
+      "id": "dp2-23",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "level": "45",
+      "hp": "100",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Evolutionary Toxic",
+          "text": "Once during your turn, when you play Crobat from your hand to evolve 1 of your Pokémon, you may choose 1 of the Defending Pokémon. That Pokémon is now Poisoned. Put 2 damage counters instead of 1 on that Pokémon between turns.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Strike and Fade",
+          "cost": [
+            "Psychic",
+            "Psychic"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 50 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Flip a coin. If tails, shuffle Crobat and all cards attached to it back into your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+30"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "23",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Rare",
+      "flavorText": "Having four wings enables it to fly faster and more quietly. It turns active when the night comes.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp2/23.png",
+        "large": "https://images.pokemontcg.io/dp2/23_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp2.json",
+        "set": {
+          "id": "dp2",
+          "name": "Mysterious Treasures",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/08/01"
+        }
+      }
+    },
+    {
+      "id": "pl1-47",
+      "name": "Crobat G",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "SP"
+      ],
+      "level": "44",
+      "hp": "80",
+      "types": [
+        "Psychic"
+      ],
+      "abilities": [
+        {
+          "name": "Flash Bite",
+          "text": "Once during your turn, when you put Crobat G from your hand onto your Bench, you may put 1 damage counter on 1 of your opponent's Pokémon.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Toxic Fang",
+          "cost": [
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "47",
+      "artist": "Makoto Imai",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl1/47.png",
+        "large": "https://images.pokemontcg.io/pl1/47_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl1.json",
+        "set": {
+          "id": "pl1",
+          "name": "Platinum",
+          "series": "Platinum",
+          "releaseDate": "2009/02/11"
+        }
+      }
+    },
+    {
+      "id": "hgss2-14",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "110",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Supersonic",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "The Defending Pokémon is now Confused."
+        },
+        {
+          "name": "Hurricane Wing",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "Flip 4 coins. This attack does 30 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "14",
+      "artist": "kawayoo",
+      "rarity": "Rare",
+      "flavorText": "The development of wings on its legs enables it to fly fast but also makes it tough to stop and rest.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss2/14.png",
+        "large": "https://images.pokemontcg.io/hgss2/14_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss2.json",
+        "set": {
+          "id": "hgss2",
+          "name": "HS—Unleashed",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/05/12"
+        }
+      }
+    },
+    {
+      "id": "hgss2-84",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "Prime"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Severe Poison",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon between turns."
+        },
+        {
+          "name": "Skill Dive",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "84",
+      "artist": "Hideaki Hakozaki",
+      "rarity": "Rare Prime",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss2/84.png",
+        "large": "https://images.pokemontcg.io/hgss2/84_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss2.json",
+        "set": {
+          "id": "hgss2",
+          "name": "HS—Unleashed",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/05/12"
+        }
+      }
+    },
+    {
+      "id": "bwp-BW51",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "Team Plasma"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Night Sight",
+          "text": "Once during your turn (before your attack), you may draw a card.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ultra-Toxic Fang",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "The Defending Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon between turns."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "BW51",
+      "artist": "5ban Graphics",
+      "rarity": "Promo",
+      "flavorText": "Having four wings allows it to fly more quickly and quietly so it can sneak up on prey without its noticing.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bwp/BW51.png",
+        "large": "https://images.pokemontcg.io/bwp/BW51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bwp.json",
+        "set": {
+          "id": "bwp",
+          "name": "BW Black Star Promos",
+          "series": "Black & White",
+          "releaseDate": "2011/03/01"
+        }
+      }
+    },
+    {
+      "id": "bw8-55",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "Team Plasma"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Night Sight",
+          "text": "Once during your turn (before your attack), you may draw a card.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ultra-Toxic Fang",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "The Defending Pokémon is now Poisoned. Put 4 damage counters instead of 1 on this Pokémon between turns."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "55",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Holo",
+      "flavorText": "Having four wings allows it to fly more quickly and quietly so it can sneak up on prey without its noticing.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw8/55.png",
+        "large": "https://images.pokemontcg.io/bw8/55_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw8.json",
+        "set": {
+          "id": "bw8",
+          "name": "Plasma Storm",
+          "series": "Black & White",
+          "releaseDate": "2013/02/06"
+        }
+      }
+    },
+    {
+      "id": "xyp-XY181",
+      "name": "Crobat BREAK",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "BREAK"
+      ],
+      "hp": "160",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Crobat",
+      "rules": [
+        "BREAK Evolution Rule: Crobat BREAK retains the attacks, Abilities, Weakness, Resistance, and Retreat Cost of its previous Evolution."
+      ],
+      "attacks": [
+        {
+          "name": "Silent Bite",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "You may leave your opponent's Active Pokémon Paralyzed. If you do, shuffle this Pokémon and all cards attached to into your deck."
+        }
+      ],
+      "number": "XY181",
+      "artist": "5ban Graphics",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY181.png",
+        "large": "https://images.pokemontcg.io/xyp/XY181_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "xy4-33",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Surprise Bite",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may put 3 damage counters on 1 of your opponent's Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Skill Dive",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 30 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "33",
+      "artist": "Satoshi Shirai",
+      "rarity": "Rare",
+      "flavorText": "It flies so silently through the dark on its four wings that it may not be noticed even when nearby.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy4/33.png",
+        "large": "https://images.pokemontcg.io/xy4/33_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy4.json",
+        "set": {
+          "id": "xy4",
+          "name": "Phantom Forces",
+          "series": "XY",
+          "releaseDate": "2014/11/05"
+        }
+      }
+    },
+    {
+      "id": "sm1-56",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Triple Poison",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Poisoned. Put 3 damage counters instead of 1 on that Pokémon between turns."
+        },
+        {
+          "name": "Surprise Strike",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "If this Pokémon was on the Bench and became your Active Pokémon this turn, this attack does 60 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "56",
+      "artist": "DemizuPosuka",
+      "rarity": "Rare Holo",
+      "flavorText": "Both its legs became wings, and as a result, it can't move well on the ground. All it can do is crawl around.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm1/56.png",
+        "large": "https://images.pokemontcg.io/sm1/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm1.json",
+        "set": {
+          "id": "sm1",
+          "name": "Sun & Moon",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm10-66",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Sound Veil",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may prevent all effects of your opponent's attacks, including damage, done to this Pokémon until the end of your opponent's next turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Severe Poison",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "Your opponent's Active Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon between turns."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "number": "66",
+      "artist": "Anesaki Dynamic",
+      "rarity": "Rare Holo",
+      "flavorText": "Its fangs are so sharp, if it bites you in the dark and sucks your blood, you won't notice any pain or realize you've been bitten.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm10/66.png",
+        "large": "https://images.pokemontcg.io/sm10/66_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm10.json",
+        "set": {
+          "id": "sm10",
+          "name": "Unbroken Bonds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/05/03"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH098",
+      "name": "Crobat V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "180",
+      "types": [
+        "Darkness"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dark Asset",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SWSH098",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH098.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH098_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH099",
+      "name": "Crobat VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX"
+      ],
+      "hp": "300",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Crobat V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Stealth Poison",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned. Switch this Pokémon with 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Max Cutter",
+          "cost": [
+            "Darkness",
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SWSH099",
+      "artist": "PLANETA Tsuji",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH099.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH099_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH110",
+      "name": "Crobat V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "180",
+      "types": [
+        "Darkness"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dark Asset",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "SWSH110",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH110.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH110_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swsh3-104",
+      "name": "Crobat V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "180",
+      "types": [
+        "Darkness"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dark Asset",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "104",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Holo V",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh3/104.png",
+        "large": "https://images.pokemontcg.io/swsh3/104_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh3.json",
+        "set": {
+          "id": "swsh3",
+          "name": "Darkness Ablaze",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/08/14"
+        }
+      }
+    },
+    {
+      "id": "swsh3-182",
+      "name": "Crobat V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "180",
+      "types": [
+        "Darkness"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dark Asset",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "182",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh3/182.png",
+        "large": "https://images.pokemontcg.io/swsh3/182_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh3.json",
+        "set": {
+          "id": "swsh3",
+          "name": "Darkness Ablaze",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/08/14"
+        }
+      }
+    },
+    {
+      "id": "swsh45-44",
+      "name": "Crobat V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "180",
+      "types": [
+        "Darkness"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dark Asset",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "44",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Holo V",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh45/44.png",
+        "large": "https://images.pokemontcg.io/swsh45/44_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh45.json",
+        "set": {
+          "id": "swsh45",
+          "name": "Shining Fates",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/02/19"
+        }
+      }
+    },
+    {
+      "id": "swsh45-45",
+      "name": "Crobat VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX"
+      ],
+      "hp": "300",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Crobat V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Stealth Poison",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned. Switch this Pokémon with 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Max Cutter",
+          "cost": [
+            "Darkness",
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "45",
+      "artist": "PLANETA Tsuji",
+      "rarity": "Rare Holo VMAX",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh45/45.png",
+        "large": "https://images.pokemontcg.io/swsh45/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh45.json",
+        "set": {
+          "id": "swsh45",
+          "name": "Shining Fates",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/02/19"
+        }
+      }
+    },
+    {
+      "id": "swsh5-91",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Drastic Draw",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Wing Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "100",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "91",
+      "artist": "SATOSHI NAKAI",
+      "rarity": "Rare Holo",
+      "flavorText": "It feeds on the blood of living people and Pokémon. If it can't drink any blood for even a short while, it becomes weak and unable to fly.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh5/91.png",
+        "large": "https://images.pokemontcg.io/swsh5/91_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh5.json",
+        "set": {
+          "id": "swsh5",
+          "name": "Battle Styles",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/03/19"
+        }
+      }
+    },
+    {
+      "id": "swsh11tg-TG20",
+      "name": "Crobat V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "180",
+      "types": [
+        "Darkness"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dark Asset",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "TG20",
+      "artist": "GOSSAN",
+      "rarity": "Rare Holo V",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh11tg/TG20.png",
+        "large": "https://images.pokemontcg.io/swsh11tg/TG20_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh11tg.json",
+        "set": {
+          "id": "swsh11tg",
+          "name": "Lost Origin Trainer Gallery",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/09/09"
+        }
+      }
+    },
+    {
+      "id": "swsh12-105",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Venomous Fang",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "50",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        },
+        {
+          "name": "Critical Bite",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 30 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) If 1 of your opponent's Pokémon is Knocked Out by damage from this attack, take 2 more Prize cards."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "number": "105",
+      "artist": "Yuya Oka",
+      "rarity": "Rare Holo",
+      "flavorText": "Both of its legs have turned into wings. Without a sound, Crobat flies swiftly toward its prey and sinks its fangs into the nape of its target's neck.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12/105.png",
+        "large": "https://images.pokemontcg.io/swsh12/105_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12.json",
+        "set": {
+          "id": "swsh12",
+          "name": "Silver Tempest",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "sv4-112",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Golbat",
+      "attacks": [
+        {
+          "name": "Echoing Madness",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": "Choose Item cards or Supporter cards. During your opponent's next turn, they can't play any of the chosen cards from their hand."
+        },
+        {
+          "name": "Cutting Wind",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "130",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "112",
+      "artist": "Uta",
+      "rarity": "Uncommon",
+      "flavorText": "This Pokémon flaps its four wings skillfully. Crobat can fly through cramped caves without needing to slow down.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4/112.png",
+        "large": "https://images.pokemontcg.io/sv4/112_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4.json",
+        "set": {
+          "id": "sv4",
+          "name": "Paradox Rift",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/11/03"
+        }
+      }
+    },
+    {
+      "id": "sv6pt5-29",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Shadowy Envoy",
+          "text": "Once during your turn, if you played Janine's Secret Art from your hand this turn, you may draw cards until you have 8 cards in your hand.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Poison Fang",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "Your opponent's Active Pokémon is now Poisoned. During Pokémon Checkup, put 2 damage counters on that Pokémon instead of 1."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "number": "29",
+      "artist": "Nisota Niso",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6pt5/29.png",
+        "large": "https://images.pokemontcg.io/sv6pt5/29_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6pt5.json",
+        "set": {
+          "id": "sv6pt5",
+          "name": "Shrouded Fable",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/08/02"
+        }
+      }
+    },
+    {
+      "id": "sv10-122",
+      "name": "Team Rocket's Crobat ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Team Rocket's Golbat",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Biting Spree",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may choose 2 of your opponent's Pokémon and put 2 damage counters on each of them.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Assassin's Return",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "You may put this Pokémon into your hand. (Discard all cards attached to this Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "122",
+      "rarity": "Double Rare",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/122.png",
+        "large": "https://images.pokemontcg.io/sv10/122_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    },
+    {
+      "id": "sv10-217",
+      "name": "Team Rocket's Crobat ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Team Rocket's Golbat",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Biting Spree",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may choose 2 of your opponent's Pokémon and put 2 damage counters on each of them.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Assassin's Return",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "You may put this Pokémon into your hand. (Discard all cards attached to this Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "217",
+      "rarity": "Ultra Rare",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/217.png",
+        "large": "https://images.pokemontcg.io/sv10/217_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    },
+    {
+      "id": "sv10-234",
+      "name": "Team Rocket's Crobat ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Team Rocket's Golbat",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Biting Spree",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may choose 2 of your opponent's Pokémon and put 2 damage counters on each of them.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Assassin's Return",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "You may put this Pokémon into your hand. (Discard all cards attached to this Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "234",
+      "rarity": "Special Illustration Rare",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/234.png",
+        "large": "https://images.pokemontcg.io/sv10/234_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    },
+    {
+      "id": "sv10-242",
+      "name": "Team Rocket's Crobat ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Team Rocket's Golbat",
+      "rules": [
+        "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Biting Spree",
+          "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may choose 2 of your opponent's Pokémon and put 2 damage counters on each of them.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Assassin's Return",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120",
+          "text": "You may put this Pokémon into your hand. (Discard all cards attached to this Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "242",
+      "rarity": "Hyper Rare",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/242.png",
+        "large": "https://images.pokemontcg.io/sv10/242_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    },
+    {
+      "id": "me4-51",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Nighttime Maneuvers",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may use this Ability. Search your deck for a card. Shuffle your deck, then put that card on top of it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Poison Sound Wave",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "80",
+          "text": "Your opponent's Active Pokémon is now Confused and Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "51",
+      "artist": "IKEDA Saki",
+      "rarity": "Rare",
+      "flavorText": "Both of its legs have turned into wings. Without a sound, Crobat flies swiftly toward its prey and sinks its fangs into the nape of its target's neck.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me4-51/small",
+        "large": "https://images.scrydex.com/pokemon/me4-51/large"
+      },
+      "_source": {
+        "file": "cards/en/me4.json",
+        "set": {
+          "id": "me4",
+          "name": "Chaos Rising",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/05/22"
+        }
+      }
+    },
+    {
+      "id": "me4-93",
+      "name": "Crobat",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesFrom": "Golbat",
+      "abilities": [
+        {
+          "name": "Nighttime Maneuvers",
+          "text": "Once during your turn, if this Pokémon is in the Active Spot, you may use this Ability. Search your deck for a card. Shuffle your deck, then put that card on top of it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Poison Sound Wave",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "80",
+          "text": "Your opponent's Active Pokémon is now Confused and Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "93",
+      "artist": "Kazuhisa Uragami",
+      "rarity": "Illustration Rare",
+      "flavorText": "Both of its legs have turned into wings. Without a sound, Crobat flies swiftly toward its prey and sinks its fangs into the nape of its target's neck.",
+      "nationalPokedexNumbers": [
+        169
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me4-93/small",
+        "large": "https://images.scrydex.com/pokemon/me4-93/large"
+      },
+      "_source": {
+        "file": "cards/en/me4.json",
+        "set": {
+          "id": "me4",
+          "name": "Chaos Rising",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/05/22"
+        }
+      }
+    }
+  ]
+}

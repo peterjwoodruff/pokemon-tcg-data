@@ -1,0 +1,1275 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Poliwag",
+  "nationalPokedexNumber": 60,
+  "cardCount": 19,
+  "cards": [
+    {
+      "id": "base1-59",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "13",
+      "hp": "40",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "Does 10 damage plus 10 more damage for each Water Energy attached to Poliwag but not used to pay for this attack's Energy cost. Extra Water Energy after the 2nd don't count."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "59",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "Its newly grown legs prevent it from running. It appears to prefer swimming over trying to stand.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base1/59.png",
+        "large": "https://images.pokemontcg.io/base1/59_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base1.json",
+        "set": {
+          "id": "base1",
+          "name": "Base",
+          "series": "Base",
+          "releaseDate": "1999/01/09"
+        }
+      }
+    },
+    {
+      "id": "base4-88",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "13",
+      "hp": "40",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "Does 10 damage plus 10 more damage for each Water Energy attached to Poliwag but not used to pay for this attack's Energy cost. You can't add more than 20 damage in this way."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "88",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "Its newly grown legs prevent it from running. It appears to prefer swimming over trying to stand.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base4/88.png",
+        "large": "https://images.pokemontcg.io/base4/88_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base4.json",
+        "set": {
+          "id": "base4",
+          "name": "Base Set 2",
+          "series": "Base",
+          "releaseDate": "2000/02/24"
+        }
+      }
+    },
+    {
+      "id": "gym1-87",
+      "name": "Misty's Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "15",
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Hypnotic Stare",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed. If tails, the Defending Pokémon is now Asleep."
+        },
+        {
+          "name": "Tail Rap",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "87",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym1/87.png",
+        "large": "https://images.pokemontcg.io/gym1/87_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym1.json",
+        "set": {
+          "id": "gym1",
+          "name": "Gym Heroes",
+          "series": "Gym",
+          "releaseDate": "2000/08/14"
+        }
+      }
+    },
+    {
+      "id": "gym2-89",
+      "name": "Misty's Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "16",
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Bubbles",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Flip a coin. If tails, you can't use this attack during your next turn."
+        },
+        {
+          "name": "Amnesia",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "89",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym2/89.png",
+        "large": "https://images.pokemontcg.io/gym2/89_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym2.json",
+        "set": {
+          "id": "gym2",
+          "name": "Gym Challenge",
+          "series": "Gym",
+          "releaseDate": "2000/10/16"
+        }
+      }
+    },
+    {
+      "id": "neo2-62",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "14",
+      "hp": "40",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Rollout",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Hypnosis",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Asleep."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "62",
+      "artist": "Aya Kusube",
+      "rarity": "Common",
+      "flavorText": "Because it is inept at walking on its newly grown legs, it always swims around in water.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/neo2/62.png",
+        "large": "https://images.pokemontcg.io/neo2/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/neo2.json",
+        "set": {
+          "id": "neo2",
+          "name": "Neo Discovery",
+          "series": "Neo",
+          "releaseDate": "2001/06/01"
+        }
+      }
+    },
+    {
+      "id": "ecard1-125",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Rollout",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "125",
+      "artist": "Yuka Morii",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard1/125.png",
+        "large": "https://images.pokemontcg.io/ecard1/125_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard1.json",
+        "set": {
+          "id": "ecard1",
+          "name": "Expedition Base Set",
+          "series": "E-Card",
+          "releaseDate": "2002/09/15"
+        }
+      }
+    },
+    {
+      "id": "ecard3-87",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Sleep Bubble",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "The Defending Pokémon is now Asleep."
+        },
+        {
+          "name": "Doubleslap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "87",
+      "artist": "Miki Tanaka",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard3/87.png",
+        "large": "https://images.pokemontcg.io/ecard3/87_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard3.json",
+        "set": {
+          "id": "ecard3",
+          "name": "Skyridge",
+          "series": "E-Card",
+          "releaseDate": "2003/05/12"
+        }
+      }
+    },
+    {
+      "id": "ex6-75",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Spiral Attack",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+        },
+        {
+          "name": "Tail Whap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "75",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex6/75.png",
+        "large": "https://images.pokemontcg.io/ex6/75_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex6.json",
+        "set": {
+          "id": "ex6",
+          "name": "FireRed & LeafGreen",
+          "series": "EX",
+          "releaseDate": "2004/09/01"
+        }
+      }
+    },
+    {
+      "id": "ex10-67",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Hypnosis",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Asleep."
+        },
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "67",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex10/67.png",
+        "large": "https://images.pokemontcg.io/ex10/67_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex10.json",
+        "set": {
+          "id": "ex10",
+          "name": "Unseen Forces",
+          "series": "EX",
+          "releaseDate": "2005/08/01"
+        }
+      }
+    },
+    {
+      "id": "dp6-114",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "5",
+      "hp": "40",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Twiddle",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Confused. If tails, the Defending Pokémon is now Asleep."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "114",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "flavorText": "Its skin is so thin, its internal organs are visible. It has trouble walking on its newly grown feet.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp6/114.png",
+        "large": "https://images.pokemontcg.io/dp6/114_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp6.json",
+        "set": {
+          "id": "dp6",
+          "name": "Legends Awakened",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/08/01"
+        }
+      }
+    },
+    {
+      "id": "hgss2-58",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Call for Family",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+        },
+        {
+          "name": "Razor Fin",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "58",
+      "artist": "Naoyo Kimura",
+      "rarity": "Common",
+      "flavorText": "The direction of its belly spiral differs by area. The equator is thought to have an effect on this.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss2/58.png",
+        "large": "https://images.pokemontcg.io/hgss2/58_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss2.json",
+        "set": {
+          "id": "hgss2",
+          "name": "HS—Unleashed",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/05/12"
+        }
+      }
+    },
+    {
+      "id": "xy3-15",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Rain Splash",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Spiral Current",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "20",
+          "text": "Your opponent's Active Pokémon is now Confused. That Pokémon can't retreat during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "15",
+      "artist": "MAHOU",
+      "rarity": "Common",
+      "flavorText": "Its slick black skin is thin and damp. A part of its internal organs can be seen through the skin as a spiral pattern.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy3/15.png",
+        "large": "https://images.pokemontcg.io/xy3/15_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy3.json",
+        "set": {
+          "id": "xy3",
+          "name": "Furious Fists",
+          "series": "XY",
+          "releaseDate": "2014/08/13"
+        }
+      }
+    },
+    {
+      "id": "xy12-23",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "13",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "23",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "Its slick black skin is thin and damp. A part of its internal organs can be seen through the skin as a spiral pattern.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy12/23.png",
+        "large": "https://images.pokemontcg.io/xy12/23_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy12.json",
+        "set": {
+          "id": "xy12",
+          "name": "Evolutions",
+          "series": "XY",
+          "releaseDate": "2016/11/02"
+        }
+      }
+    },
+    {
+      "id": "sm1-30",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Water Gun",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Hydro Pump",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30+",
+          "text": "This attack does 10 more damage times the amount of Water Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "30",
+      "artist": "Asako Ito",
+      "rarity": "Common",
+      "flavorText": "It's still not very good at walking. Its Trainers should train this Pokémon to walk every day.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm1/30.png",
+        "large": "https://images.pokemontcg.io/sm1/30_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm1.json",
+        "set": {
+          "id": "sm1",
+          "name": "Sun & Moon",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm10-36",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "abilities": [
+        {
+          "name": "Round ‘n' Round",
+          "text": "You can use this Ability only if you go second. Once during your first turn (before your attack), you may leave your opponent's Active Pokémon Confused.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Watering",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "36",
+      "artist": "Midori Harada",
+      "rarity": "Common",
+      "flavorText": "Despite the danger, it wants to come up on land. So it does its best to waddle along, but when an enemy finds it, it rushes back to the water.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm10/36.png",
+        "large": "https://images.pokemontcg.io/sm10/36_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm10.json",
+        "set": {
+          "id": "sm10",
+          "name": "Unbroken Bonds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/05/03"
+        }
+      }
+    },
+    {
+      "id": "sm10-37",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Call for Family",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "37",
+      "artist": "Shibuzoh.",
+      "rarity": "Common",
+      "flavorText": "Despite the danger, it wants to come up on land. So it does its best to waddle along, but when an enemy finds it, it rushes back to the water.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm10/37.png",
+        "large": "https://images.pokemontcg.io/sm10/37_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm10.json",
+        "set": {
+          "id": "sm10",
+          "name": "Unbroken Bonds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/05/03"
+        }
+      }
+    },
+    {
+      "id": "swsh11-30",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Splashing Dodge",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "30",
+      "artist": "Miki Tanaka",
+      "rarity": "Common",
+      "flavorText": "For Poliwag, swimming is easier than walking. The swirl pattern on its belly is actually part of the Pokémon's innards showing through the skin.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh11/30.png",
+        "large": "https://images.pokemontcg.io/swsh11/30_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh11.json",
+        "set": {
+          "id": "swsh11",
+          "name": "Lost Origin",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/09/09"
+        }
+      }
+    },
+    {
+      "id": "sv3pt5-60",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Bubble",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "60",
+      "artist": "Kurata So",
+      "rarity": "Common",
+      "flavorText": "In rivers with fast-flowing water, this Pokémon will cling to a rock by using its thick lips, which act like a suction cup.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3pt5/60.png",
+        "large": "https://images.pokemontcg.io/sv3pt5/60_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3pt5.json",
+        "set": {
+          "id": "sv3pt5",
+          "name": "151",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/09/22"
+        }
+      }
+    },
+    {
+      "id": "sv6-41",
+      "name": "Poliwag",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "evolvesTo": [
+        "Poliwhirl"
+      ],
+      "attacks": [
+        {
+          "name": "Stampede",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Tail Rap",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 2 coins. This attack does 20 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "41",
+      "artist": "Kedamahadaitai Yawarakai",
+      "rarity": "Common",
+      "flavorText": "Its legs are newly grown, and it can't walk very well. It seems to prefer swimming through the water instead.",
+      "nationalPokedexNumbers": [
+        60
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/41.png",
+        "large": "https://images.pokemontcg.io/sv6/41_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    }
+  ]
+}

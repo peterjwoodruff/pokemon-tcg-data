@@ -1,0 +1,660 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Tapu Bulu",
+  "nationalPokedexNumber": 787,
+  "cardCount": 9,
+  "cards": [
+    {
+      "id": "smp-SM32",
+      "name": "Tapu Bulu-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Grass"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Horn Attack",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Nature's Judgment",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120+",
+          "text": "You may discard all Energy from this Pokémon. If you do, this attack does 60 more damage."
+        },
+        {
+          "name": "Tapu Wilderness-GX",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "Heal all damage from this Pokémon. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "SM32",
+      "artist": "PLANETA",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM32.png",
+        "large": "https://images.pokemontcg.io/smp/SM32_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "smp-SM61",
+      "name": "Tapu Bulu",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "attacks": [
+        {
+          "name": "Horn Leech",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Heal 30 damage from this Pokémon."
+        },
+        {
+          "name": "Calm Strike",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "If you have used your GX attack, this attack does 60 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SM61",
+      "artist": "Megumi Mizutani",
+      "rarity": "Promo",
+      "flavorText": "It pulls large trees up by the roots and swings them around. It causes vegetation to grow, and then it absorbs energy from the growth.",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/smp/SM61.png",
+        "large": "https://images.pokemontcg.io/smp/SM61_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/smp.json",
+        "set": {
+          "id": "smp",
+          "name": "SM Black Star Promos",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm3-130",
+      "name": "Tapu Bulu-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Grass"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Horn Attack",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Nature's Judgment",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120+",
+          "text": "You may discard all Energy from this Pokémon. If you do, this attack does 60 more damage."
+        },
+        {
+          "name": "Tapu Wilderness-GX",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "Heal all damage from this Pokémon. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "130",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm3/130.png",
+        "large": "https://images.pokemontcg.io/sm3/130_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm3.json",
+        "set": {
+          "id": "sm3",
+          "name": "Burning Shadows",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/08/05"
+        }
+      }
+    },
+    {
+      "id": "sm3-149",
+      "name": "Tapu Bulu-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Grass"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Horn Attack",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Nature's Judgment",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120+",
+          "text": "You may discard all Energy from this Pokémon. If you do, this attack does 60 more damage."
+        },
+        {
+          "name": "Tapu Wilderness-GX",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "Heal all damage from this Pokémon. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "149",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Rainbow",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm3/149.png",
+        "large": "https://images.pokemontcg.io/sm3/149_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm3.json",
+        "set": {
+          "id": "sm3",
+          "name": "Burning Shadows",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/08/05"
+        }
+      }
+    },
+    {
+      "id": "sm8-37",
+      "name": "Tapu Bulu",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "attacks": [
+        {
+          "name": "Heavy Punch",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "This attack does 20 damage for each of your opponent's Benched Pokémon."
+        },
+        {
+          "name": "Wild Tackle",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Flip a coin. If tails, this Pokémon does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "37",
+      "artist": "Satoshi Shirai",
+      "rarity": "Rare Holo",
+      "flavorText": "The guardian deity of Ula'ula is a lazy Pokémon. It commands plants to immobilize its foes and then deals them a savage blow with its horns.",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm8/37.png",
+        "large": "https://images.pokemontcg.io/sm8/37_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm8.json",
+        "set": {
+          "id": "sm8",
+          "name": "Lost Thunder",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/11/02"
+        }
+      }
+    },
+    {
+      "id": "sma-SV91",
+      "name": "Tapu Bulu-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Grass"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Horn Attack",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Nature's Judgment",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120+",
+          "text": "You may discard all Energy from this Pokémon. If you do, this attack does 60 more damage."
+        },
+        {
+          "name": "Tapu Wilderness-GX",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "Heal all damage from this Pokémon. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "SV91",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Secret",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sma/SV91.png",
+        "large": "https://images.pokemontcg.io/sma/SV91_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sma.json",
+        "set": {
+          "id": "sma",
+          "name": "Hidden Fates Shiny Vault",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/08/23"
+        }
+      }
+    },
+    {
+      "id": "swsh5-16",
+      "name": "Tapu Bulu",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "attacks": [
+        {
+          "name": "Push Down",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Your opponent switches their Active Pokémon with 1 of their Benched Pokémon."
+        },
+        {
+          "name": "Nature's Judgment",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80+",
+          "text": "You may discard all Energy from this Pokémon. If you do, this attack does 80 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "16",
+      "artist": "Ryota Murayama",
+      "rarity": "Rare Holo",
+      "flavorText": "Although it's called a guardian deity, it's violent enough to crush anyone it sees as an enemy.",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh5/16.png",
+        "large": "https://images.pokemontcg.io/swsh5/16_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh5.json",
+        "set": {
+          "id": "swsh5",
+          "name": "Battle Styles",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/03/19"
+        }
+      }
+    },
+    {
+      "id": "sv6pt5-6",
+      "name": "Tapu Bulu",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "140",
+      "types": [
+        "Grass"
+      ],
+      "attacks": [
+        {
+          "name": "Wood Hammer",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "220",
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "6",
+      "artist": "GOSSAN",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6pt5/6.png",
+        "large": "https://images.pokemontcg.io/sv6pt5/6_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6pt5.json",
+        "set": {
+          "id": "sv6pt5",
+          "name": "Shrouded Fable",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/08/02"
+        }
+      }
+    },
+    {
+      "id": "sv6pt5-65",
+      "name": "Tapu Bulu",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "140",
+      "types": [
+        "Grass"
+      ],
+      "attacks": [
+        {
+          "name": "Wood Hammer",
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "220",
+          "text": "This Pokémon also does 30 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "65",
+      "artist": "IKEDA Saki",
+      "rarity": "Illustration Rare",
+      "nationalPokedexNumbers": [
+        787
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6pt5/65.png",
+        "large": "https://images.pokemontcg.io/sv6pt5/65_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6pt5.json",
+        "set": {
+          "id": "sv6pt5",
+          "name": "Shrouded Fable",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/08/02"
+        }
+      }
+    }
+  ]
+}

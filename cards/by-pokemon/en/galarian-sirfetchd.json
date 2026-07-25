@@ -1,0 +1,439 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Galarian Sirfetch'd",
+  "nationalPokedexNumber": 865,
+  "cardCount": 6,
+  "cards": [
+    {
+      "id": "swshp-SWSH043",
+      "name": "Galarian Sirfetch'd V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "210",
+      "types": [
+        "Fighting"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Resolute Spear",
+          "text": "Once during your turn, when this Pokémon moves from your Bench to the Active Spot, you may move any amount of Fighting Energy from your other Pokémon to it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Meteor Smash",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "200",
+          "text": "During your next turn, this Pokémon can't attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SWSH043",
+      "artist": "PLANETA Tsuji",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        865
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH043.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH043_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swsh2-95",
+      "name": "Galarian Sirfetch'd",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Galarian Farfetch'd",
+      "attacks": [
+        {
+          "name": "Pierce",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": ""
+        },
+        {
+          "name": "Meteor Assault",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "This Pokémon can't use Meteor Assault again until it leaves the Active Spot."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "95",
+      "artist": "You Iribi",
+      "rarity": "Rare Holo",
+      "flavorText": "Only Farfetch'd that have survived many battles can attain this evolution. When this Pokémon's leek withers, it will retire from combat.",
+      "nationalPokedexNumbers": [
+        865
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh2/95.png",
+        "large": "https://images.pokemontcg.io/swsh2/95_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh2.json",
+        "set": {
+          "id": "swsh2",
+          "name": "Rebel Clash",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/05/01"
+        }
+      }
+    },
+    {
+      "id": "swsh3-98",
+      "name": "Galarian Sirfetch'd",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Galarian Farfetch'd",
+      "attacks": [
+        {
+          "name": "Pierce",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": ""
+        },
+        {
+          "name": "Meteor Assault",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "This Pokémon can't use Meteor Assault again until it leaves the Active Spot."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "98",
+      "artist": "Ryota Murayama",
+      "rarity": "Rare",
+      "flavorText": "Only Farfetch'd that have survived many battles can attain this evolution. When this Pokémon's leek withers, it will retire from combat.",
+      "nationalPokedexNumbers": [
+        865
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh3/98.png",
+        "large": "https://images.pokemontcg.io/swsh3/98_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh3.json",
+        "set": {
+          "id": "swsh3",
+          "name": "Darkness Ablaze",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/08/14"
+        }
+      }
+    },
+    {
+      "id": "swsh4-174",
+      "name": "Galarian Sirfetch'd V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "hp": "210",
+      "types": [
+        "Fighting"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Resolute Spear",
+          "text": "Once during your turn, when this Pokémon moves from your Bench to the Active Spot, you may move any amount of Fighting Energy from your other Pokémon to it.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Meteor Smash",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "200",
+          "text": "During your next turn, this Pokémon can't attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "174",
+      "artist": "PLANETA Tsuji",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        865
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh4/174.png",
+        "large": "https://images.pokemontcg.io/swsh4/174_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh4.json",
+        "set": {
+          "id": "swsh4",
+          "name": "Vivid Voltage",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/11/13"
+        }
+      }
+    },
+    {
+      "id": "swsh45sv-SV064",
+      "name": "Galarian Sirfetch'd",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Galarian Farfetch'd",
+      "attacks": [
+        {
+          "name": "Pierce",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": ""
+        },
+        {
+          "name": "Meteor Assault",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "This Pokémon can't use Meteor Assault again until it leaves the Active Spot."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SV064",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare Shiny",
+      "flavorText": "Only Farfetch'd that have survived many battles can attain this evolution. When this Pokémon's leek withers, it will retire from combat.",
+      "nationalPokedexNumbers": [
+        865
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh45sv/SV064.png",
+        "large": "https://images.pokemontcg.io/swsh45sv/SV064_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh45sv.json",
+        "set": {
+          "id": "swsh45sv",
+          "name": "Shining Fates Shiny Vault",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/02/19"
+        }
+      }
+    },
+    {
+      "id": "swsh6-79",
+      "name": "Galarian Sirfetch'd",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1",
+        "Single Strike"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Galarian Farfetch'd",
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": ""
+        },
+        {
+          "name": "Leek Strike",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "70+",
+          "text": "If this Pokémon has a Pokémon Tool attached, this attack does 90 more damage, and this attack's damage isn't affected by Resistance."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "79",
+      "artist": "Uta",
+      "rarity": "Rare",
+      "flavorText": "After deflecting attacks with its hard leaf shield, it strikes back with its sharp leek stalk. The leek stalk is both weapon and food.",
+      "nationalPokedexNumbers": [
+        865
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh6/79.png",
+        "large": "https://images.pokemontcg.io/swsh6/79_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh6.json",
+        "set": {
+          "id": "swsh6",
+          "name": "Chilling Reign",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/06/18"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Wormadam",
+  "nationalPokedexNumber": 413,
+  "cardCount": 13,
+  "cards": [
+    {
+      "id": "dp3-41",
+      "name": "Wormadam Plant Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "36",
+      "hp": "80",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Burmy Plant Cloak",
+      "abilities": [
+        {
+          "name": "Plant Cloak",
+          "text": "If Wormadam Plant Cloak has 2 or more Grass Energy attached to it, Wormadam Plant Cloak gets +40 HP.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Leaf Hurricane",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60",
+          "text": "If the Defending Pokémon has fewer remaining HP than Wormadam Plant Cloak, the Defending Pokémon is now Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "41",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare",
+      "flavorText": "When BURMY evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp3/41.png",
+        "large": "https://images.pokemontcg.io/dp3/41_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp3.json",
+        "set": {
+          "id": "dp3",
+          "name": "Secret Wonders",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/11/01"
+        }
+      }
+    },
+    {
+      "id": "dp3-42",
+      "name": "Wormadam Sandy Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "37",
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Burmy Sandy Cloak",
+      "abilities": [
+        {
+          "name": "Sandy Cloak",
+          "text": "Prevent all effects of attacks, excluding damage, done to Wormadam Sandy Cloak.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Push Over",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40+",
+          "text": "Does 40 damage plus 10 damage for each Fighting Energy attached to Wormadam Sandy Cloak."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Lightning",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "42",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Rare",
+      "flavorText": "When BURMY evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp3/42.png",
+        "large": "https://images.pokemontcg.io/dp3/42_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp3.json",
+        "set": {
+          "id": "dp3",
+          "name": "Secret Wonders",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/11/01"
+        }
+      }
+    },
+    {
+      "id": "dp3-43",
+      "name": "Wormadam Trash Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "38",
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "evolvesFrom": "Burmy Trash Cloak",
+      "abilities": [
+        {
+          "name": "Trash Cloak",
+          "text": "If Wormadam Trash Cloak has a Pokémon Tool card attached to it, any damage done to Wormadam Trash Cloak by attacks is reduced by 20 (after applying Weakness and Resistance).",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Iron Tackle",
+          "cost": [
+            "Metal",
+            "Metal",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "70",
+          "text": "Wormadam Trash Cloak does 20 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "43",
+      "artist": "Kazuyuki Kano",
+      "rarity": "Rare",
+      "flavorText": "When BURMY evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp3/43.png",
+        "large": "https://images.pokemontcg.io/dp3/43_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp3.json",
+        "set": {
+          "id": "dp3",
+          "name": "Secret Wonders",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/11/01"
+        }
+      }
+    },
+    {
+      "id": "pop7-10",
+      "name": "Wormadam Sandy Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "37",
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Burmy Sandy Cloak",
+      "abilities": [
+        {
+          "name": "Sandy Cloak",
+          "text": "Prevent all effects, excluding damage, done to Wormadam Sandy Cloak.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Push Over",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40+",
+          "text": "Does 40 damage plus 10 more damage for each Fighting Energy attached to Wormadam Sandy Cloak."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Lightning",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "10",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Uncommon",
+      "flavorText": "When BURMY evolved, it cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pop7/10.png",
+        "large": "https://images.pokemontcg.io/pop7/10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pop7.json",
+        "set": {
+          "id": "pop7",
+          "name": "POP Series 7",
+          "series": "POP",
+          "releaseDate": "2008/03/01"
+        }
+      }
+    },
+    {
+      "id": "pl4-49",
+      "name": "Wormadam Plant Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "46",
+      "hp": "80",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Burmy Plant Cloak",
+      "attacks": [
+        {
+          "name": "Magical Needle",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Remove 2 damage counters from 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Cloak Scale",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50",
+          "text": "If you have Wormadam Sandy Cloak in play, the Defending Pokémon is now Burned, Confused, and Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "49",
+      "artist": "Kouki Saitou",
+      "rarity": "Uncommon",
+      "flavorText": "When evolving, its body takes in surrounding materials. As a result, there are many body variations.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl4/49.png",
+        "large": "https://images.pokemontcg.io/pl4/49_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl4.json",
+        "set": {
+          "id": "pl4",
+          "name": "Arceus",
+          "series": "Platinum",
+          "releaseDate": "2009/11/04"
+        }
+      }
+    },
+    {
+      "id": "pl4-50",
+      "name": "Wormadam Sandy Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "45",
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Burmy Sandy Cloak",
+      "attacks": [
+        {
+          "name": "Hang Down",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Cloak Headbutt",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "If you have Wormadam Trash Cloak in play, this attack does 60 damage plus 30 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Lightning",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "50",
+      "artist": "Atsuko Nishida",
+      "rarity": "Uncommon",
+      "flavorText": "When evolving, its body takes in surrounding materials. As a result, there are many body variations.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl4/50.png",
+        "large": "https://images.pokemontcg.io/pl4/50_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl4.json",
+        "set": {
+          "id": "pl4",
+          "name": "Arceus",
+          "series": "Platinum",
+          "releaseDate": "2009/11/04"
+        }
+      }
+    },
+    {
+      "id": "pl4-51",
+      "name": "Wormadam Trash Cloak",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "level": "44",
+      "hp": "90",
+      "types": [
+        "Metal"
+      ],
+      "evolvesFrom": "Burmy Trash Cloak",
+      "attacks": [
+        {
+          "name": "Cloak Shard",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. If you have Wormadam Plant Cloak in play, this attack does 40 damage to that Pokémon instead. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Serve Trash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "You may search your opponent's discard pile for any 1 card, show it to your opponent, and put it on top of his or her deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "+20"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "51",
+      "artist": "Miki Tanaka",
+      "rarity": "Uncommon",
+      "flavorText": "When evolving, its body takes in surrounding materials. As a result, there are many body variations.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl4/51.png",
+        "large": "https://images.pokemontcg.io/pl4/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl4.json",
+        "set": {
+          "id": "pl4",
+          "name": "Arceus",
+          "series": "Platinum",
+          "releaseDate": "2009/11/04"
+        }
+      }
+    },
+    {
+      "id": "xy10-3",
+      "name": "Wormadam",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Burmy",
+      "attacks": [
+        {
+          "name": "Solar Ray",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Heal 20 damage from each of your Pokémon."
+        },
+        {
+          "name": "Leaf Cutter",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "Flip a coin. If heads, this attack does 30 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "3",
+      "artist": "kawayoo",
+      "rarity": "Uncommon",
+      "flavorText": "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy10/3.png",
+        "large": "https://images.pokemontcg.io/xy10/3_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy10.json",
+        "set": {
+          "id": "xy10",
+          "name": "Fates Collide",
+          "series": "XY",
+          "releaseDate": "2016/05/02"
+        }
+      }
+    },
+    {
+      "id": "xy10-44",
+      "name": "Wormadam",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Burmy",
+      "attacks": [
+        {
+          "name": "Sand Spray",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Twin Bursts",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "If Mothim is on your Bench, this attack does 60 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "44",
+      "artist": "Hajime Kusajima",
+      "rarity": "Uncommon",
+      "flavorText": "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy10/44.png",
+        "large": "https://images.pokemontcg.io/xy10/44_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy10.json",
+        "set": {
+          "id": "xy10",
+          "name": "Fates Collide",
+          "series": "XY",
+          "releaseDate": "2016/05/02"
+        }
+      }
+    },
+    {
+      "id": "xy10-59",
+      "name": "Wormadam",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Metal"
+      ],
+      "evolvesFrom": "Burmy",
+      "attacks": [
+        {
+          "name": "Strike Back",
+          "cost": [
+            "Metal"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20×",
+          "text": "This attack does 20 damage times the number of damage counters on this Pokémon."
+        },
+        {
+          "name": "Iron Head",
+          "cost": [
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "60+",
+          "text": "Flip a coin until you get tails. This attack does 20 more damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "59",
+      "artist": "Kyoko Umemoto",
+      "rarity": "Uncommon",
+      "flavorText": "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy10/59.png",
+        "large": "https://images.pokemontcg.io/xy10/59_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy10.json",
+        "set": {
+          "id": "xy10",
+          "name": "Fates Collide",
+          "series": "XY",
+          "releaseDate": "2016/05/02"
+        }
+      }
+    },
+    {
+      "id": "swsh9-10",
+      "name": "Wormadam",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Grass"
+      ],
+      "evolvesFrom": "Burmy",
+      "attacks": [
+        {
+          "name": "Matron's Anger",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 10 more damage for each Pokémon in your discard pile."
+        },
+        {
+          "name": "Leaf Drain",
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "Heal 30 damage from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "10",
+      "artist": "Yuka Morii",
+      "rarity": "Rare",
+      "flavorText": "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh9/10.png",
+        "large": "https://images.pokemontcg.io/swsh9/10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh9.json",
+        "set": {
+          "id": "swsh9",
+          "name": "Brilliant Stars",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/02/25"
+        }
+      }
+    },
+    {
+      "id": "swsh9-77",
+      "name": "Wormadam",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesFrom": "Burmy",
+      "attacks": [
+        {
+          "name": "Matron's Anger",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 10 more damage for each Pokémon in your discard pile."
+        },
+        {
+          "name": "Bind Down",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "77",
+      "artist": "Lee HyunJung",
+      "rarity": "Rare",
+      "flavorText": "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh9/77.png",
+        "large": "https://images.pokemontcg.io/swsh9/77_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh9.json",
+        "set": {
+          "id": "swsh9",
+          "name": "Brilliant Stars",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/02/25"
+        }
+      }
+    },
+    {
+      "id": "swsh9-98",
+      "name": "Wormadam",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Metal"
+      ],
+      "evolvesFrom": "Burmy",
+      "attacks": [
+        {
+          "name": "Matron's Anger",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 10 more damage for each Pokémon in your discard pile."
+        },
+        {
+          "name": "Scrap Drop",
+          "cost": [
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "90",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fire",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Grass",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "98",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare",
+      "flavorText": "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed.",
+      "nationalPokedexNumbers": [
+        413
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh9/98.png",
+        "large": "https://images.pokemontcg.io/swsh9/98_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh9.json",
+        "set": {
+          "id": "swsh9",
+          "name": "Brilliant Stars",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/02/25"
+        }
+      }
+    }
+  ]
+}

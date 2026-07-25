@@ -1,0 +1,1721 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Grimer",
+  "nationalPokedexNumber": 88,
+  "cardCount": 25,
+  "cards": [
+    {
+      "id": "base3-48",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "17",
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Nasty Goo",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Minimize",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "All damage done by attacks to Grimer during your opponent's next turn is reduced by 20 (after applying Weakness and Resistance)."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "48",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Common",
+      "flavorText": "Appears in filthy areas. Thrives by sucking up polluted sludge that is pumped out of factories.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base3/48.png",
+        "large": "https://images.pokemontcg.io/base3/48_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base3.json",
+        "set": {
+          "id": "base3",
+          "name": "Fossil",
+          "series": "Base",
+          "releaseDate": "1999/10/10"
+        }
+      }
+    },
+    {
+      "id": "base5-57",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "10",
+      "hp": "40",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Gas",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Asleep."
+        },
+        {
+          "name": "Sticky Hands",
+          "cost": [
+            "Grass",
+            "Grass"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage and the Defending Pokémon is now Paralyzed; if tails, this attack does 10 damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "57",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "It has recently been found that Grimers are formed in waste-processing plants, and can move into towns via sewers.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base5/57.png",
+        "large": "https://images.pokemontcg.io/base5/57_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base5.json",
+        "set": {
+          "id": "base5",
+          "name": "Team Rocket",
+          "series": "Base",
+          "releaseDate": "2000/04/24"
+        }
+      }
+    },
+    {
+      "id": "gym2-78",
+      "name": "Koga's Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "19",
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Sludge Grip",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "If your opponent has any Benched Pokémon, flip a coin. If heads, choose 1 of your opponent's Benched Pokémon and switch it with the Defending Pokémon. The new Defending Pokémon is now Poisoned."
+        },
+        {
+          "name": "Sludge Toss",
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "78",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym2/78.png",
+        "large": "https://images.pokemontcg.io/gym2/78_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym2.json",
+        "set": {
+          "id": "gym2",
+          "name": "Gym Challenge",
+          "series": "Gym",
+          "releaseDate": "2000/10/16"
+        }
+      }
+    },
+    {
+      "id": "base6-78",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "17",
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Nasty Goo",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Minimized",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "All damage done by attacks to Grimer during your opponent's next turn is reduced by 20 (after applying Weakness and Resistance)."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "78",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Common",
+      "flavorText": "Appears in filthy areas. Thrives by sucking up polluted sludge that is pumped out of factories.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base6/78.png",
+        "large": "https://images.pokemontcg.io/base6/78_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base6.json",
+        "set": {
+          "id": "base6",
+          "name": "Legendary Collection",
+          "series": "Other",
+          "releaseDate": "2002/05/24"
+        }
+      }
+    },
+    {
+      "id": "ecard2-79",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Sludge",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "79",
+      "artist": "Keiji Kinebuchi",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/79.png",
+        "large": "https://images.pokemontcg.io/ecard2/79_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ex3-57",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Pound",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Poison Spurt",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard a Grass Energy card attached to Grimer. The Defending Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "57",
+      "artist": "Yuka Morii",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex3/57.png",
+        "large": "https://images.pokemontcg.io/ex3/57_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex3.json",
+        "set": {
+          "id": "ex3",
+          "name": "Dragon",
+          "series": "EX",
+          "releaseDate": "2003/11/24"
+        }
+      }
+    },
+    {
+      "id": "ex7-56",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Taunt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Benched Pokémon and switch it with 1 of the Defending Pokémon. Your opponent chooses the Defending Pokémon to switch."
+        },
+        {
+          "name": "Spit Poison",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10",
+          "text": "The Defending Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "56",
+      "artist": "Aya Kusube",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex7/56.png",
+        "large": "https://images.pokemontcg.io/ex7/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex7.json",
+        "set": {
+          "id": "ex7",
+          "name": "Team Rocket Returns",
+          "series": "EX",
+          "releaseDate": "2004/11/01"
+        }
+      }
+    },
+    {
+      "id": "ex12-54",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Grass"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Ascension",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a card that evolves from Grimer and put it onto Grimer. (This counts as evolving Grimer.) Shuffle your deck afterward."
+        },
+        {
+          "name": "Sludge Toss",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "54",
+      "artist": "Tomokazu Komiya",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex12/54.png",
+        "large": "https://images.pokemontcg.io/ex12/54_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex12.json",
+        "set": {
+          "id": "ex12",
+          "name": "Legend Maker",
+          "series": "EX",
+          "releaseDate": "2006/02/01"
+        }
+      }
+    },
+    {
+      "id": "dp3-88",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "15",
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Mud Bomb",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Gunky",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "88",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "It was born when sludge in a dirty stream was exposed to the moon's X-rays. It appears among filth.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp3/88.png",
+        "large": "https://images.pokemontcg.io/dp3/88_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp3.json",
+        "set": {
+          "id": "dp3",
+          "name": "Secret Wonders",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/11/01"
+        }
+      }
+    },
+    {
+      "id": "pl1-75",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "23",
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Division",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Search your deck for Grimer and put it onto your Bench. Shuffle your deck afterward."
+        },
+        {
+          "name": "Poison Gas",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "75",
+      "artist": "Yukiko Baba",
+      "rarity": "Common",
+      "flavorText": "It was born when sludge in a dirty stream was exposed to the moon's X-rays. It appears among filth.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl1/75.png",
+        "large": "https://images.pokemontcg.io/pl1/75_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl1.json",
+        "set": {
+          "id": "pl1",
+          "name": "Platinum",
+          "series": "Platinum",
+          "releaseDate": "2009/02/11"
+        }
+      }
+    },
+    {
+      "id": "hgss3-50",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Sticky Liquid",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, the Defending Pokémon's Retreat Cost is Colorless more."
+        },
+        {
+          "name": "Sludge Toss",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "50",
+      "artist": "Midori Harada",
+      "rarity": "Common",
+      "flavorText": "Wherever Grimer has passed, so many germs are left behind that no plants will ever grow again.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss3/50.png",
+        "large": "https://images.pokemontcg.io/hgss3/50_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss3.json",
+        "set": {
+          "id": "hgss3",
+          "name": "HS—Undaunted",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/08/18"
+        }
+      }
+    },
+    {
+      "id": "bw4-52",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Nasty Goo",
+          "cost": [
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "52",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "It was born when sludge in a dirty stream was exposed to the moon's X-rays. It appears among filth.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw4/52.png",
+        "large": "https://images.pokemontcg.io/bw4/52_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw4.json",
+        "set": {
+          "id": "bw4",
+          "name": "Next Destinies",
+          "series": "Black & White",
+          "releaseDate": "2012/02/08"
+        }
+      }
+    },
+    {
+      "id": "bw9-45",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Lure Poison",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, switch 1 of your opponent's Benched Pokémon with the Defending Pokémon. The new Defending Pokémon is now Poisoned."
+        },
+        {
+          "name": "Sludge Toss",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "45",
+      "artist": "Hajime Kusajima",
+      "rarity": "Common",
+      "flavorText": "Born from sludge, these Pokémon now gather in polluted places and increase the bacteria in their bodies.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw9/45.png",
+        "large": "https://images.pokemontcg.io/bw9/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw9.json",
+        "set": {
+          "id": "bw9",
+          "name": "Plasma Freeze",
+          "series": "Black & White",
+          "releaseDate": "2013/05/08"
+        }
+      }
+    },
+    {
+      "id": "dc1-7",
+      "name": "Team Aqua's Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Pound",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Mud-Slap",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "7",
+      "artist": "kawayoo",
+      "rarity": "Common",
+      "flavorText": "Its flexible body, which allows it to squeeze into any cracks, comes in handy when invading enemy hideouts.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dc1/7.png",
+        "large": "https://images.pokemontcg.io/dc1/7_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dc1.json",
+        "set": {
+          "id": "dc1",
+          "name": "Double Crisis",
+          "series": "XY",
+          "releaseDate": "2015/03/25"
+        }
+      }
+    },
+    {
+      "id": "sm1-57",
+      "name": "Alolan Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Super Poison Breath",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned."
+        },
+        {
+          "name": "Pound",
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "57",
+      "artist": "Naoki Saito",
+      "rarity": "Common",
+      "flavorText": "The crystals on Grimer's body are lumps of toxins. If one falls off, lethal poisons leak out.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm1/57.png",
+        "large": "https://images.pokemontcg.io/sm1/57_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm1.json",
+        "set": {
+          "id": "sm1",
+          "name": "Sun & Moon",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "sm3-83",
+      "name": "Alolan Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Division",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Search your deck for Alolan Grimer and put it onto your Bench. Then, shuffle your deck."
+        },
+        {
+          "name": "Slippery Sludge",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "83",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "flavorText": "A Grimer, which had been brought in to solve a problem with garbage, developed over time into this form.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm3/83.png",
+        "large": "https://images.pokemontcg.io/sm3/83_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm3.json",
+        "set": {
+          "id": "sm3",
+          "name": "Burning Shadows",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/08/05"
+        }
+      }
+    },
+    {
+      "id": "sm9-62",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Pound",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "62",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "It was born from sludge on the ocean floor. In a sterile environment, the germs within its body can't multiply, and it dies.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm9/62.png",
+        "large": "https://images.pokemontcg.io/sm9/62_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm9.json",
+        "set": {
+          "id": "sm9",
+          "name": "Team Up",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/02/01"
+        }
+      }
+    },
+    {
+      "id": "sm9-83",
+      "name": "Alolan Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Chemical Breath",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "This attack does 50 more damage for each Special Condition affecting your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "83",
+      "artist": "SATOSHI NAKAI",
+      "rarity": "Common",
+      "flavorText": "The crystals on Grimer's body are lumps of toxins. If one falls off, lethal poisons leak out.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm9/83.png",
+        "large": "https://images.pokemontcg.io/sm9/83_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm9.json",
+        "set": {
+          "id": "sm9",
+          "name": "Team Up",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/02/01"
+        }
+      }
+    },
+    {
+      "id": "sm11-127",
+      "name": "Alolan Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Collect",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Draw 2 cards."
+        },
+        {
+          "name": "Sludge Bomb",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "127",
+      "artist": "kawayoo",
+      "rarity": "Common",
+      "flavorText": "There are a hundred or so of them living in Alola's waste-disposal site. They're all hard workers who eat a lot of trash.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm11/127.png",
+        "large": "https://images.pokemontcg.io/sm11/127_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm11.json",
+        "set": {
+          "id": "sm11",
+          "name": "Unified Minds",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/08/02"
+        }
+      }
+    },
+    {
+      "id": "sm12-130",
+      "name": "Alolan Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Melt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Nasty Goo",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Psychic",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "130",
+      "artist": "Sekio",
+      "rarity": "Common",
+      "flavorText": "There are a hundred or so of them living in Alola's waste-disposal site. They're all hard workers who eat a lot of trash.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm12/130.png",
+        "large": "https://images.pokemontcg.io/sm12/130_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm12.json",
+        "set": {
+          "id": "sm12",
+          "name": "Cosmic Eclipse",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/11/01"
+        }
+      }
+    },
+    {
+      "id": "swsh3-100",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Stomp Off",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard the top card of your opponent's deck."
+        },
+        {
+          "name": "Sludge Whirlpool",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "100",
+      "artist": "Ryota Murayama",
+      "rarity": "Common",
+      "flavorText": "The wastewater coming from factories is clean these days, so Grimer have nothing to eat. They're said to be on the verge of extinction.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh3/100.png",
+        "large": "https://images.pokemontcg.io/swsh3/100_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh3.json",
+        "set": {
+          "id": "swsh3",
+          "name": "Darkness Ablaze",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/08/14"
+        }
+      }
+    },
+    {
+      "id": "swsh9-84",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Gas",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "84",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Common",
+      "flavorText": "The wastewater coming from factories is clean these days, so Grimer have nothing to eat. They're said to be on the verge of extinction.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "F",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh9/84.png",
+        "large": "https://images.pokemontcg.io/swsh9/84_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh9.json",
+        "set": {
+          "id": "swsh9",
+          "name": "Brilliant Stars",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/02/25"
+        }
+      }
+    },
+    {
+      "id": "sv1-126",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Super Poison Breath",
+          "damage": "50",
+          "text": "Your opponent's Active Pokémon is now Poisoned.",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "126",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/126.png",
+        "large": "https://images.pokemontcg.io/sv1/126_hires.png"
+      },
+      "flavorText": "Born from sludge, these Pokémon now gather in polluted places and increase the bacteria in their bodies.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv3pt5-88",
+      "name": "Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Gummy Press",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "During your opponent's next turn, the Defending Pokémon's Retreat Cost is Colorless more."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "88",
+      "artist": "Nisota Niso",
+      "rarity": "Common",
+      "flavorText": "Born from sludge, these Pokémon now gather in polluted places and increase the bacteria in their bodies.",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3pt5/88.png",
+        "large": "https://images.pokemontcg.io/sv3pt5/88_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3pt5.json",
+        "set": {
+          "id": "sv3pt5",
+          "name": "151",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/09/22"
+        }
+      }
+    },
+    {
+      "id": "sv10-123",
+      "name": "Team Rocket's Grimer",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Muk"
+      ],
+      "attacks": [
+        {
+          "name": "Corrosive Sludge",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "At the end of your opponent's next turn, discard the Defending Pokémon and all attached cards."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "123",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        88
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/123.png",
+        "large": "https://images.pokemontcg.io/sv10/123_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    }
+  ]
+}

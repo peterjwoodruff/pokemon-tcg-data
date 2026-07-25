@@ -1,0 +1,4333 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Rayquaza",
+  "nationalPokedexNumber": 384,
+  "cardCount": 59,
+  "cards": [
+    {
+      "id": "np-39",
+      "name": "Rayquaza ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "rules": [
+        "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Frenzy",
+          "text": "As long as your opponent has Kyogre, Kyogre ex, Groudon, or Groudon ex in play, Rayquaza ex's attacks do 40 damage to the Defending Pokémon (before applying Weakness and Resistance).",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Bind",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Twister",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "50",
+          "text": "Flip 2 coins. If both are tails, this attack does nothing. For each heads, discard an Energy attached to the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "39",
+      "artist": "Ryo Ueda",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/np/39.png",
+        "large": "https://images.pokemontcg.io/np/39_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/np.json",
+        "set": {
+          "id": "np",
+          "name": "Nintendo Black Star Promos",
+          "series": "NP",
+          "releaseDate": "2003/10/01"
+        }
+      }
+    },
+    {
+      "id": "ex3-97",
+      "name": "Rayquaza ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "rules": [
+        "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Spiral Growth",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin until you get tails. For each heads, search your discard pile for a basic Energy card and attach it to Rayquaza ex."
+        },
+        {
+          "name": "Dragon Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40×",
+          "text": "Discard either all Fire Energy or all Lightning Energy attached to Rayquaza ex. This attack does 40 damage times the amount of Fire or Lightning Energy discarded."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        },
+        {
+          "type": "Water",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "97",
+      "artist": "Hikaru Koike",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex3/97.png",
+        "large": "https://images.pokemontcg.io/ex3/97_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex3.json",
+        "set": {
+          "id": "ex3",
+          "name": "Dragon",
+          "series": "EX",
+          "releaseDate": "2003/11/24"
+        }
+      }
+    },
+    {
+      "id": "pop1-3",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Fly",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If tails, this attack does nothing. If heads, prevent all effects of an attack, including damage, done to Rayquaza during your opponent's next turn."
+        },
+        {
+          "name": "Dragon Claw",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "3",
+      "artist": "Katsura Tabata",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pop1/3.png",
+        "large": "https://images.pokemontcg.io/pop1/3_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pop1.json",
+        "set": {
+          "id": "pop1",
+          "name": "POP Series 1",
+          "series": "POP",
+          "releaseDate": "2004/09/01"
+        }
+      }
+    },
+    {
+      "id": "ex8-22",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "abilities": [
+        {
+          "name": "Dragon Aura",
+          "text": "As long as Rayquaza has any basic Fire Energy cards and any basic Lightning Energy cards attached to it, prevent all effects, except damage, by an opponent's attack done to Rayquaza.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Tumbling Attack",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "22",
+      "artist": "Hiromichi Sugiyama",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex8/22.png",
+        "large": "https://images.pokemontcg.io/ex8/22_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex8.json",
+        "set": {
+          "id": "ex8",
+          "name": "Deoxys",
+          "series": "EX",
+          "releaseDate": "2005/02/01"
+        }
+      }
+    },
+    {
+      "id": "ex8-102",
+      "name": "Rayquaza ex",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "rules": [
+        "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Dragon Boost",
+          "text": "Once during your turn, when you put Rayquaza ex from your hand onto your Bench, you may move any number of basic Energy cards attached to your Pokémon to Rayquaza ex.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Spiral Blast",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Does 20 damage for each basic Energy card attached to Rayquaza ex."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        },
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "102",
+      "artist": "Shin-ichi Yoshikawa",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex8/102.png",
+        "large": "https://images.pokemontcg.io/ex8/102_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex8.json",
+        "set": {
+          "id": "ex8",
+          "name": "Deoxys",
+          "series": "EX",
+          "releaseDate": "2005/02/01"
+        }
+      }
+    },
+    {
+      "id": "ex8-107",
+      "name": "Rayquaza ★",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Star"
+      ],
+      "hp": "90",
+      "types": [
+        "Colorless"
+      ],
+      "rules": [
+        "You can't have more than 1 Pokémon Star in your deck."
+      ],
+      "attacks": [
+        {
+          "name": "Spiral Rush",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30×",
+          "text": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+        },
+        {
+          "name": "Holy Star",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "",
+          "text": "Discard all Energy cards attached to Rayquaza Star. This attack does 100 damage to each of your opponent's Pokémon-ex. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        },
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "107",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Rare Holo Star",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex8/107.png",
+        "large": "https://images.pokemontcg.io/ex8/107_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex8.json",
+        "set": {
+          "id": "ex8",
+          "name": "Deoxys",
+          "series": "EX",
+          "releaseDate": "2005/02/01"
+        }
+      }
+    },
+    {
+      "id": "ex9-9",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Dance",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "During your next turn, if any of your current Active Pokémon does damage to any Defending Pokémon, the attack does 30 more damage (before applying Weakness and Resistance)."
+        },
+        {
+          "name": "Dragon Claw",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "9",
+      "artist": "Kouki Saitou",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex9/9.png",
+        "large": "https://images.pokemontcg.io/ex9/9_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex9.json",
+        "set": {
+          "id": "ex9",
+          "name": "Emerald",
+          "series": "EX",
+          "releaseDate": "2005/05/01"
+        }
+      }
+    },
+    {
+      "id": "ex11-13",
+      "name": "Rayquaza δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Lightning",
+        "Metal"
+      ],
+      "rules": [
+        "This Pokémon is both Lightning Metal type."
+      ],
+      "abilities": [
+        {
+          "name": "Delta Guard",
+          "text": "As long as Rayquaza has any Holon Energy cards attached to it, ignore the effect of Rayquaza's Lightning Storm attack.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Power Blow",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Does 10 damage times the amount of Energy attached to Rayquaza."
+        },
+        {
+          "name": "Lightning Storm",
+          "cost": [
+            "Lightning",
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "70",
+          "text": "Put 7 damage counters on Rayquaza."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        },
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "13",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex11/13.png",
+        "large": "https://images.pokemontcg.io/ex11/13_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex11.json",
+        "set": {
+          "id": "ex11",
+          "name": "Delta Species",
+          "series": "EX",
+          "releaseDate": "2005/10/31"
+        }
+      }
+    },
+    {
+      "id": "ex13-16",
+      "name": "Rayquaza δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Water",
+        "Metal"
+      ],
+      "rules": [
+        "This Pokémon is both Water Metal type."
+      ],
+      "abilities": [
+        {
+          "name": "Hydro Barrier",
+          "text": "As long as Rayquaza has any Holon Energy cards attached to it, each of your Water Pokémon has no Weakness.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Delta Search",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Holon Energy card and attach it to Rayquaza. Shuffle your deck afterward."
+        },
+        {
+          "name": "Ozone Flare",
+          "cost": [
+            "Water",
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "60",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Water",
+          "value": "-30"
+        },
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "16",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex13/16.png",
+        "large": "https://images.pokemontcg.io/ex13/16_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex13.json",
+        "set": {
+          "id": "ex13",
+          "name": "Holon Phantoms",
+          "series": "EX",
+          "releaseDate": "2006/05/01"
+        }
+      }
+    },
+    {
+      "id": "ex13-26",
+      "name": "Rayquaza δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "attacks": [
+        {
+          "name": "Outrage",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Flip a coin. If tails, this attack does nothing. If heads, this attack does 10 damage plus 10 more damage for each damage counter on Rayquaza."
+        },
+        {
+          "name": "Flamethrower",
+          "cost": [
+            "Fire",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "Discard a Fire Energy attached to Rayquaza."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "26",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex13/26.png",
+        "large": "https://images.pokemontcg.io/ex13/26_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex13.json",
+        "set": {
+          "id": "ex13",
+          "name": "Holon Phantoms",
+          "series": "EX",
+          "releaseDate": "2006/05/01"
+        }
+      }
+    },
+    {
+      "id": "ex15-97",
+      "name": "Rayquaza ex δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "110",
+      "types": [
+        "Lightning"
+      ],
+      "rules": [
+        "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Rage Aura",
+          "text": "If you have more Prize cards left than your opponent, ignore all Colorless Energy necessary to use Rayquaza ex's Special Circuit and Sky-high Claws attacks.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Special Circuit",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to the Pokémon. If you choose a Pokémon that has any Poké-Powers or Poké-Bodies, this attack does 50 damage instead. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Sky-high Claws",
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "70",
+          "text": ""
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "97",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex15/97.png",
+        "large": "https://images.pokemontcg.io/ex15/97_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex15.json",
+        "set": {
+          "id": "ex15",
+          "name": "Dragon Frontiers",
+          "series": "EX",
+          "releaseDate": "2006/11/01"
+        }
+      }
+    },
+    {
+      "id": "dpp-DP47",
+      "name": "Rayquaza C LV.X",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Level-Up",
+        "SP"
+      ],
+      "level": "X",
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Rayquaza C",
+      "rules": [
+        "Put this card onto your Active Rayquaza C. Rayquaza C LV.X can use any attack, Poké-Power, or Poké-Body from its previous level."
+      ],
+      "abilities": [
+        {
+          "name": "Dragon Spirit",
+          "text": "If Rayquaza C is your Active Pokémon and is damaged but not Knocked Out by an opponent's attack, you may search your discard pile for an Energy card and attach it to Rayquaza C.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Final Blowup",
+          "cost": [
+            "Water",
+            "Psychic",
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "200",
+          "text": "Discard all Energy attached to Rayquaza C. Ignore this effect if you have no cards in your hand."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "DP47",
+      "artist": "Shizurow",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dpp/DP47.png",
+        "large": "https://images.pokemontcg.io/dpp/DP47_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dpp.json",
+        "set": {
+          "id": "dpp",
+          "name": "DP Black Star Promos",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/05/01"
+        }
+      }
+    },
+    {
+      "id": "dp6-14",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "56",
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "abilities": [
+        {
+          "name": "Speed Gain",
+          "text": "Once during your turn (before your attack), you may flip a coin until you get tails. For each heads, search your discard pile for a basic Fire Energy card or a basic Lightning Energy card and attach it to Rayquaza. This power can't be used if Rayquaza is affected by a Special Condition or if you have another Rayquaza in play.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Sky Judgement",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "150",
+          "text": "Discard all Energy attached to Rayquaza."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "14",
+      "artist": "Kent Kanetsuna",
+      "rarity": "Rare Holo",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp6/14.png",
+        "large": "https://images.pokemontcg.io/dp6/14_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp6.json",
+        "set": {
+          "id": "dp6",
+          "name": "Legends Awakened",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/08/01"
+        }
+      }
+    },
+    {
+      "id": "pl3-8",
+      "name": "Rayquaza C",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "SP"
+      ],
+      "level": "73",
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Trash Burst",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "You may discard up to 5 Energy cards from your hand. If you do, this attack does 10 damage plus 10 more damage for each Energy card you discarded."
+        },
+        {
+          "name": "Twister",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "50",
+          "text": "Flip 2 coins. If both are tails, this attack does nothing. For each heads, discard an Energy attached to the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "8",
+      "artist": "kawayoo",
+      "rarity": "Rare Holo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl3/8.png",
+        "large": "https://images.pokemontcg.io/pl3/8_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl3.json",
+        "set": {
+          "id": "pl3",
+          "name": "Supreme Victors",
+          "series": "Platinum",
+          "releaseDate": "2009/08/19"
+        }
+      }
+    },
+    {
+      "id": "pl3-146",
+      "name": "Rayquaza C LV.X",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Level-Up",
+        "SP"
+      ],
+      "level": "X",
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Rayquaza C",
+      "rules": [
+        "Put this card onto your Active Rayquaza C. Rayquaza C LV.X can use any attack, Poké-Power, or Poké-Body from its previous level."
+      ],
+      "abilities": [
+        {
+          "name": "Dragon Spirit",
+          "text": "If Rayquaza C is your Active Pokémon and is damaged but not Knocked Out by an opponent's attack, you may search your discard pile for an Energy card and attach it to Rayquaza C.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Final Blowup",
+          "cost": [
+            "Water",
+            "Psychic",
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "200",
+          "text": "Discard all Energy attached to Rayquaza C. Ignore this effect if you have no cards in your hand."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "146",
+      "artist": "Shizurow",
+      "rarity": "Rare Holo LV.X",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl3/146.png",
+        "large": "https://images.pokemontcg.io/pl3/146_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl3.json",
+        "set": {
+          "id": "pl3",
+          "name": "Supreme Victors",
+          "series": "Platinum",
+          "releaseDate": "2009/08/19"
+        }
+      }
+    },
+    {
+      "id": "hgss3-89",
+      "name": "Rayquaza & Deoxys LEGEND",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "LEGEND"
+      ],
+      "hp": "140",
+      "types": [
+        "Colorless",
+        "Psychic"
+      ],
+      "rules": [
+        "Put this card from your hand onto your Bench only with the other half of Rayquaza & Deoxys LEGEND.",
+        "When this Pokémon has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Space Virus",
+          "text": "If your opponent's Pokémon is Knocked Out by damage from an attack of Rayquaza & Deoxys LEGEND, take 1 more Prize card.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ozone Buster",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "150",
+          "text": "Discard all Fire Energy attached to Rayquaza & Deoxys LEGEND."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        },
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "89",
+      "artist": "Shinji Higuchi + Sachiko Eba",
+      "rarity": "LEGEND",
+      "nationalPokedexNumbers": [
+        384,
+        386
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss3/89.png",
+        "large": "https://images.pokemontcg.io/hgss3/89_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss3.json",
+        "set": {
+          "id": "hgss3",
+          "name": "HS—Undaunted",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/08/18"
+        }
+      }
+    },
+    {
+      "id": "hgss3-90",
+      "name": "Rayquaza & Deoxys LEGEND",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "LEGEND"
+      ],
+      "hp": "140",
+      "types": [
+        "Colorless",
+        "Psychic"
+      ],
+      "rules": [
+        "Put this card from your hand onto your Bench only with the other half of Rayquaza & Deoxys LEGEND.",
+        "When this Pokémon has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Space Virus",
+          "text": "If your opponent's Pokémon is Knocked Out by damage from an attack of Rayquaza & Deoxys LEGEND, take 1 more Prize card.",
+          "type": "Poké-Body"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Ozone Buster",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "150",
+          "text": "Discard all Fire Energy attached to Rayquaza & Deoxys LEGEND."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        },
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "90",
+      "artist": "Shinji Higuchi + Sachiko Eba",
+      "rarity": "LEGEND",
+      "nationalPokedexNumbers": [
+        384,
+        386
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss3/90.png",
+        "large": "https://images.pokemontcg.io/hgss3/90_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss3.json",
+        "set": {
+          "id": "hgss3",
+          "name": "HS—Undaunted",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/08/18"
+        }
+      }
+    },
+    {
+      "id": "col1-20",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Inferno Spear",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "100",
+          "text": "Discard a Fire Energy and a Lightning Energy attached to Rayquaza."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "20",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare Holo",
+      "flavorText": "It flies in the ozone layer, way up high in the sky. Until recently, no one had ever seen it.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/col1/20.png",
+        "large": "https://images.pokemontcg.io/col1/20_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/col1.json",
+        "set": {
+          "id": "col1",
+          "name": "Call of Legends",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2011/02/09"
+        }
+      }
+    },
+    {
+      "id": "col1-SL10",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Inferno Spear",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "100",
+          "text": "Discard a Fire Energy and a Lightning Energy attached to Rayquaza."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Colorless",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SL10",
+      "artist": "Noriko Hotta",
+      "rarity": "Rare Holo",
+      "flavorText": "It flies in the ozone layer, way up high in the sky. Until recently, no one had ever seen it.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/col1/SL10.png",
+        "large": "https://images.pokemontcg.io/col1/SL10_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/col1.json",
+        "set": {
+          "id": "col1",
+          "name": "Call of Legends",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2011/02/09"
+        }
+      }
+    },
+    {
+      "id": "bwp-BW47",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Celestial Roar",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+        },
+        {
+          "name": "Dragon Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy you discarded."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Dragon",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "BW47",
+      "artist": "Eske Yoshinob",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bwp/BW47.png",
+        "large": "https://images.pokemontcg.io/bwp/BW47_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bwp.json",
+        "set": {
+          "id": "bwp",
+          "name": "BW Black Star Promos",
+          "series": "Black & White",
+          "releaseDate": "2011/03/01"
+        }
+      }
+    },
+    {
+      "id": "bw6-85",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Celestial Roar",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+        },
+        {
+          "name": "Dragon Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy you discarded."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Dragon",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "85",
+      "artist": "Eske Yoshinob",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw6/85.png",
+        "large": "https://images.pokemontcg.io/bw6/85_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw6.json",
+        "set": {
+          "id": "bw6",
+          "name": "Dragons Exalted",
+          "series": "Black & White",
+          "releaseDate": "2012/08/15"
+        }
+      }
+    },
+    {
+      "id": "bw6-123",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Celestial Roar",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+        },
+        {
+          "name": "Dragon Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy you discarded."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Dragon",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "123",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw6/123.png",
+        "large": "https://images.pokemontcg.io/bw6/123_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw6.json",
+        "set": {
+          "id": "bw6",
+          "name": "Dragons Exalted",
+          "series": "Black & White",
+          "releaseDate": "2012/08/15"
+        }
+      }
+    },
+    {
+      "id": "bw6-128",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Shred",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "90",
+          "text": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Dragon",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "128",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Secret",
+      "flavorText": "This extremely rare Pokémon is a different color than usual. It is very hard to find.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw6/128.png",
+        "large": "https://images.pokemontcg.io/bw6/128_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw6.json",
+        "set": {
+          "id": "bw6",
+          "name": "Dragons Exalted",
+          "series": "Black & White",
+          "releaseDate": "2012/08/15"
+        }
+      }
+    },
+    {
+      "id": "dv1-11",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Shred",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "90",
+          "text": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Dragon",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "11",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Holo",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dv1/11.png",
+        "large": "https://images.pokemontcg.io/dv1/11_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dv1.json",
+        "set": {
+          "id": "dv1",
+          "name": "Dragon Vault",
+          "series": "Black & White",
+          "releaseDate": "2012/10/05"
+        }
+      }
+    },
+    {
+      "id": "xyp-XY64",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "abilities": [
+        {
+          "name": "Ozone Wall",
+          "text": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's.)",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "130",
+          "text": "Discard the top 3 cards of your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "XY64",
+      "artist": "Mitsuhiro Arita",
+      "rarity": "Promo",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY64.png",
+        "large": "https://images.pokemontcg.io/xyp/XY64_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "xyp-XY66",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Mega Ascension",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Search your deck for M Rayquaza-EX, reveal it, and put it into your hand. Shuffle your deck afterward."
+        },
+        {
+          "name": "Aeroscream",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "130",
+          "text": "Flip a coin. If tails, discard 2 Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "XY66",
+      "artist": "5ban Graphics",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY66.png",
+        "large": "https://images.pokemontcg.io/xyp/XY66_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "xyp-XY69",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Mega Ascension",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Search your deck for M Rayquaza-EX, reveal it, and put it into your hand. Shuffle your deck afterward."
+        },
+        {
+          "name": "Aeroscream",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "130",
+          "text": "Flip a coin. If tails, discard 2 Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "XY69",
+      "artist": "5ban Graphics",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY69.png",
+        "large": "https://images.pokemontcg.io/xyp/XY69_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "xyp-XY73",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "180",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Claw",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Dragon Strike",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "130",
+          "text": "Flip a coin. If tails, this Pokémon can't use Dragon Strike during your next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "XY73",
+      "artist": "PLANETA",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY73.png",
+        "large": "https://images.pokemontcg.io/xyp/XY73_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "xyp-XY141",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Dual Claw",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+        },
+        {
+          "name": "Dragon Blast",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "120",
+          "text": "Discard 1 Fire Energy and 1 Lightning Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "XY141",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Promo",
+      "flavorText": "It flies in the ozone layer, way up high in the sky. Until recently, no one had ever seen it.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xyp/XY141.png",
+        "large": "https://images.pokemontcg.io/xyp/XY141_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xyp.json",
+        "set": {
+          "id": "xyp",
+          "name": "XY Black Star Promos",
+          "series": "XY",
+          "releaseDate": "2013/10/12"
+        }
+      }
+    },
+    {
+      "id": "bw11-93",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Shred",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "90",
+          "text": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Dragon",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "93",
+      "artist": "Shin Nagasawa",
+      "rarity": "Rare Holo",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw11/93.png",
+        "large": "https://images.pokemontcg.io/bw11/93_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw11.json",
+        "set": {
+          "id": "bw11",
+          "name": "Legendary Treasures",
+          "series": "Black & White",
+          "releaseDate": "2013/11/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-60",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "180",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Claw",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        },
+        {
+          "name": "Dragon Strike",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "130",
+          "text": "Flip a coin. If tails, this Pokémon can't use Dragon Strike during your next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "60",
+      "artist": "PLANETA",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/60.png",
+        "large": "https://images.pokemontcg.io/xy6/60_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-61",
+      "name": "M Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "MEGA",
+        "EX"
+      ],
+      "hp": "230",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza-EX",
+      "rules": [
+        "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.",
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "ancientTrait": {
+        "name": "Δ Wild",
+        "text": "Any damage done to this Pokémon by attacks from your opponent's Grass, Fire, Water, or Lightning Pokémon is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      "attacks": [
+        {
+          "name": "Dragon Ascent",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 5,
+          "damage": "300",
+          "text": "Discard 2 Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "61",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/61.png",
+        "large": "https://images.pokemontcg.io/xy6/61_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-75",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Intensifying Burn",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "If your opponent's Active Pokémon is a Pokémon-EX, this attack does 50 more damage."
+        },
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100",
+          "text": "Discard the top 3 cards of your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "75",
+      "artist": "Ryota Murayama",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/75.png",
+        "large": "https://images.pokemontcg.io/xy6/75_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-76",
+      "name": "M Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "MEGA",
+        "EX"
+      ],
+      "hp": "220",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Rayquaza-EX",
+      "rules": [
+        "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.",
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "ancientTrait": {
+        "name": "Δ Evolution",
+        "text": "You may play this card from your hand to evolve a Pokémon during your first turn or the turn you play that Pokémon."
+      },
+      "attacks": [
+        {
+          "name": "Emerald Break",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the number of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "76",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Holo EX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/76.png",
+        "large": "https://images.pokemontcg.io/xy6/76_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-104",
+      "name": "Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "hp": "170",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesTo": [
+        "M Rayquaza-EX"
+      ],
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Intensifying Burn",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "If your opponent's Active Pokémon is a Pokémon-EX, this attack does 50 more damage."
+        },
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100",
+          "text": "Discard the top 3 cards of your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "104",
+      "artist": "Ryo Ueda",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/104.png",
+        "large": "https://images.pokemontcg.io/xy6/104_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "xy6-105",
+      "name": "M Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "MEGA",
+        "EX"
+      ],
+      "hp": "220",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Rayquaza-EX",
+      "rules": [
+        "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.",
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "ancientTrait": {
+        "name": "Δ Evolution",
+        "text": "You may play this card from your hand to evolve a Pokémon during your first turn or the turn you play that Pokémon."
+      },
+      "attacks": [
+        {
+          "name": "Emerald Break",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the number of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "105",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy6/105.png",
+        "large": "https://images.pokemontcg.io/xy6/105_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy6.json",
+        "set": {
+          "id": "xy6",
+          "name": "Roaring Skies",
+          "series": "XY",
+          "releaseDate": "2015/05/06"
+        }
+      }
+    },
+    {
+      "id": "xy7-98",
+      "name": "M Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "MEGA",
+        "EX"
+      ],
+      "hp": "220",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Rayquaza-EX",
+      "rules": [
+        "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.",
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "ancientTrait": {
+        "name": "θ Max",
+        "text": "When 1 of your Pokémon becomes this Pokémon, heal all damage from it."
+      },
+      "attacks": [
+        {
+          "name": "Emerald Break",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the number of your Benched Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "98",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Secret",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy7/98.png",
+        "large": "https://images.pokemontcg.io/xy7/98_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy7.json",
+        "set": {
+          "id": "xy7",
+          "name": "Ancient Origins",
+          "series": "XY",
+          "releaseDate": "2015/08/12"
+        }
+      }
+    },
+    {
+      "id": "sm2-106",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Turbo Storm",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Attach 2 basic Energy cards from your discard pile to 1 of your Benched Pokémon."
+        },
+        {
+          "name": "Dragon Claw",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "106",
+      "artist": "Yoshinobu Saito",
+      "rarity": "Rare",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm2/106.png",
+        "large": "https://images.pokemontcg.io/sm2/106_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm2.json",
+        "set": {
+          "id": "sm2",
+          "name": "Guardians Rising",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/05/05"
+        }
+      }
+    },
+    {
+      "id": "sm35-56",
+      "name": "Shining Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Sky Judgment",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 4,
+          "damage": "190",
+          "text": "Discard 3 Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "56",
+      "artist": "Naoki Saito",
+      "rarity": "Rare Shining",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm35/56.png",
+        "large": "https://images.pokemontcg.io/sm35/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm35.json",
+        "set": {
+          "id": "sm35",
+          "name": "Shining Legends",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/10/06"
+        }
+      }
+    },
+    {
+      "id": "sm7-109",
+      "name": "Rayquaza-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Stormy Winds",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may discard the top 3 cards of your deck. If you do, attach a basic Energy card from your discard pile to this Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Break",
+          "cost": [
+            "Grass",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the amount of basic Grass and basic Lightning Energy attached to your Pokémon."
+        },
+        {
+          "name": "Tempest-GX",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard your hand and draw 10 cards. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "109",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Holo GX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm7/109.png",
+        "large": "https://images.pokemontcg.io/sm7/109_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm7.json",
+        "set": {
+          "id": "sm7",
+          "name": "Celestial Storm",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/08/03"
+        }
+      }
+    },
+    {
+      "id": "sm7-160",
+      "name": "Rayquaza-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Stormy Winds",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may discard the top 3 cards of your deck. If you do, attach a basic Energy card from your discard pile to this Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Break",
+          "cost": [
+            "Grass",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the amount of basic Grass and basic Lightning Energy attached to your Pokémon."
+        },
+        {
+          "name": "Tempest-GX",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard your hand and draw 10 cards. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "160",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm7/160.png",
+        "large": "https://images.pokemontcg.io/sm7/160_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm7.json",
+        "set": {
+          "id": "sm7",
+          "name": "Celestial Storm",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/08/03"
+        }
+      }
+    },
+    {
+      "id": "sm7-177",
+      "name": "Rayquaza-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Stormy Winds",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may discard the top 3 cards of your deck. If you do, attach a basic Energy card from your discard pile to this Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Break",
+          "cost": [
+            "Grass",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the amount of basic Grass and basic Lightning Energy attached to your Pokémon."
+        },
+        {
+          "name": "Tempest-GX",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard your hand and draw 10 cards. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "177",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Rainbow",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm7/177.png",
+        "large": "https://images.pokemontcg.io/sm7/177_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm7.json",
+        "set": {
+          "id": "sm7",
+          "name": "Celestial Storm",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/08/03"
+        }
+      }
+    },
+    {
+      "id": "sm7-177a",
+      "name": "Rayquaza-GX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "GX"
+      ],
+      "hp": "180",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Stormy Winds",
+          "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may discard the top 3 cards of your deck. If you do, attach a basic Energy card from your discard pile to this Pokémon.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Break",
+          "cost": [
+            "Grass",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30×",
+          "text": "This attack does 30 damage times the amount of basic Grass and basic Lightning Energy attached to your Pokémon."
+        },
+        {
+          "name": "Tempest-GX",
+          "cost": [
+            "Grass"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard your hand and draw 10 cards. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fairy",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "177a",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm7/177a.png",
+        "large": "https://images.pokemontcg.io/sm7/177a_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm7.json",
+        "set": {
+          "id": "sm7",
+          "name": "Celestial Storm",
+          "series": "Sun & Moon",
+          "releaseDate": "2018/08/03"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH029",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Jaw Lock",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        },
+        {
+          "name": "Power Blast",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Discard an Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SWSH029",
+      "artist": "so-taro",
+      "rarity": "Promo",
+      "flavorText": "It flies in the ozone layer, way up high in the sky. Until recently, no one had ever seen it.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH029.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH029_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swshp-SWSH147",
+      "name": "Rayquaza V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V",
+        "Rapid Strike"
+      ],
+      "hp": "210",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Spiral Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard up to 2 basic Fire Energy or up to 2 basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "SWSH147",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Promo",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swshp/SWSH147.png",
+        "large": "https://images.pokemontcg.io/swshp/SWSH147_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swshp.json",
+        "set": {
+          "id": "swshp",
+          "name": "SWSH Black Star Promos",
+          "series": "Sword & Shield",
+          "releaseDate": "2019/11/15"
+        }
+      }
+    },
+    {
+      "id": "swsh4-138",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "attacks": [
+        {
+          "name": "Amazing Burst",
+          "cost": [
+            "Grass",
+            "Lightning",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80×",
+          "text": "Discard all basic Energy from this Pokémon. This attack does 80 damage for each type of basic Energy you discarded in this way."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-30"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "138",
+      "artist": "5ban Graphics",
+      "rarity": "Amazing Rare",
+      "flavorText": "It flies in the ozone layer, way up high in the sky. Until recently, no one had ever seen it.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "D",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh4/138.png",
+        "large": "https://images.pokemontcg.io/swsh4/138_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh4.json",
+        "set": {
+          "id": "swsh4",
+          "name": "Vivid Voltage",
+          "series": "Sword & Shield",
+          "releaseDate": "2020/11/13"
+        }
+      }
+    },
+    {
+      "id": "swsh7-110",
+      "name": "Rayquaza V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V",
+        "Rapid Strike"
+      ],
+      "hp": "210",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Spiral Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard up to 2 basic Fire Energy or up to 2 basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "110",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Holo V",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/110.png",
+        "large": "https://images.pokemontcg.io/swsh7/110_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "swsh7-111",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "111",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Holo VMAX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/111.png",
+        "large": "https://images.pokemontcg.io/swsh7/111_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "swsh7-193",
+      "name": "Rayquaza V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V",
+        "Rapid Strike"
+      ],
+      "hp": "210",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Spiral Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard up to 2 basic Fire Energy or up to 2 basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "193",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/193.png",
+        "large": "https://images.pokemontcg.io/swsh7/193_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "swsh7-194",
+      "name": "Rayquaza V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V",
+        "Rapid Strike"
+      ],
+      "hp": "210",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Spiral Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard up to 2 basic Fire Energy or up to 2 basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "194",
+      "artist": "Ryuta Fuse",
+      "rarity": "Rare Ultra",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/194.png",
+        "large": "https://images.pokemontcg.io/swsh7/194_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "swsh7-217",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "217",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Rainbow",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/217.png",
+        "large": "https://images.pokemontcg.io/swsh7/217_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "swsh7-218",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "218",
+      "artist": "Anesaki Dynamic",
+      "rarity": "Rare Rainbow",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/218.png",
+        "large": "https://images.pokemontcg.io/swsh7/218_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "cel25c-76_A",
+      "name": "M Rayquaza-EX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "MEGA",
+        "EX"
+      ],
+      "hp": "220",
+      "types": [
+        "Colorless"
+      ],
+      "evolvesFrom": "Rayquaza-EX",
+      "rules": [
+        "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.",
+        "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends."
+      ],
+      "ancientTrait": {
+        "name": "Δ Evolution",
+        "text": "You may play this card from your hand to evolve a Pokémon during your first turn or the turn you play that Pokémon."
+      },
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Emerald Break",
+          "damage": "30×",
+          "text": "This attack does 30 damage times the number of your Benched Pokémon.",
+          "convertedEnergyCost": 3
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "resistances": [
+        {
+          "type": "Fighting",
+          "value": "-20"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "76",
+      "artist": "5ban Graphics",
+      "rarity": "Classic Collection",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/cel25c/76_A.png",
+        "large": "https://images.pokemontcg.io/cel25c/76_A_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/cel25c.json",
+        "set": {
+          "id": "cel25c",
+          "name": "Celebrations: Classic Collection",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/10/08"
+        }
+      }
+    },
+    {
+      "id": "swsh12tg-TG20",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "TG20",
+      "artist": "Hideki Ishikawa",
+      "rarity": "Rare Holo VMAX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12tg/TG20.png",
+        "large": "https://images.pokemontcg.io/swsh12tg/TG20_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12tg.json",
+        "set": {
+          "id": "swsh12tg",
+          "name": "Silver Tempest Trainer Gallery",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "swsh12tg-TG29",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "TG29",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Secret",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12tg/TG29.png",
+        "large": "https://images.pokemontcg.io/swsh12tg/TG29_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12tg.json",
+        "set": {
+          "id": "swsh12tg",
+          "name": "Silver Tempest Trainer Gallery",
+          "series": "Sword & Shield",
+          "releaseDate": "2022/11/11"
+        }
+      }
+    },
+    {
+      "id": "swsh12pt5-100",
+      "name": "Rayquaza V",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "V",
+        "Rapid Strike"
+      ],
+      "hp": "210",
+      "types": [
+        "Dragon"
+      ],
+      "rules": [
+        "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+      ],
+      "attacks": [
+        {
+          "name": "Dragon Pulse",
+          "cost": [
+            "Lightning"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Discard the top 2 cards of your deck."
+        },
+        {
+          "name": "Spiral Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard up to 2 basic Fire Energy or up to 2 basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "100",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Holo V",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12pt5/100.png",
+        "large": "https://images.pokemontcg.io/swsh12pt5/100_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12pt5.json",
+        "set": {
+          "id": "swsh12pt5",
+          "name": "Crown Zenith",
+          "series": "Sword & Shield",
+          "releaseDate": "2023/01/20"
+        }
+      }
+    },
+    {
+      "id": "swsh12pt5-101",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "101",
+      "artist": "PLANETA Mochizuki",
+      "rarity": "Rare Holo VMAX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12pt5/101.png",
+        "large": "https://images.pokemontcg.io/swsh12pt5/101_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12pt5.json",
+        "set": {
+          "id": "swsh12pt5",
+          "name": "Crown Zenith",
+          "series": "Sword & Shield",
+          "releaseDate": "2023/01/20"
+        }
+      }
+    },
+    {
+      "id": "swsh12pt5-102",
+      "name": "Rayquaza VMAX",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "VMAX",
+        "Rapid Strike"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "evolvesFrom": "Rayquaza V",
+      "rules": [
+        "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+      ],
+      "abilities": [
+        {
+          "name": "Azure Pulse",
+          "text": "Once during your turn, you may discard your hand and draw 3 cards.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Max Burst",
+          "cost": [
+            "Fire",
+            "Lightning"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way."
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "102",
+      "artist": "5ban Graphics",
+      "rarity": "Rare Holo VMAX",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh12pt5/102.png",
+        "large": "https://images.pokemontcg.io/swsh12pt5/102_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh12pt5.json",
+        "set": {
+          "id": "swsh12pt5",
+          "name": "Crown Zenith",
+          "series": "Sword & Shield",
+          "releaseDate": "2023/01/20"
+        }
+      }
+    },
+    {
+      "id": "me2pt5-153",
+      "name": "Rayquaza",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "attacks": [
+        {
+          "name": "Breakthrough Assault",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "If this Pokémon moved from your Bench to the Active Spot this turn, this attack does 90 more damage."
+        },
+        {
+          "name": "Dragon Claw",
+          "cost": [
+            "Fire",
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "130",
+          "text": ""
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "153",
+      "artist": "nagimiso",
+      "rarity": "Rare",
+      "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+      "nationalPokedexNumbers": [
+        384
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me2pt5-153/small",
+        "large": "https://images.scrydex.com/pokemon/me2pt5-153/large"
+      },
+      "_source": {
+        "file": "cards/en/me2pt5.json",
+        "set": {
+          "id": "me2pt5",
+          "name": "Ascended Heroes",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/01/30"
+        }
+      }
+    }
+  ]
+}

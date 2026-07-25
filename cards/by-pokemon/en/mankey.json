@@ -1,0 +1,1733 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Mankey",
+  "nationalPokedexNumber": 56,
+  "cardCount": 27,
+  "cards": [
+    {
+      "id": "base2-55",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "7",
+      "hp": "30",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "abilities": [
+        {
+          "name": "Peek",
+          "text": "Once during your turn (before your attack), you may look at one of the following: the top card of either player's deck, a random card from your opponent's hand, or one of either player's Prizes. This power can't be used if Mankey is Asleep, Confused, or Paralyzed.",
+          "type": "Pokémon Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "55",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "Extremely quick to anger. It could be docile one moment, then thrashing away the next.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base2/55.png",
+        "large": "https://images.pokemontcg.io/base2/55_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base2.json",
+        "set": {
+          "id": "base2",
+          "name": "Jungle",
+          "series": "Base",
+          "releaseDate": "1999/06/16"
+        }
+      }
+    },
+    {
+      "id": "base5-61",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "14",
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Mischief",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Shuffle your opponent's deck."
+        },
+        {
+          "name": "Anger",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage; if tails, this attack does 20 damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "61",
+      "artist": "Sumiyoshi Kizuki",
+      "rarity": "Common",
+      "flavorText": "Normally friendly, it quickly becomes angry if it doesn't get what it wants.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base5/61.png",
+        "large": "https://images.pokemontcg.io/base5/61_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base5.json",
+        "set": {
+          "id": "base5",
+          "name": "Team Rocket",
+          "series": "Base",
+          "releaseDate": "2000/04/24"
+        }
+      }
+    },
+    {
+      "id": "gym1-67",
+      "name": "Brock's Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "10",
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Taunt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "If your opponent has any Benched Pokémon, choose 1 of them and switch it with the Defending Pokémon."
+        },
+        {
+          "name": "Light Kick",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "67",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym1/67.png",
+        "large": "https://images.pokemontcg.io/gym1/67_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym1.json",
+        "set": {
+          "id": "gym1",
+          "name": "Gym Heroes",
+          "series": "Gym",
+          "releaseDate": "2000/08/14"
+        }
+      }
+    },
+    {
+      "id": "gym1-68",
+      "name": "Brock's Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "12",
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Fidget",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Shuffle your deck."
+        },
+        {
+          "name": "Karate Chop",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40-",
+          "text": "Does 40 damage minus 10 damage for each damage counter on Brock's Mankey."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "68",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym1/68.png",
+        "large": "https://images.pokemontcg.io/gym1/68_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym1.json",
+        "set": {
+          "id": "gym1",
+          "name": "Gym Heroes",
+          "series": "Gym",
+          "releaseDate": "2000/08/14"
+        }
+      }
+    },
+    {
+      "id": "gym2-63",
+      "name": "Blaine's Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "14",
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Pranks",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, choose a card from your opponent's discard pile and put it on top of his or her deck."
+        },
+        {
+          "name": "Fury Swipes",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "63",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/gym2/63.png",
+        "large": "https://images.pokemontcg.io/gym2/63_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/gym2.json",
+        "set": {
+          "id": "gym2",
+          "name": "Gym Challenge",
+          "series": "Gym",
+          "releaseDate": "2000/10/16"
+        }
+      }
+    },
+    {
+      "id": "base6-81",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "14",
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Mischief",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Shuffle your opponent's deck."
+        },
+        {
+          "name": "Anger",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage; if tails, this attack does 20 damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "number": "81",
+      "artist": "Sumiyoshi Kizuki",
+      "rarity": "Common",
+      "flavorText": "Normally friendly, it quickly becomes angry if it doesn't get what it wants.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/base6/81.png",
+        "large": "https://images.pokemontcg.io/base6/81_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/base6.json",
+        "set": {
+          "id": "base6",
+          "name": "Legendary Collection",
+          "series": "Other",
+          "releaseDate": "2002/05/24"
+        }
+      }
+    },
+    {
+      "id": "ecard2-92",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Mug",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Before doing damage, discard all Trainer cards attached to the Defending Pokémon."
+        },
+        {
+          "name": "Rage",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "This attack does 10 damage plus 10 more damage for each damage counter on Mankey."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "92",
+      "artist": "Tomokazu Komiya",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ecard2/92.png",
+        "large": "https://images.pokemontcg.io/ecard2/92_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ecard2.json",
+        "set": {
+          "id": "ecard2",
+          "name": "Aquapolis",
+          "series": "E-Card",
+          "releaseDate": "2003/01/15"
+        }
+      }
+    },
+    {
+      "id": "ex6-38",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Mischief",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Shuffle your opponent's deck."
+        },
+        {
+          "name": "Light Punch",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "38",
+      "artist": "Miki Tanaka",
+      "rarity": "Uncommon",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex6/38.png",
+        "large": "https://images.pokemontcg.io/ex6/38_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex6.json",
+        "set": {
+          "id": "ex6",
+          "name": "FireRed & LeafGreen",
+          "series": "EX",
+          "releaseDate": "2004/09/01"
+        }
+      }
+    },
+    {
+      "id": "ex13-70",
+      "name": "Mankey δ",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Paralyzing Gaze",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Low Kick",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "70",
+      "artist": "Atsuko Nishida",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/ex13/70.png",
+        "large": "https://images.pokemontcg.io/ex13/70_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/ex13.json",
+        "set": {
+          "id": "ex13",
+          "name": "Holon Phantoms",
+          "series": "EX",
+          "releaseDate": "2006/05/01"
+        }
+      }
+    },
+    {
+      "id": "dp4-79",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "14",
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Light Punch",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Rage",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Does 10 damage plus 10 more damage for each damage counter on Mankey."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "79",
+      "artist": "Ken Sugimori",
+      "rarity": "Common",
+      "flavorText": "It lives in treetop colonies. If one becomes enraged, the whole colony rampages for no reason.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp4/79.png",
+        "large": "https://images.pokemontcg.io/dp4/79_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp4.json",
+        "set": {
+          "id": "dp4",
+          "name": "Great Encounters",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2008/02/01"
+        }
+      }
+    },
+    {
+      "id": "pl3-112",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "19",
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Extra Punch",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "If the Defending Pokémon is a Pokémon LV.X, this attack does 10 damage plus 50 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "112",
+      "artist": "Kanako Eo",
+      "rarity": "Common",
+      "flavorText": "It lives in treetop colonies. If one becomes enraged, the whole colony rampages for no reason.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/pl3/112.png",
+        "large": "https://images.pokemontcg.io/pl3/112_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/pl3.json",
+        "set": {
+          "id": "pl3",
+          "name": "Supreme Victors",
+          "series": "Platinum",
+          "releaseDate": "2009/08/19"
+        }
+      }
+    },
+    {
+      "id": "hgss2-53",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Punch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Karate Chop",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40-",
+          "text": "Does 40 damage minus 10 damage for each damage counter on Mankey."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "53",
+      "artist": "Sachiko Adachi",
+      "rarity": "Common",
+      "flavorText": "It is extremely ill-tempered. Groups of them will attack any handy target for no reason.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/hgss2/53.png",
+        "large": "https://images.pokemontcg.io/hgss2/53_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/hgss2.json",
+        "set": {
+          "id": "hgss2",
+          "name": "HS—Unleashed",
+          "series": "HeartGold & SoulSilver",
+          "releaseDate": "2010/05/12"
+        }
+      }
+    },
+    {
+      "id": "bw9-59",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "59",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "It lives in treetop colonies. If one becomes enraged, the whole colony rampages for no reason.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw9/59.png",
+        "large": "https://images.pokemontcg.io/bw9/59_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw9.json",
+        "set": {
+          "id": "bw9",
+          "name": "Plasma Freeze",
+          "series": "Black & White",
+          "releaseDate": "2013/05/08"
+        }
+      }
+    },
+    {
+      "id": "xy11-52",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Focus Energy",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your next turn, this Pokémon's Flop attack's base damage is 50."
+        },
+        {
+          "name": "Flop",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "52",
+      "artist": "Hitoshi Ariga",
+      "rarity": "Common",
+      "flavorText": "It lives in treetop colonies. If one becomes enraged, the whole colony rampages for no reason.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy11/52.png",
+        "large": "https://images.pokemontcg.io/xy11/52_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy11.json",
+        "set": {
+          "id": "xy11",
+          "name": "Steam Siege",
+          "series": "XY",
+          "releaseDate": "2016/08/03"
+        }
+      }
+    },
+    {
+      "id": "sm4-50",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Three-Step Strike",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 3 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "50",
+      "artist": "Miki Tanaka",
+      "rarity": "Common",
+      "flavorText": "It can spontaneously become enraged. Everyone near it clears out as it rampages and the resulting loneliness makes it angrier still.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm4/50.png",
+        "large": "https://images.pokemontcg.io/sm4/50_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm4.json",
+        "set": {
+          "id": "sm4",
+          "name": "Crimson Invasion",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/11/03"
+        }
+      }
+    },
+    {
+      "id": "sm9-71",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Scout",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent reveals their hand."
+        },
+        {
+          "name": "Low Kick",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "71",
+      "artist": "Akira Komayama",
+      "rarity": "Common",
+      "flavorText": "The smallest of things could cause it to lose its temper. Because it doesn't hold in its stress, this Pokémon can live a long time.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm9/71.png",
+        "large": "https://images.pokemontcg.io/sm9/71_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm9.json",
+        "set": {
+          "id": "sm9",
+          "name": "Team Up",
+          "series": "Sun & Moon",
+          "releaseDate": "2019/02/01"
+        }
+      }
+    },
+    {
+      "id": "mcd19-8",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Three-Step Strike",
+          "text": "Flip 3 coins. This attack does 10 damage for each heads.",
+          "damage": "10",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "8",
+      "artist": "Miki Tanaka",
+      "flavorText": "It can spontaneously become enraged. Everyone near it clears out as it rampages, and the resulting loneliness makes it angrier still.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/mcd19/8.png",
+        "large": "https://images.pokemontcg.io/mcd19/8_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/mcd19.json",
+        "set": {
+          "id": "mcd19",
+          "name": "McDonald's Collection 2019",
+          "series": "Other",
+          "releaseDate": "2019/10/15"
+        }
+      }
+    },
+    {
+      "id": "swsh5-66",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic",
+        "Single Strike"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Focus Fist",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "50",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "66",
+      "artist": "Ryuta Fuse",
+      "rarity": "Common",
+      "flavorText": "If one gets angry, all the others around it will get angry, so silence is a rare visitor in a troop of Mankey.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh5/66.png",
+        "large": "https://images.pokemontcg.io/swsh5/66_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh5.json",
+        "set": {
+          "id": "swsh5",
+          "name": "Battle Styles",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/03/19"
+        }
+      }
+    },
+    {
+      "id": "swsh8-133",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "133",
+      "artist": "sowsow",
+      "rarity": "Common",
+      "flavorText": "If one gets angry, all the others around it will get angry, so silence is a rare visitor in a troop of Mankey.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh8/133.png",
+        "large": "https://images.pokemontcg.io/swsh8/133_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh8.json",
+        "set": {
+          "id": "swsh8",
+          "name": "Fusion Strike",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/11/12"
+        }
+      }
+    },
+    {
+      "id": "sv1-107",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Monkey Beatdown",
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself.",
+          "convertedEnergyCost": 1
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "107",
+      "artist": "nagimiso",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv1/107.png",
+        "large": "https://images.pokemontcg.io/sv1/107_hires.png"
+      },
+      "flavorText": "It is extremely quick to anger. It could be docile one moment, then thrashing away the next instant.",
+      "_source": {
+        "file": "cards/en/sv1.json",
+        "set": {
+          "id": "sv1",
+          "name": "Scarlet & Violet",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/03/31"
+        }
+      }
+    },
+    {
+      "id": "sv2-106",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Low Kick",
+          "damage": "10",
+          "text": "",
+          "convertedEnergyCost": 1
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "name": "Hang Down",
+          "damage": "30",
+          "text": "",
+          "convertedEnergyCost": 2
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "106",
+      "artist": "kurumitsu",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv2/106.png",
+        "large": "https://images.pokemontcg.io/sv2/106_hires.png"
+      },
+      "flavorText": "It lives in groups in the treetops. If it loses sight of its group, it becomes infuriated by its loneliness.",
+      "_source": {
+        "file": "cards/en/sv2.json",
+        "set": {
+          "id": "sv2",
+          "name": "Paldea Evolved",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/06/09"
+        }
+      }
+    },
+    {
+      "id": "sv3pt5-56",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Thrash",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20+",
+          "text": "Flip a coin. If tails, this Pokémon also does 20 damage to itself. If heads, this attack does 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "56",
+      "artist": "Mina Nakai",
+      "rarity": "Common",
+      "flavorText": "It lives in groups in the treetops. If it loses sight of its group, it becomes infuriated by its loneliness.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3pt5/56.png",
+        "large": "https://images.pokemontcg.io/sv3pt5/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3pt5.json",
+        "set": {
+          "id": "sv3pt5",
+          "name": "151",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/09/22"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-45",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Monkey Beatdown",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "45",
+      "artist": "nagimiso",
+      "rarity": "Common",
+      "flavorText": "It is extremely quick to anger. It could be docile one moment, then thrashing away the next instant.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/45.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/45_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv4pt5-169",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Monkey Beatdown",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "169",
+      "artist": "nagimiso",
+      "rarity": "Shiny Rare",
+      "flavorText": "It is extremely quick to anger. It could be docile one moment, then thrashing away the next instant.",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv4pt5/169.png",
+        "large": "https://images.pokemontcg.io/sv4pt5/169_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv4pt5.json",
+        "set": {
+          "id": "sv4pt5",
+          "name": "Paldean Fates",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/01/26"
+        }
+      }
+    },
+    {
+      "id": "sv8-98",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Dual Chop",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 2 coins. This attack does 10 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "98",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv8/98.png",
+        "large": "https://images.pokemontcg.io/sv8/98_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv8.json",
+        "set": {
+          "id": "sv8",
+          "name": "Surging Sparks",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/11/08"
+        }
+      }
+    },
+    {
+      "id": "sv10-90",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Primeape"
+      ],
+      "attacks": [
+        {
+          "name": "Wild Kick",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "Flip a coin. If tails, this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "90",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv10/90.png",
+        "large": "https://images.pokemontcg.io/sv10/90_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv10.json",
+        "set": {
+          "id": "sv10",
+          "name": "Destined Rivals",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/05/30"
+        }
+      }
+    },
+    {
+      "id": "me5-42",
+      "name": "Mankey",
+      "supertype": "Pokémon",
+      "hp": "50",
+      "types": [
+        "Fighting"
+      ],
+      "attacks": [
+        {
+          "name": "Low Kick",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "42",
+      "rarity": "Common",
+      "nationalPokedexNumbers": [
+        56
+      ],
+      "legalities": {
+        "standard": "Legal",
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "J",
+      "images": {
+        "small": "https://images.scrydex.com/pokemon/me5-42/small",
+        "large": "https://images.scrydex.com/pokemon/me5-42/large"
+      },
+      "_source": {
+        "file": "cards/en/me5.json",
+        "set": {
+          "id": "me5",
+          "name": "Pitch Black",
+          "series": "Mega Evolution",
+          "releaseDate": "2026/07/17"
+        }
+      }
+    }
+  ]
+}

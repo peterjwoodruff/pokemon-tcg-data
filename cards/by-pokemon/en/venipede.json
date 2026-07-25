@@ -1,0 +1,623 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Venipede",
+  "nationalPokedexNumber": 543,
+  "cardCount": 9,
+  "cards": [
+    {
+      "id": "bw1-52",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Rollout",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "52",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Common",
+      "flavorText": "Its bite injects a potent poison, enough to paralyze large bird Pokémon that try to prey on it.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw1/52.png",
+        "large": "https://images.pokemontcg.io/bw1/52_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw1.json",
+        "set": {
+          "id": "bw1",
+          "name": "Black & White",
+          "series": "Black & White",
+          "releaseDate": "2011/04/25"
+        }
+      }
+    },
+    {
+      "id": "bw2-38",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Sting",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+        },
+        {
+          "name": "Tackle",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "38",
+      "artist": "Kouki Saitou",
+      "rarity": "Common",
+      "flavorText": "It discovers what is going on around it by using the feelers on its head and tail. It is brutally aggressive.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw2/38.png",
+        "large": "https://images.pokemontcg.io/bw2/38_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw2.json",
+        "set": {
+          "id": "bw2",
+          "name": "Emerging Powers",
+          "series": "Black & White",
+          "releaseDate": "2011/08/31"
+        }
+      }
+    },
+    {
+      "id": "bw7-72",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "abilities": [
+        {
+          "name": "Poison Point",
+          "text": "If this Pokémon is your Active Pokémon and is damaged by an opponent's attack (even if this Pokémon is Knocked Out), the Attacking Pokémon is now Poisoned.",
+          "type": "Ability"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Bug Bite",
+          "cost": [
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "72",
+      "artist": "Shigenori Negishi",
+      "rarity": "Common",
+      "flavorText": "Using the feelers on its head and tail, it picks up vibrations in the air to determine its prey's location and state.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw7/72.png",
+        "large": "https://images.pokemontcg.io/bw7/72_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw7.json",
+        "set": {
+          "id": "bw7",
+          "name": "Boundaries Crossed",
+          "series": "Black & White",
+          "releaseDate": "2012/11/07"
+        }
+      }
+    },
+    {
+      "id": "xy1-51",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Sting",
+          "cost": [
+            "Psychic",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "51",
+      "artist": "sui",
+      "rarity": "Common",
+      "flavorText": "It discovers what is going on around it by using the feelers on its head and tail. It is brutally aggressive.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy1/51.png",
+        "large": "https://images.pokemontcg.io/xy1/51_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy1.json",
+        "set": {
+          "id": "xy1",
+          "name": "XY",
+          "series": "XY",
+          "releaseDate": "2014/02/05"
+        }
+      }
+    },
+    {
+      "id": "sm3-56",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Bug Bite",
+          "cost": [
+            "Psychic"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Venoshock",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "If your opponent's Active Pokémon is Poisoned, this attack does 40 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "56",
+      "artist": "Yukiko Baba",
+      "rarity": "Common",
+      "flavorText": "It discovers what is going on around it by using the feelers on its head and tail. It is brutally aggressive.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm3/56.png",
+        "large": "https://images.pokemontcg.io/sm3/56_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm3.json",
+        "set": {
+          "id": "sm3",
+          "name": "Burning Shadows",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/08/05"
+        }
+      }
+    },
+    {
+      "id": "swsh6-105",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Sting",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "105",
+      "artist": "Oswaldo KATO",
+      "rarity": "Common",
+      "flavorText": "Its bite injects a potent poison, enough to paralyze large bird Pokémon that try to prey on it.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh6/105.png",
+        "large": "https://images.pokemontcg.io/swsh6/105_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh6.json",
+        "set": {
+          "id": "swsh6",
+          "name": "Chilling Reign",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/06/18"
+        }
+      }
+    },
+    {
+      "id": "sv6-115",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Spit Poison",
+          "cost": [
+            "Darkness"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        },
+        {
+          "name": "Spinning Attack",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "115",
+      "artist": "Tomokazu Komiya",
+      "rarity": "Common",
+      "flavorText": "Venipede and Sizzlipede are similar species, but when the two meet, a huge fight ensues.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "H",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv6/115.png",
+        "large": "https://images.pokemontcg.io/sv6/115_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv6.json",
+        "set": {
+          "id": "sv6",
+          "name": "Twilight Masquerade",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2024/05/24"
+        }
+      }
+    },
+    {
+      "id": "zsv10pt5-54",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Spray",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "54",
+      "artist": "okayamatakatoshi",
+      "rarity": "Common",
+      "flavorText": "Its bite injects a potent poison, enough to paralyze large bird Pokémon that try to prey on it.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/zsv10pt5/54.png",
+        "large": "https://images.pokemontcg.io/zsv10pt5/54_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/zsv10pt5.json",
+        "set": {
+          "id": "zsv10pt5",
+          "name": "Black Bolt",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    },
+    {
+      "id": "zsv10pt5-132",
+      "name": "Venipede",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "evolvesTo": [
+        "Whirlipede"
+      ],
+      "attacks": [
+        {
+          "name": "Poison Spray",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Your opponent's Active Pokémon is now Poisoned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "132",
+      "artist": "Apios",
+      "rarity": "Illustration Rare",
+      "flavorText": "Its bite injects a potent poison, enough to paralyze large bird Pokémon that try to prey on it.",
+      "nationalPokedexNumbers": [
+        543
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/zsv10pt5/132.png",
+        "large": "https://images.pokemontcg.io/zsv10pt5/132_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/zsv10pt5.json",
+        "set": {
+          "id": "zsv10pt5",
+          "name": "Black Bolt",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    }
+  ]
+}

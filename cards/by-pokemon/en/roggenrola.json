@@ -1,0 +1,574 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Roggenrola",
+  "nationalPokedexNumber": 524,
+  "cardCount": 8,
+  "cards": [
+    {
+      "id": "bw2-49",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Harden",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, if this Pokémon would be damaged by an attack, prevent that attack's damage done to this Pokémon if that damage is 40 or less."
+        },
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "49",
+      "artist": "Kagemaru Himeno",
+      "rarity": "Common",
+      "flavorText": "Its ear is hexagonal in shape. Compressed underground, its body is as hard as steel.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw2/49.png",
+        "large": "https://images.pokemontcg.io/bw2/49_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw2.json",
+        "set": {
+          "id": "bw2",
+          "name": "Emerging Powers",
+          "series": "Black & White",
+          "releaseDate": "2011/08/31"
+        }
+      }
+    },
+    {
+      "id": "bw2-50",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Reckless Charge",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "This Pokémon does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "50",
+      "artist": "Masakazu Fukuda",
+      "rarity": "Common",
+      "flavorText": "They were discovered a hundred years ago in an earthquake fissure. Inside each one is an energy core.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw2/50.png",
+        "large": "https://images.pokemontcg.io/bw2/50_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw2.json",
+        "set": {
+          "id": "bw2",
+          "name": "Emerging Powers",
+          "series": "Black & White",
+          "releaseDate": "2011/08/31"
+        }
+      }
+    },
+    {
+      "id": "bw6-65",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Stone Edge",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        },
+        {
+          "name": "Hammer In",
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "65",
+      "artist": "Kyoko Umemoto",
+      "rarity": "Common",
+      "flavorText": "They were discovered a hundred years ago in an earthquake fissure. Inside each one is an energy core.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/bw6/65.png",
+        "large": "https://images.pokemontcg.io/bw6/65_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/bw6.json",
+        "set": {
+          "id": "bw6",
+          "name": "Dragons Exalted",
+          "series": "Black & White",
+          "releaseDate": "2012/08/15"
+        }
+      }
+    },
+    {
+      "id": "xy4-48",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Tackle",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "48",
+      "artist": "5ban Graphics",
+      "rarity": "Common",
+      "flavorText": "Its ear is hexagonal in shape. Compressed underground, its body is as hard as steel.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/xy4/48.png",
+        "large": "https://images.pokemontcg.io/xy4/48_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/xy4.json",
+        "set": {
+          "id": "xy4",
+          "name": "Phantom Forces",
+          "series": "XY",
+          "releaseDate": "2014/11/05"
+        }
+      }
+    },
+    {
+      "id": "sm1-69",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Smack Down",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "If your opponent's Active Pokémon has Fighting Resistance, this attack does 50 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "69",
+      "artist": "Kanako Eo",
+      "rarity": "Common",
+      "flavorText": "The hexagonal cavity is its ear. It walks in the direction of sounds it hears, but if the sounds cease, it panics and topples over.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/sm1/69.png",
+        "large": "https://images.pokemontcg.io/sm1/69_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sm1.json",
+        "set": {
+          "id": "sm1",
+          "name": "Sun & Moon",
+          "series": "Sun & Moon",
+          "releaseDate": "2017/02/03"
+        }
+      }
+    },
+    {
+      "id": "swsh7-86",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Mud-Slap",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Rolling Tackle",
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 3,
+      "number": "86",
+      "artist": "Tomokazu Komiya",
+      "rarity": "Common",
+      "flavorText": "When it detects a noise, it starts to move. The energy core inside it makes this Pokémon slightly warm to the touch.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "E",
+      "images": {
+        "small": "https://images.pokemontcg.io/swsh7/86.png",
+        "large": "https://images.pokemontcg.io/swsh7/86_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/swsh7.json",
+        "set": {
+          "id": "swsh7",
+          "name": "Evolving Skies",
+          "series": "Sword & Shield",
+          "releaseDate": "2021/08/27"
+        }
+      }
+    },
+    {
+      "id": "rsv10pt5-46",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Harden",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks if that damage is 40 or less."
+        },
+        {
+          "name": "Rolling Rocks",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "46",
+      "artist": "Anesaki Dynamic",
+      "rarity": "Common",
+      "flavorText": "Its ear is hexagonal in shape. Compressed underground, its body is as hard as steel.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/rsv10pt5/46.png",
+        "large": "https://images.pokemontcg.io/rsv10pt5/46_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/rsv10pt5.json",
+        "set": {
+          "id": "rsv10pt5",
+          "name": "White Flare",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    },
+    {
+      "id": "rsv10pt5-127",
+      "name": "Roggenrola",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Boldore"
+      ],
+      "attacks": [
+        {
+          "name": "Harden",
+          "cost": [
+            "Fighting"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks if that damage is 40 or less."
+        },
+        {
+          "name": "Rolling Rocks",
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "convertedRetreatCost": 2,
+      "number": "127",
+      "artist": "Yuriko Akase",
+      "rarity": "Illustration Rare",
+      "flavorText": "Its ear is hexagonal in shape. Compressed underground, its body is as hard as steel.",
+      "nationalPokedexNumbers": [
+        524
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "I",
+      "images": {
+        "small": "https://images.pokemontcg.io/rsv10pt5/127.png",
+        "large": "https://images.pokemontcg.io/rsv10pt5/127_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/rsv10pt5.json",
+        "set": {
+          "id": "rsv10pt5",
+          "name": "White Flare",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2025/07/18"
+        }
+      }
+    }
+  ]
+}

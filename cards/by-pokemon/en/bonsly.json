@@ -1,0 +1,133 @@
+{
+  "_meta": {
+    "generated": true,
+    "generatedBy": "scripts/generate_by_pokemon.py",
+    "generatedFrom": "cards/en/*.json"
+  },
+  "name": "Bonsly",
+  "nationalPokedexNumber": 438,
+  "cardCount": 2,
+  "cards": [
+    {
+      "id": "dp1-71",
+      "name": "Bonsly",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "level": "6",
+      "hp": "40",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Sudowoodo"
+      ],
+      "abilities": [
+        {
+          "name": "Baby Evolution",
+          "text": "Once during your turn (before your attack), you may put Sudowoodo from your hand onto Bonsly (this counts as evolving Bonsly) and remove all damage counters from Bonsly.",
+          "type": "Poké-Power"
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Fake Tears",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "",
+          "text": "Flip a coin. If heads, your opponent can't play any Trainer cards from his or her hand during your opponent's next turn, and any damage done to Bonsly by attacks is reduced by 30 (after applying Weakness and Resistance)."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "convertedRetreatCost": 1,
+      "number": "71",
+      "artist": "Midori Harada",
+      "rarity": "Common",
+      "flavorText": "It looks as if it is always crying. It is actually adjusting its body's fluid levels by eliminating excess.",
+      "nationalPokedexNumbers": [
+        438
+      ],
+      "legalities": {
+        "unlimited": "Legal"
+      },
+      "images": {
+        "small": "https://images.pokemontcg.io/dp1/71.png",
+        "large": "https://images.pokemontcg.io/dp1/71_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/dp1.json",
+        "set": {
+          "id": "dp1",
+          "name": "Diamond & Pearl",
+          "series": "Diamond & Pearl",
+          "releaseDate": "2007/05/01"
+        }
+      }
+    },
+    {
+      "id": "sv3-110",
+      "name": "Bonsly",
+      "supertype": "Pokémon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Fighting"
+      ],
+      "evolvesTo": [
+        "Sudowoodo"
+      ],
+      "attacks": [
+        {
+          "name": "Blubbering",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "10",
+          "text": "Your opponent's Active Pokémon is now Confused."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "number": "110",
+      "artist": "Mizue",
+      "rarity": "Common",
+      "flavorText": "In order to adjust the level of fluids in its body, it exudes water from its eyes. This makes it appear to be crying.",
+      "nationalPokedexNumbers": [
+        438
+      ],
+      "legalities": {
+        "unlimited": "Legal",
+        "standard": "Legal",
+        "expanded": "Legal"
+      },
+      "regulationMark": "G",
+      "images": {
+        "small": "https://images.pokemontcg.io/sv3/110.png",
+        "large": "https://images.pokemontcg.io/sv3/110_hires.png"
+      },
+      "_source": {
+        "file": "cards/en/sv3.json",
+        "set": {
+          "id": "sv3",
+          "name": "Obsidian Flames",
+          "series": "Scarlet & Violet",
+          "releaseDate": "2023/08/11"
+        }
+      }
+    }
+  ]
+}
